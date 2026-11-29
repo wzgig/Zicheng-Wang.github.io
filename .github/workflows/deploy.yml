@@ -25,6 +25,12 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install notebook renderer
+        run: python -m pip install nbconvert==7.17.0
       - name: Build Jekyll site
         env:
           JEKYLL_ENV: production

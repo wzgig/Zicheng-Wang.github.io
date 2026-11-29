@@ -9,3 +9,4 @@ _site/
 .bundle/
 vendor/
 al-folio-upgrade-report.md
+.tweet-cache/

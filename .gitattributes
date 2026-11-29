@@ -1,0 +1,12 @@
+# Force LF line endings for shell scripts used by GitHub Actions.
+*.sh text eol=lf
+
+# Preserve binary demo assets without text normalization.
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.mp3 binary
+*.mp4 binary
+*.pdf binary
+*.png binary
+*.webp binary
