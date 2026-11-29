@@ -1,0 +1,104 @@
+title: "你的名字"
+description: 一个关于研究、技术、阅读与生活的个人主页。
+lang: zh-CN
+url: https://wzgig.github.io
+baseurl: /Zicheng-Wang.github.io
+
+theme: al_folio_core
+al_folio:
+  api_version: 1
+  style_engine: tailwind
+  tailwind:
+    version: 4.1.18
+    preflight: false
+    css_entry: assets/tailwind/app.css
+  distill:
+    engine: distillpub-template
+    source: al-org-dev/distill-template#al-folio
+    allow_remote_loader: false
+  compat:
+    bootstrap:
+      enabled: false
+
+footer_text: '由 <a href="https://jekyllrb.com/">Jekyll</a> 和 <a href="https://github.com/alshedivat/al-folio">al-folio</a> 构建。'
+navbar_fixed: true
+footer_fixed: false
+max_width: 930px
+enable_darkmode: true
+search_enabled: true
+posts_in_search: true
+socials_in_search: false
+serve_og_meta: true
+
+permalink: /blog/:year/:title/
+pagination:
+  enabled: true
+related_blog_posts:
+  enabled: false
+jekyll-archives:
+  posts:
+    enabled: [year, tags, categories]
+    permalinks:
+      year: /blog/:year/
+      tags: /blog/:type/:name/
+      categories: /blog/:type/:name/
+
+include: ["_pages"]
+exclude:
+  - README.md
+  - LICENSE.al-folio
+  - al-folio-upgrade-report.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - dist/
+  - public/
+  - src/
+  - vendor/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: assets
+    values:
+      sitemap: false
+
+plugins:
+  - al_folio_core
+  - al_icons
+  - al_search
+  - jekyll-3rd-party-libraries
+  - jekyll-archives-v2
+  - jekyll-feed
+  - jekyll-paginate-v2
+  - jekyll-sitemap
+  - jekyll-scholar
+  - jekyll-socials
+  - jekyll-toc
+  - al_folio_upgrade
+
+third_party_libraries:
+  fontawesome:
+    integrity:
+      css: "sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c="
+    url:
+      css: "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@{{version}}/css/all.min.css"
+    version: "7.2.0"
+  academicons:
+    integrity:
+      css: "sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw="
+    url:
+      css: "https://cdn.jsdelivr.net/npm/academicons@{{version}}/css/academicons.min.css"
+    version: "1.9.5"
+  google_fonts:
+    url:
+      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+  scholar-icons:
+    integrity:
+      css: "sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY="
+    url:
+      css: "https://cdn.jsdelivr.net/npm/scholar-icons@{{version}}/css/scholar-icons.css"
+    version: "1.0.3"

@@ -1,46 +1,28 @@
-# 个人主页静态复刻模板
+# 个人主页
 
-这是参考 [Bendong Tan 的博客](https://tanbendong.github.io/) 制作的可编辑静态模板。宽屏采用三栏，左侧是个人资料、分类和链接，中间是文章摘要，右侧是标签云、最新文章和归档。手机上先显示文章，侧栏内容随后。
+本站基于 [al-folio v1.2 starter](https://github.com/alshedivat/al-folio/tree/v1.2) 的 Jekyll 架构，复用 `al_folio_core` 的页面布局、导航与主题，以及 `al_search` 的站内搜索。
+上游模板的许可声明见 [LICENSE.al-folio](LICENSE.al-folio)。
 
-当前页面使用占位资料和示例摘要，可在 `assets/data.js` 中替换。
+## 编辑内容
 
-## 本地预览
+| 要更新的内容 | 文件 |
+| --- | --- |
+| 站名、语言和站点描述 | `_config.yml` |
+| 简介、城市和头像文件名 | `_pages/about.md` |
+| GitHub、学术主页、LinkedIn | `_data/profile_links.yml` |
+| 文章标题、日期、摘要、分类、标签及正文 | `_posts/YYYY-MM-DD-slug.md` |
 
-无需安装 Node.js 或任何依赖。直接双击 `index.html` 即可预览；也可在此目录运行：
+添加文章时可复制一篇现有 Markdown，改文件名和 YAML 字段，并移除旧文章专用的 `legacy_id`。现有十篇示例只包含原有摘要。旧版 `?post=` 和 `?view=` 链接仍可转到新版页面。若要确认个人稿件再公开，请将草稿保存在本地未提交目录。
 
-```bash
-python3 -m http.server 8000
+论文、项目和简历可以按 [al-folio 文档](https://github.com/alshedivat/al-folio/blob/v1.2/docs/CUSTOMIZE.md) 添加。维护时先修改页面内容、配置和数据文件，主题更新可继续通过 Bundler 管理。
+
+## 构建与发布
+
+使用 Ruby 3.3 和 Bundler。Windows 上可使用 RubyInstaller with Devkit。环境搭建可参考 [al-folio 安装说明](https://github.com/alshedivat/al-folio/blob/v1.2/docs/INSTALL.md)。
+
+```sh
+bundle install
+bundle exec jekyll serve
 ```
 
-然后访问 `http://localhost:8000`。
-
-## 上传到 GitHub Pages
-
-1. 按需编辑 `assets/data.js` 中的个人资料、社交链接和文章数据。
-2. 将改动推送到 `main`。现有 GitHub Actions 工作流会将 `index.html` 和 `assets/` 发布到 GitHub Pages。
-3. 在 GitHub 仓库的 Actions 页面查看部署结果。
-
-## 日常更新内容
-
-只需修改 `assets/data.js` 中的 `profile` 与 `posts`：
-
-- `profile.name / initials / bio / location / github`：个人信息。
-- `profile.links`：侧栏外部链接。
-- `posts`：文章列表。每篇文章包含 `date`、`category`、`title`、`summary`、`tags`、`url`。
-- 示例文章的 `url` 为 `#`，「阅读更多」会打开站内摘要页。上传文章正文页后，可用其公开地址替换 `#`。
-
-## 目录结构
-
-```text
-.
-├── index.html
-├── README.md
-└── assets/
-    ├── app.js       # 列表渲染、搜索、分类/标签筛选、分页
-    ├── data.js      # 你日常编辑的内容数据
-    └── style.css    # 页面样式与响应式布局
-```
-
-## 关于技术方案
-
-当前交付使用原生 HTML/CSS/JavaScript，无构建步骤、无依赖、无后端，适合 GitHub Pages 和手工维护。后续文章量增大时，可以升级到 Astro / Eleventy 等静态站点生成器，并继续保留 Markdown 写作、自动归档、RSS、站内搜索和图片优化。
+本地入口为 `http://localhost:4000/Zicheng-Wang.github.io/`。生产构建使用 `bundle exec jekyll build`，输出在 `_site/`。GitHub Actions 对发往 `main` 的 PR 做构建，对 `main` 的提交发布到 [现有 GitHub Pages 地址](https://wzgig.github.io/Zicheng-Wang.github.io/)。

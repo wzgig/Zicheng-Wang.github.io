@@ -1,0 +1,26 @@
+<template id="legacy-portal-links">
+  <a data-view="about" href="{{ '/' | relative_url }}"></a>
+  <a data-view="archives" href="{{ '/archive/' | relative_url }}"></a>
+  <a data-view="categories" href="{{ '/archive/#categories' | relative_url }}"></a>
+  <a data-view="tags" href="{{ '/archive/#tags' | relative_url }}"></a>
+  {% for post in site.posts %}
+    {% if post.legacy_id %}
+      <a data-post="{{ post.legacy_id | escape }}" href="{{ post.url | relative_url }}"></a>
+    {% endif %}
+  {% endfor %}
+  {% for category in site.categories %}
+    <a data-category="{{ category[0] | escape }}" href="{{ category[0] | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}"></a>
+  {% endfor %}
+  {% for tag in site.tags %}
+    <a data-tag="{{ tag[0] | escape }}" href="{{ tag[0] | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}"></a>
+  {% endfor %}
+  {% assign months = site.posts | group_by_exp: 'post', "post.date | date: '%Y-%m'" %}
+  {% for month in months %}
+    <a data-date="{{ month.name }}" href="{{ month.name | prepend: '/archive/#' | relative_url }}"></a>
+  {% endfor %}
+  {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+  {% for year in years %}
+    <a data-date="{{ year.name }}" href="{{ year.name | prepend: '/blog/' | append: '/' | relative_url }}"></a>
+  {% endfor %}
+</template>
+<script defer src="{{ '/assets/js/legacy-links.js' | relative_url }}"></script>
