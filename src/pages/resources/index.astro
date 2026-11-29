@@ -1,0 +1,10 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import { getCollection } from "astro:content";
+const items = await getCollection("resources");
+---
+<BaseLayout title="资源与收藏" lang="zh" active="/resources/">
+  <PageHero eyebrow="RESOURCES & BOOKMARKS" title="资源与收藏" lead="值得保存、反复使用或分享的工具、书籍与资料。" />
+  <section class="container page-content"><div class="grid-3">{items.map((r)=><a class="content-card" href={r.data.url || "#"} target="_blank" rel="noreferrer"><span class="meta">{r.data.kind}</span><h3 class="serif">{r.data.title}</h3><p>{r.data.description}</p><div class="pill-row">{r.data.tags.map(t=><span class="pill">{t}</span>)}</div></a>)}</div></section>
+</BaseLayout>

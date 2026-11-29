@@ -1,0 +1,11 @@
+---
+import { sitePath } from "../../../data/site";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+import { getCollection } from "astro:content";
+const items = (await getCollection("projects")).sort((a,b)=>b.data.date.valueOf()-a.data.date.valueOf());
+---
+<BaseLayout title="Projects" lang="en" active="/en/projects/">
+  <PageHero eyebrow="SELECTED WORK" title="Projects & work" lead="Break down problems and turn ideas into practice. A collection of projects, experiments, and things I've built." />
+  <section class="container page-content"><div class="grid-3">{items.map((p)=><a class="content-card" href={sitePath(`/en/projects/${p.id}/`)}><span class="meta">{p.data.date.getFullYear()} · {p.data.status}</span><h3 class="serif">{p.data.titleEn || p.data.title}</h3><p>{p.data.summaryEn || p.data.summary}</p><div class="pill-row">{p.data.tags.map(t=><span class="pill">{t}</span>)}</div></a>)}</div></section>
+</BaseLayout>

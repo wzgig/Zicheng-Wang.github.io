@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { sitePath } from "../data/site";
+
+interface Props {
+  entry: CollectionEntry<"blog">;
+  lang?: "zh" | "en";
+}
+
+const { entry, lang = "zh" } = Astro.props;
+const title = lang === "en" && entry.data.titleEn ? entry.data.titleEn : entry.data.title;
+const description = lang === "en" && entry.data.descriptionEn ? entry.data.descriptionEn : entry.data.description;
+const href = lang === "en" ? `/en/blog/${entry.id}/` : `/blog/${entry.id}/`;
+---
+<a class="article-row" href={sitePath(href)} data-search-item>
+  <span class="meta">{entry.data.pubDate.toLocaleDateString(lang === "en" ? "en-US" : "zh-CN", { year: "numeric", month: "short", day: "numeric" })}</span>
+  <div>
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <div class="pill-row">{entry.data.tags.map((tag) => <span class="pill">{tag}</span>)}</div>
+  </div>
+  <span class="text-link">↗</span>
+</a>

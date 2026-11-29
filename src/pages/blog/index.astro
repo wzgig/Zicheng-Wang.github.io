@@ -1,0 +1,11 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import ArticleCard from "../../components/ArticleCard.astro";
+import { getCollection } from "astro:content";
+const posts = (await getCollection("blog", ({data})=>!data.draft)).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<BaseLayout title="个人博客" lang="zh" active="/blog/">
+  <PageHero eyebrow="NOTES & IDEAS" title="写作与思考" lead="记录研究、技术、阅读与生活中的观察。持续整理，也持续更新。" />
+  <section class="container page-content"><div class="search-wrap"><input class="search-input" type="search" placeholder="搜索文章标题、摘要或标签……" data-search aria-label="搜索文章" /></div><div class="article-list">{posts.map(post=><ArticleCard entry={post} lang="zh" />)}</div></section>
+</BaseLayout>

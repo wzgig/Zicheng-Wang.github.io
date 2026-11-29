@@ -1,0 +1,58 @@
+---
+import { sitePath } from "../data/site";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile, focusAreas } from "../data/profile";
+import { getCollection } from "astro:content";
+import ArticleCard from "../components/ArticleCard.astro";
+const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort((a,b) => b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+const projects = (await getCollection("projects")).sort((a,b) => b.data.date.valueOf()-a.data.date.valueOf());
+const featuredPosts = posts.slice(0,3);
+const featuredProjects = projects.filter(p => p.data.featured).slice(0,3);
+---
+<BaseLayout title="首页" lang="zh">
+  <section class="container hero">
+    <div>
+      <div class="eyebrow">PERSONAL DIGITAL HUB · 个人数字门户</div>
+      <h1>你好，我是<br /><span class="serif">{profile.name}</span></h1>
+      <p class="hero-lead">{profile.intro}</p>
+      <div class="hero-meta"><span class="status-dot"></span>{profile.availability} <span>·</span> {profile.location}</div>
+      <a class="button" href={sitePath("/about/")}>认识更多关于我 <span>↗</span></a>
+    </div>
+    <div class="hero-card">
+      <div class="avatar-art">
+        <img src={sitePath(profile.avatar)} alt="个人头像占位图" />
+      </div>
+      <div class="hero-card-caption"><span>{profile.role}</span><span>EST. 2026</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><div class="eyebrow">WHAT I DO</div><h2>关注的方向</h2></div><p class="section-note">在研究、创造与分享之间建立连接。</p></div>
+      <div class="grid-3">
+        {focusAreas.map((item) => <article class="feature-card"><span class="card-number">{item.number} / FOCUS</span><h3>{item.title}</h3><p>{item.text}</p></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><div class="eyebrow">SELECTED WORK</div><h2>精选项目</h2></div><a class="text-link" href={sitePath("/projects/")}>查看全部项目 ↗</a></div>
+      {featuredProjects.length ? <div class="grid-3">{featuredProjects.map((p) => <a class="content-card" href={sitePath(`/projects/${p.id}/`)}><span class="meta">{p.data.date.getFullYear()} · {p.data.status}</span><h3 class="serif">{p.data.title}</h3><p>{p.data.summary}</p><div class="pill-row">{p.data.tags.map(t=><span class="pill">{t}</span>)}</div></a>)}</div> : <div class="empty-note">项目展示区已就绪。添加项目 Markdown 文件后，精选项目会自动显示在这里。</div>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><div class="eyebrow">LATEST WRITING</div><h2>最近写作</h2></div><a class="text-link" href={sitePath("/blog/")}>进入博客 ↗</a></div>
+      {featuredPosts.length ? <div class="article-list">{featuredPosts.map((post)=><ArticleCard entry={post} lang="zh" />)}</div> : <div class="empty-note">文章列表已就绪。把 Markdown 文章放进 src/content/blog/ 即可发布。</div>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div><div class="eyebrow">A LITTLE MORE</div><h2>把想法变成<br />值得分享的东西。</h2></div>
+      <div class="prose"><p>这个网站是我的个人空间，也是一个持续生长的档案：记录正在进行的工作、已经完成的项目，以及那些值得反复思考的问题。</p><p>如果你对相似的话题感兴趣，欢迎交流。</p><a class="text-link" href={sitePath("/contact/")}>联系我 ↗</a></div>
+    </div>
+  </section>
+</BaseLayout>
