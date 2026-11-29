@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="一个关于研究、技术、阅读与生活的个人主页。">
+  <title>个人主页 · 文章</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="./">个人主页</a><nav><a class="active" href="./">首页</a><a href="#archives">归档</a><a href="#categories">分类</a><a href="#about">关于</a></nav><button class="search-toggle" aria-label="打开搜索" id="searchToggle">⌕</button></div></header>
+<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="搜索文章标题、摘要或标签…"><button id="searchClear">清除</button></div>
+<main class="layout">
+  <section class="main-column"><div class="section-heading"><div><span class="eyebrow">NOTES & IDEAS</span><h1>文章</h1></div><span class="muted" id="resultCount"></span></div><div id="postList" class="post-list"></div><div class="pagination"><button id="prevPage" disabled>← 上一页</button><span id="pageLabel">1 / 1</span><button id="nextPage">下一页 →</button></div></section>
+  <aside class="sidebar">
+    <section class="panel profile" id="about"><div class="avatar" id="avatar">个人</div><h2 id="profileName">你的名字</h2><p id="profileBio">在这里写一句简短的自我介绍。</p><p class="location"><span>⌖</span><span id="profileLocation">所在城市</span></p><div class="stats"><a href="#archives"><b id="postStat">0</b><small>文章</small></a><a href="#categories"><b id="categoryStat">0</b><small>分类</small></a><a href="#tags"><b id="tagStat">0</b><small>标签</small></a></div><a class="follow" id="githubLink" href="https://github.com/" target="_blank" rel="noopener">关注我 ↗</a></section>
+    <section class="panel" id="categories"><h3>分类</h3><ul class="category-list" id="categoryList"></ul></section>
+    <section class="panel"><h3>链接</h3><ul class="link-list" id="linkList"></ul></section>
+    <section class="panel" id="tags"><h3>标签云</h3><div class="tag-cloud" id="tagCloud"></div></section>
+    <section class="panel"><h3>最新文章</h3><div id="latestList" class="latest-list"></div></section>
+    <section class="panel" id="archives"><h3>归档</h3><ul id="archiveList" class="archive-list"></ul></section>
+  </aside>
+</main>
+<footer>© <span id="year"></span> <span id="footerName">你的名字</span> · Built with a lightweight static template</footer>
+<script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body></html>
