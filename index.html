@@ -1,25 +1,134 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="一个关于研究、技术、阅读与生活的个人主页。">
   <title>个人主页 · 文章</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="site-header"><div class="header-inner"><a class="brand" href="./">个人主页</a><nav><a class="active" href="./">首页</a><a href="#archives">归档</a><a href="#categories">分类</a><a href="#about">关于</a></nav><button class="search-toggle" aria-label="打开搜索" id="searchToggle">⌕</button></div></header>
-<div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="搜索文章标题、摘要或标签…"><button id="searchClear">清除</button></div>
-<main class="layout">
-  <section class="main-column"><div class="section-heading"><div><span class="eyebrow">NOTES & IDEAS</span><h1>文章</h1></div><span class="muted" id="resultCount"></span></div><div id="postList" class="post-list"></div><div class="pagination"><button id="prevPage" disabled>← 上一页</button><span id="pageLabel">1 / 1</span><button id="nextPage">下一页 →</button></div></section>
-  <aside class="sidebar">
-    <section class="panel profile" id="about"><div class="avatar" id="avatar">个人</div><h2 id="profileName">你的名字</h2><p id="profileBio">在这里写一句简短的自我介绍。</p><p class="location"><span>⌖</span><span id="profileLocation">所在城市</span></p><div class="stats"><a href="#archives"><b id="postStat">0</b><small>文章</small></a><a href="#categories"><b id="categoryStat">0</b><small>分类</small></a><a href="#tags"><b id="tagStat">0</b><small>标签</small></a></div><a class="follow" id="githubLink" href="https://github.com/" target="_blank" rel="noopener">关注我 ↗</a></section>
-    <section class="panel" id="categories"><h3>分类</h3><ul class="category-list" id="categoryList"></ul></section>
-    <section class="panel"><h3>链接</h3><ul class="link-list" id="linkList"></ul></section>
-    <section class="panel" id="tags"><h3>标签云</h3><div class="tag-cloud" id="tagCloud"></div></section>
-    <section class="panel"><h3>最新文章</h3><div id="latestList" class="latest-list"></div></section>
-    <section class="panel" id="archives"><h3>归档</h3><ul id="archiveList" class="archive-list"></ul></section>
-  </aside>
-</main>
-<footer>© <span id="year"></span> <span id="footerName">你的名字</span> · Built with a lightweight static template</footer>
-<script src="assets/data.js"></script><script src="assets/app.js"></script>
-</body></html>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="?" aria-label="个人主页">
+        <span class="brand-mark" aria-hidden="true"></span><span aria-hidden="true">BLOG</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a data-view="" href="?" aria-current="page">主页</a>
+        <a data-view="archives" href="?view=archives">归档</a>
+        <a data-view="categories" href="?view=categories">分类</a>
+        <a data-view="tags" href="?view=tags">标签</a>
+        <a data-view="about" href="?view=about">关于我</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-link" id="githubHeader" href="https://github.com/yourname" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.46-1.17-1.11-1.48-1.11-1.48-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.84.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 7.7a9.6 9.6 0 0 1 2.5.34c1.9-1.29 2.74-1.02 2.74-1.02.56 1.38.21 2.4.11 2.65.64.7 1.02 1.59 1.02 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+        <button class="icon-button" id="searchToggle" type="button" aria-label="搜索" aria-controls="searchPanel" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 5 5"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="search-dialog" id="searchPanel" aria-label="站内搜索">
+    <div class="search-input-wrapper">
+      <input id="searchInput" type="search" aria-label="搜索" placeholder="想要查找什么..." autocomplete="off" autofocus>
+      <button id="searchClose" type="button" aria-label="关闭搜索"><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </dialog>
+
+  <main class="site-section">
+    <div class="site-container">
+      <section class="column column-main" aria-label="主要内容">
+        <div id="postList" class="post-list"></div>
+        <nav class="pagination" id="pagination" aria-label="文章分页" hidden></nav>
+      </section>
+
+      <aside class="column column-left" aria-label="个人资料和分类">
+        <section class="card profile-card" id="about">
+          <div class="card-content profile-content">
+            <div class="avatar" id="avatar">个人</div>
+            <h2 id="profileName">你的名字</h2>
+            <p id="profileBio">一个持续学习、保持好奇的人。</p>
+            <p class="location">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a5 5 0 0 0-5 5c0 3.1 5 8.7 5 8.7s5-5.6 5-8.7a5 5 0 0 0-5-5Zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
+              <span id="profileLocation">中国 · 你的城市</span>
+            </p>
+            <div class="stats">
+              <a href="?view=archives"><small>文章</small><b id="postStat">0</b></a>
+              <a href="?view=categories"><small>分类</small><b id="categoryStat">0</b></a>
+              <a href="?view=tags"><small>标签</small><b id="tagStat">0</b></a>
+            </div>
+            <a class="follow-button" id="githubLink" href="https://github.com/yourname" target="_blank" rel="noopener">关注我</a>
+          </div>
+        </section>
+
+        <section class="card widget" id="categories">
+          <div class="card-content">
+            <h2 class="widget-title">分类</h2>
+            <ul class="category-list" id="categoryList"></ul>
+          </div>
+        </section>
+
+        <section class="card widget" id="links">
+          <div class="card-content">
+            <h2 class="widget-title">链接</h2>
+            <ul class="link-list" id="linkList"></ul>
+          </div>
+        </section>
+      </aside>
+
+      <aside class="column column-right" aria-label="标签和归档">
+        <section class="card widget" id="tags">
+          <div class="card-content">
+            <h2 class="widget-title">标签云</h2>
+            <div class="tag-list" id="tagCloud"></div>
+          </div>
+        </section>
+
+        <section class="card widget" id="latest">
+          <div class="card-content">
+            <h2 class="widget-title">最新文章</h2>
+            <div class="latest-list" id="latestList"></div>
+          </div>
+        </section>
+
+        <section class="card widget" id="archives">
+          <div class="card-content">
+            <h2 class="widget-title">归档</h2>
+            <ul class="archive-list" id="archiveList"></ul>
+          </div>
+        </section>
+
+        <section class="card widget" id="tagIndex">
+          <div class="card-content">
+            <h2 class="widget-title">标签</h2>
+            <div class="tag-index-list" id="tagIndexList"></div>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-block">
+        <a class="brand" href="?" aria-label="个人主页"><span class="brand-mark" aria-hidden="true"></span><span aria-hidden="true">BLOG</span></a>
+        <p>© <span id="year"></span> <span id="footerName">你的名字</span></p>
+      </div>
+      <a id="githubFooter" href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶端" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
+  </button>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
