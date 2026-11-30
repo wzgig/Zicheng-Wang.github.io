@@ -19,9 +19,10 @@ Open [the local preview](http://127.0.0.1:4000/Zicheng-Wang.github.io/). The Git
 | To edit | Source |
 | --- | --- |
 | Site name, navigation, bio, and profile image | `_config.yml`, `_pages/`, `assets/img/` |
-| Contact links and repository examples | `_data/socials.yml`, `_data/repositories.yml` |
+| Contact links, featured repositories, and the public repository directory | `_data/socials.yml`, `_data/repositories.yml` |
 | Blog articles | `_posts/YYYY-MM-DD-slug.md` |
-| Publications | `_bibliography/papers.bib` |
+| Publications page | `_bibliography/publications.bib` |
+| Sample citations and the About page's sample publications | `_bibliography/papers.bib` |
 | Online CV and downloadable CV | `_data/cv.yml`, `_pages/cv.md`, `_data/socials.yml`, `assets/pdf/` |
 | Projects, teaching, books, and news | `_projects/`, `_teachings/`, `_books/`, `_news/` |
 

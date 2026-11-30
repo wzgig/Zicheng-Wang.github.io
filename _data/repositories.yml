@@ -3,10 +3,56 @@ github_users:
 
 repo_description_lines_max: 2
 
-github_repos:
-  - wzgig/Zicheng-Wang.github.io
-  - wzgig/Resume
+featured_repositories:
+  - wzgig/Grid-following-permanent-magnet-direct-drive-wind-turbine
   - wzgig/pmsg-electrical-model-linearization
   - wzgig/Vector-fitting-and-equivalent-circuit-transformation
-  - wzgig/Grid-following-permanent-magnet-direct-drive-wind-turbine
   - wzgig/Support-vector-machines-are-used-for-impedance-prediction
+  - wzgig/Zicheng-Wang.github.io
+  - wzgig/Resume
+
+repository_groups:
+  - name: Power Systems and Research
+    repositories:
+      - Grid-following-permanent-magnet-direct-drive-wind-turbine
+      - pmsg-electrical-model-linearization
+      - PowerMCP
+      - Support-vector-machines-are-used-for-impedance-prediction
+      - technologies-Support-vector-machines-are-used-for-impedance-prediction
+      - Vector-fitting-and-equivalent-circuit-transformation
+  - name: Coursework and Competitions
+    repositories:
+      - 2025-hunan-grad-math-modeling-comp
+      - 220kv-city-load-center-substation-design
+      - 220kv-renewable-energy-substation-design
+      - ai-course-steel-defect-qc
+      - ai-foundations-b-pv-forecasting
+      - china-railway-financial-risk-analysis
+      - eecmcm-2026-problem-a
+      - Energy-and-Economics-Academic-Creativity-Competition
+      - FAST-
+      - literature-search-course-paper
+      - Power-Electronics-Technology-Course-Design
+      - Power-grid-planning
+  - name: Tools and Automation
+    repositories:
+      - douyin-live-checkout-assistant
+      - Drawing-materials
+      - env_tool
+      - github-hotspots
+      - github-project-recovery-guide
+      - my-code-collection
+  - name: Websites and Personal Projects
+    repositories:
+      - fitness-training-notes
+      - obsidian-learning-garden
+      - official-website
+      - polartrail-travel-journal
+      - Resume
+      - Zicheng-Wang.github.io
+  - name: GitHub Forks
+    repositories:
+      - awesome-chatgpt-prompts
+      - Gaussian-Process-Regression-Tutorial
+      - L-BFGS-B-C
+      - SciToolAgent
