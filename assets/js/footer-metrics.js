@@ -32,6 +32,7 @@
   if (typeof crypto.randomUUID !== "function") return;
 
   const numberLabel = visitor.querySelector("[data-visitor-number]");
+  const visitsLabel = metrics.querySelector("[data-site-visits]");
   let visitorIdPromise;
   let lastReport = -Infinity;
 
@@ -92,11 +93,16 @@
       }).finally(() => clearTimeout(timeout));
 
       if (!response.ok) return;
-      const { visitorNumber } = await response.json();
+      const { visitorNumber, visits } = await response.json();
       if (!Number.isSafeInteger(visitorNumber) || visitorNumber < 1) return;
 
       const text = `Visitor No. ${visitorNumber.toLocaleString("en-US")}`;
       if (numberLabel.textContent !== text) numberLabel.textContent = text;
+      if (visitsLabel && Number.isSafeInteger(visits) && visits >= 0) {
+        const visitsText = `Total visits ${visits.toLocaleString("en-US")}`;
+        if (visitsLabel.textContent !== visitsText) visitsLabel.textContent = visitsText;
+        visitsLabel.hidden = false;
+      }
       visitor.hidden = false;
     } catch {
       // The uptime clock can still run when storage or the counter is unavailable.

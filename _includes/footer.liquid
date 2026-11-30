@@ -41,6 +41,14 @@
             style="font-variant-numeric: tabular-nums"
           ></span>
         </span>
+        {% if site.footer_metrics.show_total_visits %}
+          <span
+            data-site-visits
+            hidden
+            title="A new visit starts after 30 minutes of inactivity"
+            style="font-variant-numeric: tabular-nums; white-space: nowrap"
+          ></span>
+        {% endif %}
       {% endif %}
     </div>
     <script defer src="{{ '/assets/js/footer-metrics.js' | relative_url }}"></script>

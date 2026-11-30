@@ -1,6 +1,6 @@
 # Visitor counter
 
-The footer shows a visitor number for each browser profile. The Worker stores a random browser ID, its assigned number, the last activity time, and the number of visits. A 30-minute gap starts another visit for the same ID. The Worker filters recognizable bots and unusually frequent requests. Cloudflare uses the request IP for short-lived rate limiting.
+The footer shows a visitor number for each browser profile and the site's total visits. The Worker stores a random browser ID, its assigned number, the last activity time, and the number of visits. A 30-minute gap starts another visit for the same ID. The Worker filters recognizable bots and unusually frequent requests. Cloudflare uses the request IP for short-lived rate limiting.
 
 ## Deploy
 
@@ -15,7 +15,7 @@ npx wrangler@4.169.1 secret put STATS_TOKEN --config cloudflare/visitor-counter/
 
 At the secret prompt, enter a strong random value and save it in your password manager. Set `footer_metrics.visitor_api_url` in the site's `_config.yml` to the deployed Worker URL ending in `/api/visit`. Deploy the site with the existing GitHub Pages workflow.
 
-Confirm the footer shows a visitor number. Reopening the site, reloading, or opening another section from the same profile reuses its number.
+Confirm the footer shows a visitor number and total visits. Reopening the site, reloading, or opening another section from the same profile reuses its number. Activity within 30 minutes of the previous activity counts toward the same visit. Set `footer_metrics.show_total_visits` to `false` to hide the site-wide total in the footer.
 
 ## Read totals
 

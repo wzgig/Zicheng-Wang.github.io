@@ -64,8 +64,8 @@ export default {
       return new Response(null, { status: 400, headers });
     }
 
-    const visitorNumber = await env.COUNTER.getByName("portal").recordVisit(visitorId.toLowerCase());
-    return Response.json({ visitorNumber }, { headers });
+    const { visitorNumber, visits } = await env.COUNTER.getByName("portal").recordVisit(visitorId.toLowerCase());
+    return Response.json({ visitorNumber, visits }, { headers });
   },
 };
 
@@ -95,7 +95,12 @@ export class VisitorCounter extends DurableObject {
       RETURNING visitor_number
     `, visitorId, now, SESSION_TIMEOUT).one();
 
-    return visitor.visitor_number;
+    const totals = this.sql.exec(`
+      SELECT COALESCE(SUM(visits), 0) AS visits
+      FROM visitors
+    `).one();
+
+    return { visitorNumber: visitor.visitor_number, visits: totals.visits };
   }
 
   stats() {

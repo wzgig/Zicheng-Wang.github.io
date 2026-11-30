@@ -99,6 +99,7 @@ footer_fixed: true
 footer_metrics:
   enabled: true
   launched_at: "2026-11-29T06:41:32Z"
+  show_total_visits: true
   # Set to the deployed Worker URL ending in /api/visit.
   visitor_api_url: "https://zicheng-wang-portal-counter.icheng--ang-personal-portal.workers.dev/api/visit"
 search_enabled: true
