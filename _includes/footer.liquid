@@ -33,14 +33,13 @@
       style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.25rem 0.625rem; margin-top: 0.25rem"
     >
       <span>Online <time datetime="{{ site.footer_metrics.launched_at | escape }}">since {{ site.footer_metrics.launched_at | date: '%B %Y' }}</time></span>
-      {% if jekyll.environment == 'production' and site.footer_metrics.counter_url %}
-        <span hidden>
-          <img
-            data-counter-url="{{ site.footer_metrics.counter_url | escape }}"
-            alt="Site-wide page view counter"
-            referrerpolicy="no-referrer"
-            style="display: block; height: 16px; width: auto"
-          >
+      {% if jekyll.environment == 'production' and site.footer_metrics.visitor_api_url and site.footer_metrics.visitor_api_url != empty %}
+        <span data-visitor-api="{{ site.footer_metrics.visitor_api_url | escape }}" hidden>
+          <span
+            data-visitor-number
+            title="One number per browser profile"
+            style="font-variant-numeric: tabular-nums"
+          ></span>
         </span>
       {% endif %}
     </div>
