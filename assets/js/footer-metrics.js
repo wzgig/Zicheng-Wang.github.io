@@ -32,9 +32,48 @@
   if (typeof crypto.randomUUID !== "function") return;
 
   const numberLabel = visitor.querySelector("[data-visitor-number]");
+  const visitorVisitsLabel = visitor.querySelector("[data-visitor-visits]");
   const visitsLabel = metrics.querySelector("[data-site-visits]");
+  const rulesButton = visitor.querySelector("button");
+  const visitRules = visitor.querySelector("#footer-visit-rules");
   let visitorIdPromise;
   let lastReport = -Infinity;
+
+  if (rulesButton && visitRules) {
+    let closeTimer;
+
+    function setRulesOpen(open) {
+      clearTimeout(closeTimer);
+      visitRules.hidden = !open;
+      rulesButton.setAttribute("aria-expanded", String(open));
+    }
+
+    visitor.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") setRulesOpen(true);
+    });
+    visitor.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse" && !rulesButton.matches(":focus-visible")) {
+        closeTimer = setTimeout(() => setRulesOpen(false), 180);
+      }
+    });
+    rulesButton.addEventListener("focus", () => {
+      if (rulesButton.matches(":focus-visible")) setRulesOpen(true);
+    });
+    rulesButton.addEventListener("blur", () => setRulesOpen(false));
+    rulesButton.addEventListener("click", (event) => {
+      if (event.detail === 0 && rulesButton.matches(":focus-visible")) {
+        setRulesOpen(true);
+      } else {
+        setRulesOpen(visitRules.hidden);
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (!visitRules.hidden && !rulesButton.contains(event.target)) setRulesOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !visitRules.hidden) setRulesOpen(false);
+    });
+  }
 
   function getVisitorId() {
     return new Promise((resolve, reject) => {
@@ -93,11 +132,16 @@
       }).finally(() => clearTimeout(timeout));
 
       if (!response.ok) return;
-      const { visitorNumber, visits } = await response.json();
+      const { visitorNumber, visitorVisits, visits } = await response.json();
       if (!Number.isSafeInteger(visitorNumber) || visitorNumber < 1) return;
 
       const text = `Visitor No. ${visitorNumber.toLocaleString("en-US")}`;
       if (numberLabel.textContent !== text) numberLabel.textContent = text;
+      if (visitorVisitsLabel && Number.isSafeInteger(visitorVisits) && visitorVisits >= 1) {
+        const visitorVisitsText = ` · Visit ${visitorVisits.toLocaleString("en-US")}`;
+        if (visitorVisitsLabel.textContent !== visitorVisitsText) visitorVisitsLabel.textContent = visitorVisitsText;
+        visitorVisitsLabel.hidden = false;
+      }
       if (visitsLabel && Number.isSafeInteger(visits) && visits >= 0) {
         const visitsText = `Total visits ${visits.toLocaleString("en-US")}`;
         if (visitsLabel.textContent !== visitsText) visitsLabel.textContent = visitsText;

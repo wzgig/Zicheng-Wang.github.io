@@ -5,6 +5,46 @@
     #footer-metrics time {
       color: inherit;
     }
+    #footer-metrics button {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0 0.625rem;
+      min-height: 24px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      font-variant-numeric: tabular-nums;
+      text-decoration: underline dotted;
+      text-underline-offset: 0.2em;
+      cursor: pointer;
+    }
+    #footer-metrics [hidden] {
+      display: none;
+    }
+    #footer-metrics button > span {
+      white-space: nowrap;
+    }
+    #footer-metrics #footer-visit-rules {
+      position: absolute;
+      z-index: 1;
+      bottom: 100%;
+      left: 50%;
+      width: min(100%, 22rem);
+      padding: 0.5rem 0.625rem;
+      border: 1px solid rgba(127, 127, 127, 0.35);
+      border-radius: 0.375rem;
+      background: var(--global-bg-color);
+      box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.16);
+      color: var(--global-text-color);
+      font-size: 0.8rem;
+      line-height: 1.4;
+      text-align: left;
+      transform: translateX(-50%);
+    }
     {% if site.footer_fixed %}
     @media (max-width: 575.98px) {
       body.fixed-top-nav {
@@ -30,25 +70,24 @@
     <div
       id="footer-metrics"
       data-site-origin="{{ site.url | escape }}"
-      style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.25rem 0.625rem; margin-top: 0.25rem"
+      style="position: relative; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.25rem 0.625rem; margin-top: 0.25rem"
     >
       <span>Online <time datetime="{{ site.footer_metrics.launched_at | escape }}">since {{ site.footer_metrics.launched_at | date: '%B %Y' }}</time></span>
       {% if jekyll.environment == 'production' and site.footer_metrics.visitor_api_url and site.footer_metrics.visitor_api_url != empty %}
         <span data-visitor-api="{{ site.footer_metrics.visitor_api_url | escape }}" hidden>
-          <span
-            data-visitor-number
-            title="One number per browser profile"
-            style="font-variant-numeric: tabular-nums"
-          ></span>
+          <button type="button" aria-expanded="false" aria-controls="footer-visit-rules" aria-describedby="footer-visit-rules">
+            <span><span data-visitor-number></span><span data-visitor-visits hidden></span></span>
+            {% if site.footer_metrics.show_total_visits %}
+              <span data-site-visits hidden></span>
+            {% endif %}
+          </button>
+          <span id="footer-visit-rules" hidden>
+            Your visitor number and visit count belong to this browser profile. Refreshing or changing pages counts as the same visit until you have been inactive for 30 minutes.
+            {% if site.footer_metrics.show_total_visits %}
+              Total visits counts visits across all browser profiles.
+            {% endif %}
+          </span>
         </span>
-        {% if site.footer_metrics.show_total_visits %}
-          <span
-            data-site-visits
-            hidden
-            title="A new visit starts after 30 minutes of inactivity"
-            style="font-variant-numeric: tabular-nums; white-space: nowrap"
-          ></span>
-        {% endif %}
       {% endif %}
     </div>
     <script defer src="{{ '/assets/js/footer-metrics.js' | relative_url }}"></script>

@@ -64,8 +64,8 @@ export default {
       return new Response(null, { status: 400, headers });
     }
 
-    const { visitorNumber, visits } = await env.COUNTER.getByName("portal").recordVisit(visitorId.toLowerCase());
-    return Response.json({ visitorNumber, visits }, { headers });
+    const visit = await env.COUNTER.getByName("portal").recordVisit(visitorId.toLowerCase());
+    return Response.json(visit, { headers });
   },
 };
 
@@ -92,7 +92,7 @@ export class VisitorCounter extends DurableObject {
       ON CONFLICT (visitor_id) DO UPDATE SET
         visits = visitors.visits + (excluded.last_seen - visitors.last_seen >= ?),
         last_seen = MAX(visitors.last_seen, excluded.last_seen)
-      RETURNING visitor_number
+      RETURNING visitor_number, visits
     `, visitorId, now, SESSION_TIMEOUT).one();
 
     const totals = this.sql.exec(`
@@ -100,7 +100,11 @@ export class VisitorCounter extends DurableObject {
       FROM visitors
     `).one();
 
-    return { visitorNumber: visitor.visitor_number, visits: totals.visits };
+    return {
+      visitorNumber: visitor.visitor_number,
+      visitorVisits: visitor.visits,
+      visits: totals.visits,
+    };
   }
 
   stats() {
