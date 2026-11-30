@@ -96,6 +96,10 @@ al_folio:
 
 navbar_fixed: true
 footer_fixed: true
+footer_metrics:
+  enabled: true
+  launched_at: "2026-11-29T06:41:32Z"
+  counter_url: "https://hits.sh/wzgig.github.io/Zicheng-Wang.github.io/site-views.svg?style=flat-square&label=Page%20views&labelColor=374151&color=566171"
 search_enabled: true
 socials_in_search: true
 posts_in_search: true

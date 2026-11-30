@@ -1,0 +1,71 @@
+{% if site.footer_metrics.enabled %}
+  <style>
+    #footer-metrics,
+    #footer-metrics span,
+    #footer-metrics time {
+      color: inherit;
+    }
+    {% if site.footer_fixed %}
+    @media (max-width: 575.98px) {
+      body.fixed-top-nav {
+        padding-bottom: 94px;
+      }
+    }
+    {% endif %}
+  </style>
+{% endif %}
+
+{% capture footer_contents %}
+  &copy; Copyright {{ site.time | date: '%Y' }}
+  {{ site.first_name }}
+  {{ site.middle_name }}
+  {{ site.last_name }}. {{ site.footer_text }}
+  {% if site.impressum_path %}
+    <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
+  {% endif %}
+  {% if site.last_updated %}
+    Last updated: {{ 'now' | date: '%B %d, %Y' }}.
+  {% endif %}
+  {% if site.footer_metrics.enabled %}
+    <div
+      id="footer-metrics"
+      data-site-origin="{{ site.url | escape }}"
+      style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.25rem 0.625rem; margin-top: 0.25rem"
+    >
+      <span>Online <time datetime="{{ site.footer_metrics.launched_at | escape }}">since {{ site.footer_metrics.launched_at | date: '%B %Y' }}</time></span>
+      {% if jekyll.environment == 'production' and site.footer_metrics.counter_url %}
+        <span hidden>
+          <img
+            data-counter-url="{{ site.footer_metrics.counter_url | escape }}"
+            alt="Site-wide page view counter"
+            referrerpolicy="no-referrer"
+            style="display: block; height: 16px; width: auto"
+          >
+        </span>
+      {% endif %}
+    </div>
+    <script defer src="{{ '/assets/js/footer-metrics.js' | relative_url }}"></script>
+  {% endif %}
+{% endcapture %}
+
+{% if site.footer_fixed %}
+  <footer class="fixed-bottom" role="contentinfo">
+    <div class="container mt-0">
+      {{ footer_contents }}
+    </div>
+  </footer>
+{% else %}
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+    {% if site.newsletter.enabled %}
+      {% if site.plugins contains 'al_newsletter' %}
+        {% include plugins/al_newsletter_form_center.liquid %}
+      {% else %}
+        {% include newsletter.liquid %}
+      {% endif %}
+    {% endif %}
+
+    <div class="container">
+      {{ footer_contents }}
+    </div>
+  </footer>
+{% endif %}
