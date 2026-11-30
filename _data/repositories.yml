@@ -1,14 +1,12 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - wzgig
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - wzgig/Zicheng-Wang.github.io
+  - wzgig/Resume
+  - wzgig/pmsg-electrical-model-linearization
+  - wzgig/Vector-fitting-and-equivalent-circuit-transformation
+  - wzgig/Grid-following-permanent-magnet-direct-drive-wind-turbine
+  - wzgig/Support-vector-machines-are-used-for-impedance-prediction
