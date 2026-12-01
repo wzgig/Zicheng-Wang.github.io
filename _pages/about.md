@@ -6,7 +6,7 @@ subtitle: Undergraduate student at Changsha University of Science and Technology
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: zicheng-wang-profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Changsha University of Science and Technology</p>
