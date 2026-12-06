@@ -29,7 +29,7 @@ pagination:
   </div>
   {% endif %}
 
-<p class="text-center mb-3"><a href="{{ '/blog/diary/' | relative_url }}">Diary</a></p>
+<p class="text-center mb-3"><a href="{{ '/blog/diary/' | relative_url }}">🔒 Diary</a></p>
 
 {% if site.display_tags and site.display_tags.size > 0 or site.display_categories and site.display_categories.size > 0 %}
 
