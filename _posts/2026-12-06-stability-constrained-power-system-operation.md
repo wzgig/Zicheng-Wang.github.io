@@ -8,6 +8,8 @@ tags: [power-system-scheduling, power-system-stability, optimization]
 related_posts: false
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/stability-dispatch.css' | relative_url }}">
+
 这个方向可以称为 **Stability-Constrained Power System Operation**，即稳定性约束下的电力系统运行优化。
 
 它的核心科学问题是：如何将毫秒级、秒级的复杂动态稳定性问题，转化为分钟级、小时级优化调度中可计算、可求解的数学约束。
@@ -47,6 +49,8 @@ related_posts: false
 
 传统电力系统优化调度主要包括以下几类问题。
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 调度问题 | 英文缩写 | 主要决策内容 |
 | --- | --- | --- |
 | 机组组合 | UC | 哪些发电机开机、哪些停机 |
@@ -55,7 +59,8 @@ related_posts: false
 | 安全约束机组组合 | SCUC | 考虑预设故障等安全要求的机组组合 |
 | 安全约束经济调度 | SCED | 考虑安全要求的经济出力分配 |
 | 安全约束最优潮流 | SCOPF | 考虑预设故障等安全要求的最优潮流 |
-{: .table-responsive }
+
+</div>
 
 以一个基本的机组组合问题为例，其目标函数为：
 
@@ -103,11 +108,15 @@ $$
 
 **两种满足功率平衡的调度方案**
 
+<div class="dispatch-table-scroll" role="region" aria-label="两种调度方案比较" tabindex="0" markdown="1">
+
 | 调度方案 | 总出力 | 新能源 | 同步发电机 |
 | --- | ---: | ---: | ---: |
 | **方案 A：经济性优先** | 1000 MW | 800 MW（80%） | 200 MW（20%） |
 | **方案 B：兼顾稳定性** | 1000 MW | 600 MW（60%） | 400 MW（40%） |
-{: .table-responsive }
+{: .dispatch-wide-table }
+
+</div>
 
 *假设新能源边际成本更低，且主要采用不提供有效惯量支撑的跟网型控制。*
 
@@ -145,11 +154,19 @@ $$
 
 电力系统优化调度和稳定性分析，通常处于完全不同的时间尺度。
 
-![电力系统运行与动态稳定性的时间尺度]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-01.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![电力系统运行与动态稳定性的时间尺度]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-01.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 1　电力系统运行与动态稳定性的时间尺度**
 
 *示意图：各类动态过程的时间范围存在重叠，具体尺度取决于设备、控制器和系统特性。*
+
+</figcaption>
+
+</figure>
 
 调度在小时级、分钟级时间尺度上决定：
 
@@ -164,7 +181,11 @@ $$
 
 这里存在一个关键的物理因果关系：
 
-![调度决策与稳定边界的反馈流程]({{ '/assets/img/blog/stability-constrained-power-system-operation/dispatch-stability-feedback.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![调度决策与稳定边界的反馈流程]({{ '/assets/img/blog/stability-constrained-power-system-operation/dispatch-stability-feedback.svg' | relative_url }}?v=2){: .rounded .bg-white .dispatch-flowchart }
+
+</figure>
 
 因此，调度虽然不是直接进行毫秒级控制，却可以通过改变故障发生前的运行条件，影响故障发生后的动态行为。
 
@@ -193,6 +214,8 @@ $$
 
 其中：
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 符号 | 物理含义 |
 | --- | --- |
 | $$ t $$ | 调度时段，例如每 15 分钟 |
@@ -201,7 +224,8 @@ $$
 | $$ \mathbf z $$ | 动态状态变量，如转子角度、转速、控制器状态 |
 | $$ \mathbf v $$ | 代数变量，如节点电压、网络电流 |
 | $$ c $$ | 故障或扰动场景 |
-{: .table-responsive }
+
+</div>
 
 给定调度决策 $$ \mathbf{x}_t $$，就能够确定故障前运行点，进而计算故障后的动态轨迹。
 
@@ -235,11 +259,19 @@ $$
 
 ### 2.3 稳定性约束改变了优化问题的可行域
 
-![静态可行域与稳定可行域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-02.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![静态可行域与稳定可行域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-02.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 2　静态可行域与稳定可行域**
 
 *传统静态可行域 · 稳定可行域 · 示意图：实际系统的稳定边界可能是高维、非凸、不连续的。*
+
+</figcaption>
+
+</figure>
 
 传统优化问题找到的最优点，可能处于静态可行域内，却处于动态稳定域之外。
 
@@ -256,6 +288,8 @@ IEEE 在 2021 年发表的新版电力系统稳定性分类，在传统功角稳
 
 从优化调度的角度，可以作如下划分。
 
+<div class="dispatch-table-scroll" role="region" aria-label="稳定性类型与对应调度决策" tabindex="0" markdown="1">
+
 | 稳定性类型 | 主要稳定性指标 | 对应调度决策 | 常见优化问题 |
 | --- | --- | --- | --- |
 | 频率稳定 | 惯量、RoCoF、频率最低点 | 开机容量、调频备用、储能 | FCUC、FCED |
@@ -265,7 +299,9 @@ IEEE 在 2021 年发表的新版电力系统稳定性分类，在传统功角稳
 | 动态电压稳定 | 电压跌落、恢复时间 | 动态无功备用、设备运行状态 | 动态电压约束调度 |
 | 变流器驱动稳定 | 特征值、阻抗稳定裕度、系统强度代理指标 | 新能源出力、构网型设备配置、同步机状态 | CDSC-UC、相关 OPF |
 | 谐振稳定 | 谐振模态、阻尼及阻抗特性 | 拓扑、设备组合、控制模式 | 谐振约束运行优化 |
-{: .table-responsive }
+{: .dispatch-wide-table }
+
+</div>
 
 下面分别讨论它们是如何进入调度模型的。
 
@@ -346,11 +382,19 @@ $$
 
 惯量主要决定初始频率下降速度，而系统频率最终会下降到什么程度，还取决于一次调频及快速频率响应的容量和速度。
 
-![故障后的典型频率响应曲线]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-04.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![故障后的典型频率响应曲线]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-04.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 3　故障后的典型频率响应曲线**
 
 *满足频率安全要求 · 频率跌落过大 · 定性示意曲线，并非真实电网仿真结果。*
+
+</figcaption>
+
+</figure>
 
 频率最低点约束通常表示为：
 
@@ -436,6 +480,8 @@ $$
 
 两个方案均具有 200 MW 的调频容量，但是响应速度不同。
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 指标 | 较慢调频 | 快速调频 |
 | --- | ---: | ---: |
 | 响应容量 | 200 MW | 200 MW |
@@ -444,7 +490,8 @@ $$
 | 达到频率最低点的时间 | 2.5 s | 0.5 s |
 | 频率最大跌落 | 1.042 Hz | 0.208 Hz |
 | 频率最低点 | 48.958 Hz | 49.792 Hz |
-{: .table-responsive }
+
+</div>
 
 可以发现，虽然两种方案具有相同的惯量和调频容量，但频率安全效果差异很大。
 
@@ -479,12 +526,15 @@ $$
 
 因此，一个典型的频率安全调度模型，至少同时考虑：
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 频率安全约束 | 主要作用 |
 | --- | --- |
 | RoCoF 约束 | 防止频率下降速度过快 |
 | Nadir 约束 | 防止频率跌落超过安全下限 |
 | 准稳态频率约束 | 保证故障后的功率恢复能力 |
-{: .table-responsive }
+
+</div>
 
 ### 4.5 频率稳定约束如何改变新能源调度？
 
@@ -539,11 +589,19 @@ $$
 
 发电机转子加速，功角增大。如果故障切除后不能及时减速，就可能发生失步。
 
-![稳定与失稳的转子功角响应]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-05.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![稳定与失稳的转子功角响应]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-05.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 4　稳定与失稳的转子功角响应**
 
 *示意：不同故障前运行点可能导致完全不同的故障后功角轨迹。*
+
+</figcaption>
+
+</figure>
 
 调度中的发电机初始出力，直接影响故障发生前的功角和加速过程中积累的能量。
 
@@ -587,11 +645,19 @@ $$
 
 其中，$$ \delta_{\mathrm{cl}} $$ 是故障切除时的功角，$$ \delta_u $$ 是相应的故障后不稳定平衡点功角。
 
-![等面积定则与暂态稳定裕度]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-06.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![等面积定则与暂态稳定裕度]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-06.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 5　等面积定则与暂态稳定裕度**
 
 *故障前功角曲线 · 故障期间 · 故障切除后*
+
+</figcaption>
+
+</figure>
 
 在经典等面积定则适用的条件下，可以构建暂态稳定裕度：
 
@@ -632,12 +698,16 @@ $$
 
 假设改变发电机出力后，得到如下结果：
 
+<div class="dispatch-table-scroll" role="region" aria-label="临界切除时间比较" tabindex="0" markdown="1">
+
 | 调度方案 | G1 出力 | G2 出力 | 临界切除时间 | 是否满足150 ms要求 |
 | --- | ---: | ---: | ---: | --- |
 | A | 800 MW | 200 MW | 120 ms | 否 |
 | B | 700 MW | 300 MW | 160 ms | 是 |
 | C | 600 MW | 400 MW | 210 ms | 是 |
-{: .table-responsive }
+{: .dispatch-wide-table }
+
+</div>
 
 这里的数值是说明原理的假设数据，并非实际仿真结果。
 
@@ -679,6 +749,8 @@ $$
 
 例如，假设有：
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 参数 | 数值 |
 | --- | ---: |
 | 调度时段 | 24 |
@@ -686,7 +758,8 @@ $$
 | 单个场景仿真时长 | 10 s |
 | 仿真步长 | 0.01 s |
 | 动态状态变量数量 | 200 |
-{: .table-responsive }
+
+</div>
 
 仅动态状态变量的数量就可能达到：
 
@@ -773,11 +846,19 @@ $$
 }
 $$
 
-![基于特征值的稳定可行域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-07.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![基于特征值的稳定可行域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-07.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 6　基于特征值的稳定可行域**
 
 *部分特征值虽然位于左半平面，但由于阻尼不足或衰减过慢，仍可能不满足运行安全要求。*
+
+</figcaption>
+
+</figure>
 
 ### 6.2 如何将特征值约束写进调度？
 
@@ -829,11 +910,19 @@ $$
 
 区域 A 拥有低成本新能源，区域 B 为负荷中心。当 A 向 B 输送的功率不断增加时，某个区域间振荡模态的阻尼比逐渐下降。
 
-![联络线输送功率与振荡阻尼的关系]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-08.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![联络线输送功率与振荡阻尼的关系]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-08.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 7　联络线输送功率与振荡阻尼的关系**
 
 *假设性关系曲线；实际阻尼比与输电功率之间不一定是单调关系。*
+
+</figcaption>
+
+</figure>
 
 即使联络线的热稳定容量为 2000 MW，也可能由于小扰动稳定性要求，只允许运行在 1500 MW。
 
@@ -868,11 +957,19 @@ $$
 
 ### 7.2 基于 P-V 曲线的电压稳定裕度
 
-![P-V 曲线与电压崩溃临界点]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-09.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![P-V 曲线与电压崩溃临界点]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-09.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 8　P-V 曲线与电压崩溃临界点**
 
 *通过连续潮流等方法确定当前运行点距离电压稳定极限的裕度。*
+
+</figcaption>
+
+</figure>
 
 定义负荷增长参数：
 
@@ -937,11 +1034,19 @@ $$
 
 其中 $$ V_i^{\mathrm{envelope}}(\tau) $$ 表示允许的电压恢复包络。
 
-![动态电压恢复轨迹]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-10.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![动态电压恢复轨迹]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-10.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 9　动态电压恢复轨迹**
 
 *定性示意：故障后的电压轨迹需要满足相应的动态电压恢复标准，而非仅满足故障前的电压上下限。*
+
+</figcaption>
+
+</figure>
 
 这类约束尤其适合研究新能源、储能和动态无功补偿设备的协同优化调度。
 
@@ -1014,13 +1119,16 @@ $$
 
 未来则可以进一步考虑储能所提供的稳定性服务。
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 稳定性服务 | 调度内容 |
 | --- | --- |
 | 能量服务 | 充放电、削峰填谷、能量平衡 |
 | 频率支撑 | 快速频率响应、虚拟惯量 |
 | 电压支撑 | 动态无功、故障后电压恢复 |
 | 构网支撑 | 建立电压和频率参考、增强电网运行韧性 |
-{: .table-responsive }
+
+</div>
 
 由此，储能调度的决策变量可以进一步扩展为：
 
@@ -1151,7 +1259,11 @@ $$
 
 **稳定性约束调度的迭代求解框架**
 
-![稳定性校验与分解算法流程]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-assessment-decomposition.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![稳定性校验与分解算法流程]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-assessment-decomposition.svg' | relative_url }}?v=2){: .rounded .bg-white .dispatch-flowchart }
+
+</figure>
 
 假设在第 $$ k $$ 次迭代中发现某个故障场景不满足稳定性约束。
 
@@ -1200,17 +1312,33 @@ $$
 
 其中 $$ \varepsilon $$ 是用于降低代理模型误差风险的安全裕度。
 
-![动态仿真样本]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-11.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![动态仿真样本]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-11.svg' | relative_url }}){: .rounded .bg-white .dispatch-small-chart }
+
+<figcaption markdown="1">
 
 **图 10　动态仿真样本**
 
 *学习稳定与不稳定运行点的分布*
 
-![可嵌入优化的稳定域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-12.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+</figcaption>
+
+</figure>
+
+<figure class="dispatch-figure" markdown="1">
+
+![可嵌入优化的稳定域]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-12.svg' | relative_url }}){: .rounded .bg-white .dispatch-small-chart }
+
+<figcaption markdown="1">
 
 **图 11　可嵌入优化的稳定域**
 
 *提取保守的稳定性边界约束*
+
+</figcaption>
+
+</figure>
 
 这里有一个非常重要的区别：
 
@@ -1275,6 +1403,8 @@ $$
 
 ### 9.7 不同方法的综合比较
 
+<div class="dispatch-table-scroll" role="region" aria-label="稳定性约束求解方法比较" tabindex="0" markdown="1">
+
 | 方法 | 物理可解释性 | 计算效率潜力 | 主要局限 |
 | --- | --- | --- | --- |
 | 解析约束 | 高 | 高 | 依赖动态模型简化 |
@@ -1283,7 +1413,9 @@ $$
 | 分解优化 | 较高 | 较高 | 割的有效性及收敛性 |
 | 数据驱动代理 | 取决于模型 | 较高 | 泛化能力与安全保证 |
 | 动态安全域 | 较高 | 高 | 边界保守性及更新问题 |
-{: .table-responsive }
+{: .dispatch-wide-table }
+
+</div>
 
 这些方法并不是相互排斥的。一个有实际应用潜力的调度框架，往往结合物理解析、数据驱动、分解优化以及最终的高精度动态校验。
 
@@ -1296,9 +1428,17 @@ $$
 
 以一个简化的两区域电力系统为例。
 
-![两区域电力系统与输电极限]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-13.svg' | relative_url }}){: .img-fluid .mx-auto .d-block .rounded .bg-white }
+<figure class="dispatch-figure" markdown="1">
+
+![两区域电力系统与输电极限]({{ '/assets/img/blog/stability-constrained-power-system-operation/stability-dispatch-chat-13.svg' | relative_url }}){: .rounded .bg-white .dispatch-chart }
+
+<figcaption markdown="1">
 
 **图 12　两区域电力系统与输电极限**
+
+</figcaption>
+
+</figure>
 
 传统经济调度模型为：
 
@@ -1328,11 +1468,15 @@ $$
 
 得到如下结果。
 
+<div class="dispatch-table-scroll" role="region" aria-label="两区域调度方案比较" tabindex="0" markdown="1">
+
 | 调度方案 | A 区出力 | B 区出力 | 运行成本 |
 | --- | ---: | ---: | ---: |
 | 传统经济调度 | 900 MW（90%） | 100 MW（10%） | 23,000 元/h |
 | 稳定性约束调度 | 650 MW（65%） | 350 MW（35%） | 30,500 元/h |
-{: .table-responsive }
+{: .dispatch-wide-table }
+
+</div>
 
 **稳定性约束造成的额外运行成本：7,500 元/h**
 
@@ -1421,6 +1565,8 @@ $$
 
 ### 11.2 决策变量
 
+<div class="dispatch-table-scroll" markdown="1">
+
 | 变量 | 含义 |
 | --- | --- |
 | $$ u_{i,t} $$ | 机组开停机状态 |
@@ -1432,7 +1578,8 @@ $$
 | $$ R_{b,t}^{FFR} $$ | 快速频率响应容量 |
 | $$ H_{b,t}^{vir} $$ | 可调虚拟惯量参数 |
 | $$ u_{b,t}^{GFM} $$ | 支持切换的储能构网运行状态 |
-{: .table-responsive }
+
+</div>
 
 ### 11.3 约束体系
 

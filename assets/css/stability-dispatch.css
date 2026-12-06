@@ -1,0 +1,63 @@
+.post-content .dispatch-figure {
+  margin: 1.5rem 0 1.75rem;
+  text-align: center;
+}
+
+.post-content .dispatch-figure img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.post-content .dispatch-figure .dispatch-chart {
+  width: 25rem;
+}
+
+.post-content .dispatch-figure .dispatch-small-chart {
+  width: 12rem;
+}
+
+.post-content .dispatch-figure .dispatch-flowchart {
+  width: auto;
+  max-width: min(100%, 23rem);
+}
+
+.post-content .dispatch-figure figcaption {
+  max-width: 40rem;
+  margin: 0.55rem auto 0;
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.post-content .dispatch-figure figcaption p {
+  margin: 0.2rem 0 0;
+}
+
+.post-content .dispatch-table-scroll {
+  max-width: 100%;
+  margin: 1.25rem 0 1.5rem;
+  overflow-x: auto;
+}
+
+.post-content .dispatch-table-scroll > table {
+  display: table;
+  width: auto;
+  margin: 0 auto;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.post-content .dispatch-table-scroll th,
+.post-content .dispatch-table-scroll td {
+  padding: 0.6rem 0.75rem;
+}
+
+.post-content .dispatch-table-scroll th {
+  white-space: nowrap;
+}
+
+.post-content .dispatch-table-scroll .dispatch-wide-table {
+  min-width: 32rem;
+}
