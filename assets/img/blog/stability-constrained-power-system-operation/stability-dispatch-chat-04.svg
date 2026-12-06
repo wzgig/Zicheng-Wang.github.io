@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 228" width="340" height="228"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>故障后的典型频率响应曲线</title>
+  <rect width="340" height="228" rx="4" fill="#ffffff"/>
+    <path d="M35 15 V190 H325" fill="none" stroke="currentColor" stroke-width="1"/>
+          <line x1="35" x2="325" y1="34" y2="34" stroke="currentColor" opacity=".12"/>
+      <text x="29" y="37" font-size="10" fill="currentColor" text-anchor="end">50.0</text>
+      <line x1="35" x2="325" y1="83" y2="83" stroke="currentColor" opacity=".12"/>
+      <text x="29" y="86" font-size="10" fill="currentColor" text-anchor="end">49.5</text>
+      <line x1="35" x2="325" y1="132" y2="132" stroke="currentColor" opacity=".12"/>
+      <text x="29" y="135" font-size="10" fill="currentColor" text-anchor="end">49.0</text>
+      <line x1="35" x2="325" y1="181" y2="181" stroke="currentColor" opacity=".12"/>
+      <text x="29" y="184" font-size="10" fill="currentColor" text-anchor="end">48.5</text>
+    <path d="M35 34 H70" stroke="#4F8EBD" stroke-width="2.5" fill="none"/>
+    <path d="M70 34 C88 64 104 123 137 126 C164 126 173 92 210 79 S285 66 325 66" stroke="#4F8EBD" stroke-width="2.7" fill="none"/>
+    <path d="M70 34 C83 95 106 176 146 176 C194 176 201 118 245 104 S300 101 325 101" stroke="#C65D49" stroke-width="2.5" stroke-dasharray="5 3" fill="none"/>
+    <line x1="35" x2="325" y1="132" y2="132" stroke="#C69A49" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="321" y="146" font-size="10" fill="#C69A49" text-anchor="end">示例频率安全下限</text>
+    <line x1="70" x2="70" y1="25" y2="190" stroke="currentColor" opacity=".35" stroke-dasharray="3 3"/>
+    <text x="75" y="20" font-size="10" fill="currentColor">故障发生</text>
+    <path d="M74 39 L92 70" stroke="currentColor" stroke-width="1"/>
+    <text x="103" y="48" font-size="10.5" fill="currentColor">RoCoF</text>
+    <circle cx="137" cy="126" r="4" fill="#4F8EBD"/>
+    <text x="136" y="116" font-size="10" fill="#4F8EBD" text-anchor="middle">Nadir</text>
+    <text x="250" y="57" font-size="10" fill="#4F8EBD">准稳态频率</text>
+    <text x="14" y="10" font-size="9.5" fill="currentColor">Hz</text>
+    <text x="180" y="211" font-size="11" fill="currentColor" text-anchor="middle">故障后的时间</text>
+  </svg>

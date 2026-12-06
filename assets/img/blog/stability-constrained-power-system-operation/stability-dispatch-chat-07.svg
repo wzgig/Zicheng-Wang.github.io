@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 252" width="340" height="252"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>基于特征值的稳定可行域</title>
+  <rect width="340" height="252" rx="4" fill="#ffffff"/>
+    <path d="M14 122 H326 M237 12 V232" stroke="currentColor" fill="none" stroke-width="1.2"/>
+    <path d="M22 12 H215 V33 L237 122 L215 211 V232 H22 Z" fill="#579B83" fill-opacity=".13"/>
+    <path d="M210 12 L237 122 L210 232" stroke="#579B83" stroke-dasharray="5 3" stroke-width="1.4" fill="none"/>
+    <line x1="222" x2="222" y1="12" y2="232" stroke="#8793A5" stroke-dasharray="4 4"/>
+          <path d="M80 56 l8 8 M88 56 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M80 180 l8 8 M88 180 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M144 87 l8 8 M152 87 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M144 149 l8 8 M152 149 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M54 118 l8 8 M62 118 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M173 34 l8 8 M181 34 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+      <path d="M173 202 l8 8 M181 202 l-8 8" stroke="#579B83" stroke-width="2.3"/>
+          <path d="M224 54 l8 8 M232 54 l-8 8" stroke="#C65D49" stroke-width="2.3"/>
+      <path d="M224 182 l8 8 M232 182 l-8 8" stroke="#C65D49" stroke-width="2.3"/>
+      <path d="M264 84 l8 8 M272 84 l-8 8" stroke="#C65D49" stroke-width="2.3"/>
+      <path d="M264 152 l8 8 M272 152 l-8 8" stroke="#C65D49" stroke-width="2.3"/>
+    <text x="80" y="23" font-size="10.5" fill="#579B83">满足阻尼与实部约束</text>
+    <text x="247" y="34" font-size="10.5" fill="#C65D49">失稳侧</text>
+    <text x="245" y="12" font-size="10.5" fill="currentColor">Im(λ)</text>
+    <text x="298" y="136" font-size="10.5" fill="currentColor">Re(λ)</text>
+    <text x="240" y="136" font-size="10" fill="currentColor">0</text>
+    <text x="146" y="246" font-size="10" fill="currentColor">特征值复平面</text>
+  </svg>

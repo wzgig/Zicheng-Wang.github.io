@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 278" width="340" height="278"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>静态可行域与稳定可行域</title>
+  <rect width="340" height="278" rx="4" fill="#ffffff"/>
+    <path d="M36 18 V237 H320" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    <path d="M36 14 l-4 8 h8Z M324 237 l-8 -4 v8Z" fill="currentColor"/>
+    <path d="M61 213 L61 98 L133 45 L278 45 L301 142 L264 213 Z" fill="#8793A5" fill-opacity=".17" stroke="#8793A5" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <path d="M61 213 L61 98 L133 45 L168 45 Q190 88 214 112 Q234 150 224 213Z" fill="#579B83" fill-opacity=".28" stroke="#579B83" stroke-width="1.8"/>
+    <path d="M168 45 Q190 88 214 112 Q234 150 224 213" fill="none" stroke="#579B83" stroke-width="2.5"/>
+    <path d="M253 85 L253 94 M248.5 89.5 H257.5" stroke="#C65D49" stroke-width="2.5"/>
+    <circle cx="205" cy="98" r="5" fill="#579B83" stroke="currentColor" stroke-width=".5"/>
+    <path d="M245 96 L212 100" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <path d="M210 100 l7 -4 l1 7 Z" fill="currentColor"/>
+    <text x="259" y="77" font-size="10.5" fill="#C65D49" text-anchor="middle">传统最优点</text>
+    <path d="M151 83 L201 96" stroke="currentColor" opacity=".6"/>
+    <text x="91" y="79" font-size="10.5" fill="currentColor">稳定约束最优点</text>
+    <text x="113" y="155" font-size="12" fill="currentColor">稳定可行域</text>
+    <text x="258" y="160" font-size="10.5" fill="currentColor">不稳定区域</text>
+    <text x="247" y="192" font-size="10" fill="#579B83">稳定边界</text>
+    <path d="M243 188 L226 183" stroke="#579B83"/>
+    <text x="181" y="257" font-size="11" fill="currentColor" text-anchor="middle">发电机组 G1 出力</text>
+    <text transform="translate(15 130) rotate(-90)" font-size="11" fill="currentColor" text-anchor="middle">发电机组 G2 出力</text>
+  </svg>

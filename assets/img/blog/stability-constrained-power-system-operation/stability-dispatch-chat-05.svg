@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 218" width="340" height="218"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>稳定与失稳的转子功角响应</title>
+  <rect width="340" height="218" rx="4" fill="#ffffff"/>
+    <path d="M35 14 V184 H322" stroke="currentColor" fill="none"/>
+    <text x="8" y="10" font-size="10" fill="currentColor">功角</text>
+          <line x1="35" x2="322" y1="42" y2="42" stroke="currentColor" opacity=".1"/>
+      <line x1="35" x2="322" y1="86" y2="86" stroke="currentColor" opacity=".1"/>
+      <line x1="35" x2="322" y1="130" y2="130" stroke="currentColor" opacity=".1"/>
+      <line x1="35" x2="322" y1="174" y2="174" stroke="currentColor" opacity=".1"/>
+    <rect x="65" y="18" width="37" height="166" fill="#C69A49" opacity=".12"/>
+    <path d="M35 153 H65 Q83 151 102 121 C124 62 139 72 163 114 S199 151 222 113 S257 108 276 124 S300 119 322 117" fill="none" stroke="#579B83" stroke-width="2.5"/>
+    <path d="M35 133 H65 Q85 128 102 97 Q145 31 172 8" fill="none" stroke="#C65D49" stroke-width="2.5"/>
+    <text x="180" y="21" font-size="11" fill="#C65D49">持续增大，失步</text>
+    <text x="230" y="101" font-size="10.5" fill="#579B83">振荡逐渐衰减</text>
+    <line x1="65" x2="65" y1="18" y2="184" stroke="currentColor" opacity=".35" stroke-dasharray="4 3"/>
+    <line x1="102" x2="102" y1="18" y2="184" stroke="currentColor" opacity=".35" stroke-dasharray="4 3"/>
+    <text x="83" y="194" font-size="9.5" text-anchor="middle" fill="currentColor">故障期间</text>
+    <text x="218" y="208" font-size="11" text-anchor="middle" fill="currentColor">故障后时间</text>
+  </svg>

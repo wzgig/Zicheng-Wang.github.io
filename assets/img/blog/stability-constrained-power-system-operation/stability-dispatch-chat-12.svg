@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 130" width="150" height="130"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>可嵌入优化的稳定域</title>
+  <rect width="150" height="130" rx="4" fill="#ffffff"/>
+        <path d="M10 5 V118 H145" stroke="currentColor" fill="none" opacity=".7"/>
+        <path d="M11 87 L48 73 L79 58 L111 38 L143 30 V118 H11Z" fill="#579B83" fill-opacity=".2"/>
+        <path d="M11 87 L48 73 L79 58 L111 38 L143 30" stroke="#579B83" stroke-width="2" fill="none"/>
+        <path d="M10 78 Q48 57 72 55 T142 20" stroke="currentColor" stroke-dasharray="4 3" opacity=".5" fill="none"/>
+        <circle cx="80" cy="75" r="4.5" fill="#4F8EBD"/>
+        <text x="84" y="89" font-size="9.5" fill="currentColor">最优点</text>
+      </svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260"
+     color="#202637" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" role="img">
+  <title>等面积定则与暂态稳定裕度</title>
+  <rect width="340" height="260" rx="4" fill="#ffffff"/>
+    <path d="M35 18 V218 H320" stroke="currentColor" fill="none"/>
+    <path d="M35 218 Q170 -140 305 218" stroke="#8793A5" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+    <path d="M35 218 Q170 -32 305 218" stroke="#4F8EBD" stroke-width="2" fill="none"/>
+    <path d="M35 218 Q170 157 305 218" stroke="#C69A49" stroke-width="2" fill="none"/>
+    <path d="M85 126 H145 V188 Q115 188 85 198 Z" fill="#C65D49" fill-opacity=".32"/>
+    <path d="M145 126 L145 96 Q200 72 240 126 Z" fill="#579B83" fill-opacity=".35"/>
+    <line x1="35" x2="305" y1="126" y2="126" stroke="currentColor" stroke-width="1.5"/>
+    <text x="310" y="120" font-size="11" fill="currentColor">Pₘ</text>
+          <line x1="85" x2="85" y1="126" y2="218" stroke="currentColor" opacity=".45" stroke-dasharray="3 3"/>
+      <text x="85" y="232" font-size="11" fill="currentColor" text-anchor="middle">δ₀</text>
+      <line x1="145" x2="145" y1="126" y2="218" stroke="currentColor" opacity=".45" stroke-dasharray="3 3"/>
+      <text x="145" y="232" font-size="11" fill="currentColor" text-anchor="middle">δcl</text>
+      <line x1="240" x2="240" y1="126" y2="218" stroke="currentColor" opacity=".45" stroke-dasharray="3 3"/>
+      <text x="240" y="232" font-size="11" fill="currentColor" text-anchor="middle">δu</text>
+    <text x="113" y="160" font-size="12" fill="#C65D49" text-anchor="middle">Aacc</text>
+    <text x="191" y="112" font-size="12" fill="#579B83" text-anchor="middle">Adec</text>
+    <text x="13" y="15" font-size="11" fill="currentColor">P</text>
+    <text x="322" y="232" font-size="11" fill="currentColor">δ</text>
+    <text x="170" y="254" font-size="11" text-anchor="middle" fill="currentColor">转子功角</text>
+  </svg>
