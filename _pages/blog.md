@@ -29,7 +29,11 @@ pagination:
   </div>
   {% endif %}
 
-<p class="text-center mb-3"><a href="{{ '/blog/diary/' | relative_url }}">🔒 Diary</a></p>
+<link rel="stylesheet" href="{{ '/assets/css/notes-reading.css' | relative_url }}">
+<nav class="notes-links" aria-label="Blog sections">
+  <a href="{{ '/blog/category/optimization-methods/' | relative_url }}">优化方法</a>
+  <a href="{{ '/blog/diary/' | relative_url }}"><span aria-hidden="true">🔒&nbsp;</span> Diary</a>
+</nav>
 
 {% if site.display_tags and site.display_tags.size > 0 or site.display_categories and site.display_categories.size > 0 %}
 
