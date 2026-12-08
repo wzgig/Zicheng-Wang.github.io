@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 优化问题的类型
-date: 2026-12-08 00:00:00 +0800
+date: 2026-12-08 08:00:00 +0800
 lang: zh-CN
 description: 用电力系统算例说明 LP、IP、MILP、NLP 和 MINLP，并以电网扩展为例介绍 Benders 分解。
 tags:
