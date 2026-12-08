@@ -21,6 +21,13 @@
   overflow-x: auto;
 }
 
+.notes-reading mjx-container:not([display="true"]) {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
 .notes-reading .notes-table {
   margin-block: 1rem 1.5rem;
 }
