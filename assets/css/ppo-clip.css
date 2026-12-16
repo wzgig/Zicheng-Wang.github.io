@@ -1,0 +1,125 @@
+.ppo-note .dispatch-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+}
+.ppo-note .dispatch-table-scroll table {
+  width: 100%;
+  white-space: nowrap;
+  font-size: .93rem;
+  font-variant-numeric: tabular-nums;
+}
+.ppo-note .dispatch-table-scroll :is(td, th) { padding: .5rem .6rem; }
+.ppo-note .highlight pre { white-space: pre; overflow-x: auto; }
+.ppo-note > h2 { text-wrap: balance; scroll-margin-top: 7rem; }
+.ppo-note mjx-container:not([display="true"]) { overflow: visible; }
+.ppo-note > ol { padding-inline-start: 1.8rem; }
+.ppo-note > ol li { padding-left: .3rem; }
+.ppo-note > ol li::marker { color: var(--global-theme-color); font-weight: bold; }
+.ppo-note > ol li + li { margin-top: .65rem; }
+.ppo-note .ppo-lab {
+  --left: #057464;
+  --right: #ae481b;
+  margin: 1.4rem 0;
+  padding: clamp(.75rem, 2.8vw, 1.4rem);
+  border-radius: .8rem;
+  border: 1px solid var(--notes-border);
+  background: var(--notes-tint);
+  font-size: .94rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+html[data-theme="dark"] .ppo-lab { --left: #68dbc7; --right: #ffad7b; }
+.ppo-lab #ppo-title {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+  text-align: left;
+  color: inherit;
+}
+.ppo-lab :is(.ppo-head, .ppo-foot, .ppo-values) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem;
+}
+.ppo-lab label { margin: 0; }
+.ppo-lab input {
+  width: 100%;
+  height: 2rem;
+  display: block;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--left);
+}
+.ppo-presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .5rem;
+  margin: .3rem 0 1.2rem;
+}
+.ppo-presets button {
+  background: var(--global-bg-color, #fff);
+  border: 1px solid var(--notes-border);
+  border-radius: .45rem;
+  min-height: 2.45rem;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 600;
+}
+.ppo-presets button:hover { border-color: var(--left); }
+.ppo-presets button[aria-pressed="true"] {
+  background: var(--left);
+  color: var(--global-bg-color, white);
+  border-color: var(--left);
+}
+.ppo-lab :is(input, button):focus-visible {
+  outline: 2px solid var(--left);
+  outline-offset: 3px;
+}
+.ppo-pair, .ppo-result {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+.ppo-left { --curve: var(--left); }
+.ppo-right { --curve: var(--right); }
+.ppo-panel {
+  padding: .75rem;
+  border-radius: .55rem;
+  background: var(--global-bg-color, #fff);
+  border: 1px solid var(--notes-border);
+}
+.ppo-panel strong { color: var(--curve); }
+.ppo-panel svg { width: 100%; display: block; margin: .2rem auto; }
+.ppo-panel text { font: 13px system-ui, sans-serif; fill: currentColor; }
+.ppo-panel path, .ppo-panel line { fill: none; stroke: currentColor; }
+.ppo-panel .ppo-grid { opacity: .2; }
+.ppo-panel .ppo-raw { stroke-width: 1.8; stroke-dasharray: 5 4; opacity: .6; }
+.ppo-panel .ppo-curve { stroke: var(--curve); stroke-width: 3.2; stroke-linejoin: round; }
+.ppo-panel .ppo-guide { stroke: var(--curve); stroke-dasharray: 3 2; }
+.ppo-panel .ppo-limit { fill: var(--curve); font-weight: 700; }
+.ppo-panel circle { fill: var(--curve); stroke: var(--global-bg-color, #fff); stroke-width: 1.8; }
+.ppo-lab .ppo-key { font-size: .875rem; margin: .75rem 0; }
+.ppo-result { text-align: center; padding-top: .8rem; border-top: 1px solid var(--notes-border); }
+.ppo-result b { display: block; font-size: 1.5rem; }
+.ppo-lab .ppo-insight { margin: .6rem 0 0; text-align: center; }
+@media (max-width: 42rem) {
+  .post:has(.ppo-note) .post-title { font-size: 1.8rem; line-height: 1.35; text-wrap: balance; }
+  body:has(.ppo-note) footer.fixed-bottom { position: static; }
+  .ppo-note .ppo-lab { display: flex; flex-direction: column; }
+  .ppo-lab .ppo-pair, .ppo-lab .ppo-key { order: 1; }
+  .ppo-lab .ppo-insight { margin: .3rem 0 .85rem; min-height: 3em; font-size: .89rem; }
+  .ppo-lab .ppo-result { padding: .55rem 0 0; }
+  .ppo-lab .ppo-presets { margin-bottom: .75rem; }
+  .ppo-lab .ppo-key { margin-bottom: .1rem; }
+  .ppo-pair { grid-template-columns: 1fr; }
+  .ppo-panel svg { max-height: 9rem; }
+  .ppo-note .dispatch-table-scroll :is(td, th) {
+    padding: .45rem .24rem;
+    font-size: clamp(.78rem, 3.65vw, .92rem);
+  }
+  .ppo-note > h2 { font-size: 1.43rem; scroll-margin-top: 4.8rem; }
+  .ppo-note > h3 { font-size: 1.18rem; }
+  .ppo-note mjx-container[display="true"] { font-size: 99% !important; }
+}
