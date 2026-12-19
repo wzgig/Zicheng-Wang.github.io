@@ -13,7 +13,6 @@ related_posts: false
 <script defer src="{{ '/assets/js/ielts-speaking.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
 <div class="ielts-note" id="practice">
-<p class="practice-note">完整题库按 Part 编排。已有答案沿用练习定稿，空白题目保留待练。个人经历和偏好中未确认的细节均为练习设定，不代表正式口语评分。</p>
 <nav class="parts" aria-label="口语部分">
 {% for group in site.data.ielts_speaking %}
 <a href="#part{{ group.part }}">Part {{ group.part }} <small>{{ group.questions | size }}</small></a>
@@ -55,15 +54,3 @@ related_posts: false
 </div>
 </div>
 </div>
-
-## 考生回忆中待确认的追问
-
-“有和别人分享吗，为什么”缺少完整原题，暂不填答案。此前将其理解为合住没有依据，不能作为确定答案使用。
-
-“年轻人和老年人谁更会拜访朋友”暂按拜访频率理解，英文问法为练习译写，尚未确认考试原句。
-
-**Do young people or older people visit their friends more often?**
-
-I think young people may meet their friends more often, but they do not always visit their homes. They may meet at restaurants or send messages online. Older people may visit friends at home more often because they usually have more time and enjoy face-to-face conversations.
-
-此段沿用已讨论的练习观点。相关题可参考 P3-318、P3-076、P3-077。
