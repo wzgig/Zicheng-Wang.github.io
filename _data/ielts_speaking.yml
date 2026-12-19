@@ -1,0 +1,676 @@
+- part: 1
+  questions:
+  - id: p1-074
+    question: Have you made any crafts with paper?
+    zh: 你用纸做过手工吗？
+    answer:
+    - Yes, I have. When I was a kid, I used to make paper planes with my friends. We often had little competitions to see
+      whose plane could fly the farthest. It was simple but really fun.
+    translation:
+    - 是的，做过。小时候，我常和朋友一起折纸飞机。我们经常举行小比赛，看看谁的飞机飞得最远。虽然很简单，但真的很有趣。
+  - id: p1-078
+    question: What did you like to do with paper as a child?
+    zh: 你小时候喜欢用纸做什么？
+    answer:
+    - I really liked making paper planes when I was a kid. My friends and I often played with them during breaks at school.
+      I always felt excited when my plane flew farther than theirs.
+    translation:
+    - 我小时候特别喜欢折纸飞机。我和朋友们经常在学校课间玩纸飞机。每当我的飞机比他们的飞得更远时，我都会很兴奋。
+  - id: p1-114
+    question: Is it easy for you to remember people's names?
+    zh: 对你来说，记住别人的名字容易吗？
+    answer:
+    - Not really. I'm much better at remembering faces than names. When I meet someone new, I usually have to hear their name
+      several times before I can remember it.
+    translation:
+    - 不太容易。比起记名字，我更擅长记住长相。认识新朋友时，我通常需要听好几次对方的名字才能记住。
+  - id: p1-115
+    question: How do you remember people's names?
+    zh: 你是怎么记住别人名字的？
+    answer:
+    - I usually repeat their name a few times in my head. I also try to use their name when I talk to them. This makes it
+      easier for me to remember it.
+    translation:
+    - 我通常会在脑海里重复几遍他们的名字。我也会尽量在交谈时叫对方的名字。这样我就更容易记住了。
+  - id: p1-157
+    question: Do you have a favorite teacher?
+    zh: 你有最喜欢的老师吗？
+    answer:
+    - Yes, I do. It's my academic advisor at university. He provides me with a lot of useful information about my field and
+      gives me practical advice on how to improve my skills.
+    translation:
+    - 有。他是我大学的专业导师。他为我提供很多专业相关的有用信息，也会在如何提升能力方面给我具体实用的建议。
+  - id: p1-158
+    question: Do you want to be a teacher in the future?
+    zh: 你以后想当老师吗？
+    answer:
+    - No, I don't think so. I'd like to be an engineer after I graduate. That way, I can use the skills I've learned at university
+      to solve real problems.
+    translation:
+    - 不，我不太想。我想毕业后成为一名工程师。这样我就可以用在大学里学到的技术解决实际问题。
+  - id: p1-154
+    question: Does happy music make you feel more excited?
+    zh: 欢快的音乐会让你感觉更兴奋吗？
+    answer:
+    - Yes, definitely. Upbeat music usually makes me feel more excited. It gives me energy and puts me in a better mood, especially
+      when I'm tired.
+    translation:
+    - 是的，当然。欢快的音乐通常会让我感觉更兴奋。它能给我带来活力，让我的心情变好，尤其是在我累的时候。
+  - id: p1-227
+    question: Are you good at telling jokes?
+    zh: 你擅长讲笑话吗？
+    answer:
+    - Not really. I don't know many jokes. When I'm with my friends, they usually tell jokes, and I just listen and laugh.
+      But by the next day, I can't remember them.
+    translation:
+    - 不太擅长。我知道的笑话不多。和朋友在一起时，通常都是他们讲笑话，我就负责听和笑。但是到了第二天，我就记不住这些笑话了。
+  - id: p1-231
+    question: Are comedy shows popular in your country?
+    zh: 喜剧节目在你的国家受欢迎吗？
+    answer:
+    - Yes, definitely. Comedy shows are quite popular in China. Many people enjoy watching them after a long day at work or
+      school because they can make them laugh and help them relax.
+    translation:
+    - 是的，当然。喜剧节目在中国相当受欢迎。许多人喜欢在一天的工作或学习结束后观看，因为喜剧节目能让他们开怀大笑，帮助他们放松。
+  - id: p1-105
+    question: Is there an advertisement that made an impression on you when you were a child?
+    zh: 有没有哪则广告让小时候的你印象深刻？
+    answer:
+    - Not really. I can’t remember one particular ad from my childhood. I must have seen many on TV, but none of them left
+      a strong impression on me.
+    translation:
+    - 没有特别的。我想不起小时候某一则具体的广告。我应该在电视上看过很多广告，但没有哪一则给我留下很深的印象。
+  - id: p1-108
+    question: What kind of advertising do you like?
+    zh: 你喜欢什么样的广告？
+    answer:
+    - I like short and funny ads that tell a simple story. They’re entertaining and easy to remember. I don’t really like
+      ads that interrupt videos again and again.
+    translation:
+    - 我喜欢简短、有趣，而且能讲一个小故事的广告。它们既有意思，也容易记住。我不太喜欢反复打断视频的广告。
+  - id: p1-221
+    question: What kind of clothes do you like to wear?
+    zh: 你喜欢穿什么样的衣服？
+    answer:
+    - I usually prefer casual and comfortable clothes, like T-shirts and jeans. I wear them most days because they’re easy
+      to move around in. For special occasions, I choose something a little smarter.
+    translation:
+    - 我平时更喜欢穿休闲舒适的衣服，比如 T 恤和牛仔裤。大多数日子我都会穿，因为活动起来很方便。遇到特殊场合时，我会选稍微正式一点的衣服。
+  - id: p1-224
+    question: Do you spend a lot of time choosing clothes?
+    zh: 你会花很多时间挑衣服吗？
+    answer:
+    - No, I don’t. I don’t own many clothes, and most of them are comfortable clothes that I wear often. So it doesn’t take
+      me long to decide what to wear.
+    translation:
+    - 不会。我衣服不多，而且大多数都是我常穿的舒适款，所以我很快就能决定穿什么。
+  - id: p1-079
+    question: How often do you eat fruit and vegetables?
+    zh: 你多久吃一次水果和蔬菜？
+    answer:
+    - I eat vegetables almost every day because they’re good for my health. However, I don’t eat fruit as often. Some fruits
+      are quite sweet, and I’m worried that I might gain weight if I eat too much.
+    translation:
+    - 我几乎每天都会吃蔬菜，因为它们对我的健康有益。不过，我吃水果的频率没有那么高。有些水果比较甜，我担心吃多了容易长胖。
+  - id: p1-083
+    question: Do people in your country like planting vegetables?
+    zh: 在你的国家，人们喜欢种菜吗？
+    answer:
+    - Yes, I think many people in China enjoy growing vegetables, especially older people in the countryside. For example,
+      my grandfather grows tomatoes and potatoes in his yard. He feels proud when our family eats the vegetables he grows
+      himself.
+    translation:
+    - 是的，我认为中国很多人都喜欢种菜，尤其是农村的老年人。例如，我爷爷在院子里种西红柿和土豆。当我们一家人吃到他亲手种的蔬菜时，他会感到很自豪。
+- part: 2
+  questions:
+  - id: p2-006
+    question: Describe a time when you watched a famous person being interviewed.
+    zh: 请描述一次你观看名人访谈的经历。
+    cues:
+    - Who the famous person was
+    - What the interview was about
+    - When and where you watched the interview
+    - And explain how you felt about the interview
+    answer:
+    - I'd like to talk about an interview with Jackie Chan, a well-known actor from Hong Kong.
+    - I watched it on Bilibili a couple of months ago, while I was relaxing at home. I came across it by chance. I clicked
+      on it because I'd seen his action films before and wanted to know more about how he made them.
+    - 'In the interview, he talked about performing dangerous stunts himself. One example was a stunt in Police Story 3: Supercop
+      where he jumped from a building onto a rope ladder hanging from a helicopter. He said that he felt really scared when
+      he did big stunts. I was surprised because I had always thought he was fearless.'
+    - What I liked most was his honesty. He didn't pretend that the stunts were easy. He explained how frightening they could
+      be. This made him seem more human and made the interview more memorable.
+    - It also reminded me of my own experience. I sometimes feel nervous when I give a presentation in English. The interview
+      helped me realize that even brave people can feel afraid. What matters is trying your best despite that feeling. I found
+      it interesting and encouraging.
+    translation:
+    - 我想讲一次关于成龙的采访。他是一位来自香港、很有名的演员。
+    - 大约几个月前，我在家休息时于 B 站看到了这段采访。我是偶然刷到的。以前我看过他的动作电影，所以点开视频，想多了解一些他是怎么拍电影的。
+    - 采访中，他谈到自己亲自完成危险特技的经历。例如，在《警察故事3：超级警察》中，他曾从建筑物上跳到直升机下方悬挂的绳梯上。他说，做大型特技时自己真的会感到很害怕。我很惊讶，因为我以前一直觉得他什么都不怕。
+    - 我最喜欢的是他的坦诚。他没有假装这些特技很容易，而是解释了它们有多吓人。这让我觉得他更真实，也让这次采访更令人难忘。
+    - 这次采访也让我想起自己的经历。有时我用英语做汇报会感到紧张。采访让我意识到，即使勇敢的人也会害怕。重要的是即使有这种感觉，仍然尽力去尝试。我觉得这次采访既有趣又鼓舞人心。
+  - id: p2-037
+    question: Describe an interesting video.
+    zh: 请描述一段有趣的视频。
+    cues:
+    - When and where you watched it
+    - What it is about
+    - Why you watched it
+    - And explain how you feel about it
+    answer:
+    - I'd like to talk about an interesting interview video with Jackie Chan. I watched it on Bilibili a couple of months
+      ago while I was relaxing at home.
+    - 'I clicked on it because I enjoy watching interesting videos, and I have seen some of his action films. In the interview,
+      he talked about the dangerous stunts he did in his movies. He mentioned jumping from a building onto a rope ladder hanging
+      from a helicopter in Police Story 3: Supercop. He said that big stunts could make him feel really scared.'
+    - That surprised me because, in his films, he always looks confident and fearless. I found it interesting to hear him
+      speak honestly about being scared. It made me think about how much effort and courage can be behind an action scene.
+    - I also liked the way he talked about his work. He sounded open and down-to-earth, so the video felt like a real conversation.
+      After watching it, I felt both entertained and encouraged. It reminded me that people can feel nervous and still do
+      something challenging. That's why I still remember this video.
+    translation:
+    - 我想讲一段有趣的成龙采访视频。大约几个月前，我在家休息时于 B 站看到了它。
+    - 我点开视频是因为我喜欢看有趣的视频，而且以前看过他的一些动作电影。采访中，他谈到自己在电影里完成的危险特技。他提到自己曾在《警察故事3：超级警察》中从建筑物上跳到直升机下方悬挂的绳梯上，还说大型特技会让他感到害怕。
+    - 这让我很惊讶，因为在电影里，他看起来总是很自信、什么都不怕。听到他坦诚地谈论害怕，我觉得很有意思。这让我想到，一个动作场面背后可能需要很多努力和勇气。
+    - 我也喜欢他谈工作的方式。他听起来坦率而随和，所以这段视频像一次真实的交谈。看完后，我既觉得有趣，也受到了鼓舞。它提醒我，人们即使感到紧张，仍然可以去做有挑战的事情。这就是我一直记得这段视频的原因。
+  - id: p2-046
+    question: Describe a time when you changed an important opinion of yours.
+    zh: 请描述一次你改变自己某个重要看法的经历。
+    cues:
+    - When you changed your opinion
+    - What the original opinion was
+    - Why you changed it
+    - And explain how you felt about the experience
+    answer:
+    - I'd like to talk about a time when I changed my opinion about being brave.
+    - I used to think that brave people were never afraid. I got this idea from action movies, where the heroes usually look
+      calm in dangerous situations.
+    - 'A couple of months ago, I watched an interview with Jackie Chan on Bilibili. He talked about doing dangerous stunts
+      in his films. He mentioned jumping from a building onto a rope ladder hanging from a helicopter in Police Story 3: Supercop.
+      He said that big stunts made him feel really scared. This surprised me because he is famous for his action films, but
+      he still felt fear.'
+    - The interview changed the way I understood courage. I realized that being brave doesn't mean feeling no fear. It means
+      trying to do something even when you feel scared.
+    - I also thought about giving presentations in English. I sometimes feel nervous before speaking, and I used to think
+      that meant I wasn't confident. Now I know that feeling nervous is normal, and I can still do my best.
+    - I felt glad that I had changed my opinion. It helped me think about fear in a more positive way.
+    translation:
+    - 我想讲一次自己改变对勇敢的看法的经历。
+    - 过去我认为勇敢的人从来不会害怕。我的这种想法来自动作电影，电影里的英雄在危险情况下通常看起来很镇定。
+    - 几个月前，我在 B 站看了一段成龙的采访。他谈到自己在电影里完成危险特技的经历。他提到自己曾在《警察故事3：超级警察》中从建筑物上跳到直升机下方悬挂的绳梯上，还说大型特技会让他感到很害怕。这让我很惊讶，因为他以动作电影闻名，但他也会感到害怕。
+    - 这次采访改变了我对勇气的理解。我意识到勇敢不代表完全没有恐惧，而是即使害怕，也愿意尝试做一件事。
+    - 我也想到了自己用英语做汇报的经历。发言前我有时会紧张，以前我觉得这说明自己不够自信。现在我知道紧张很正常，我仍然可以尽力做好。
+    - 我很高兴自己改变了看法。这让我能更积极地看待恐惧。
+  - id: p2-021
+    question: Describe a popular person.
+    zh: 请描述一位受欢迎的人。
+    cues:
+    - Who this person is
+    - What kind of person he or she is
+    - When you see him/her normally
+    - And explain why you think this person is popular
+    answer:
+    - I'd like to talk about Jackie Chan, a very popular actor from Hong Kong. I usually see him in his films and in video
+      clips online.
+    - Many people know him for his action-comedy films. His movies have exciting stunts and funny moments, so they can entertain
+      many different people. I also think people admire how much effort he puts into his work. He often talks openly about
+      the difficult stunts he has done himself.
+    - 'I once watched an interview with him on Bilibili. He talked about jumping from a building onto a rope ladder hanging
+      from a helicopter in Police Story 3: Supercop. He said that he was really scared during big stunts. I found this interesting
+      because it showed an honest side of him. He seemed talented and down-to-earth in the interview.'
+    - I think he is popular because he has appeared in many well-known films and has a style that people can easily recognize.
+      His mix of action and humor makes him memorable. I enjoy watching clips of him because they are exciting and fun.
+    translation:
+    - 我想讲讲成龙，他是一位来自香港、很受欢迎的演员。我通常在他的电影和网络视频片段中看到他。
+    - 很多人是通过他的动作喜剧电影认识他的。他的电影既有刺激的特技，也有有趣的片段，所以能给不同的人带来娱乐。我也觉得人们欣赏他在工作中付出的努力。他经常坦率地谈到自己亲自完成的高难度特技。
+    - 我曾在 B 站看过一次他的采访。他谈到自己在《警察故事3：超级警察》中从建筑物上跳到直升机下方悬挂的绳梯上，并说做大型特技时自己真的会害怕。我觉得这很有意思，因为这展现了他坦诚的一面。在采访中，他显得既有才华又平易近人。
+    - 我认为他受欢迎，是因为他出演过很多知名电影，而且个人风格很容易辨认。他把动作和幽默结合起来，让人印象深刻。我喜欢看他的视频片段，因为它们既刺激又有趣。
+  - id: p2-040
+    question: Describe a person who loves to grow vegetables at home or in the garden.
+    zh: 请描述一位喜欢在家里或花园里种菜的人。
+    cues:
+    - Who this person is
+    - What vegetables he/she grows
+    - How he/she grows the vegetables
+    - And explain why he/she loves growing vegetables
+    answer:
+    - I’d like to talk about my grandfather, who lives in a small village in the countryside. My parents have taken me to
+      visit him during Chinese New Year since I was little.
+    - He and my grandmother have a small vegetable patch in the yard next to their kitchen. They grow vegetables such as Chinese
+      cabbage, tomatoes and potatoes at different times of the year.
+    - My grandfather goes outside twice a day to look after the plants. He waters them, removes weeds and checks the leaves
+      for insects. When I visit, I sometimes follow him around and help with the watering.
+    - I think he enjoys it because he can see the results of his work. At dinner, he sometimes points to a dish and says,
+      “That came from our garden,” with a big smile. He feels proud that the family can enjoy the food he has grown.
+    - For him, the garden is part of everyday life and a way to care for the family. I find that really lovely, and it makes
+      me appreciate the food on our table.
+    translation:
+    - 我想说说我爷爷。他住在乡下的一个小村庄里。从我小时候起，父母每年春节都会带我去看他。
+    - 爷爷奶奶在厨房旁边的院子里有一小块菜地。他们会根据季节种白菜、西红柿和土豆等蔬菜。
+    - 爷爷每天都会出去两次照料这些菜。他会浇水、除草，还会检查叶子上有没有虫子。我去看他时，有时会跟在他身后帮忙浇水。
+    - 我觉得他喜欢种菜，是因为他能看到自己的劳动成果。吃饭时，他有时会笑着指着一道菜说：“这是咱们自己种的。”家人能吃到他亲手种的菜，他很自豪。
+    - 对他来说，打理菜地是日常生活的一部分，也是照顾家人的一种方式。我觉得这很温馨，也让我更珍惜餐桌上的食物。
+  - id: p2-007
+    question: Describe a happy person you know.
+    zh: 请描述一位你认识的、生活得很快乐的人。
+    cues:
+    - Who this person is
+    - What he/she is like
+    - How he/she shows happiness
+    - And explain why you think he/she is a happy person
+    answer:
+    - I’d like to talk about my grandfather. He lives with my grandmother in a small village, and I’ve visited them during
+      Chinese New Year since I was little.
+    - One thing that makes him happy is looking after his vegetable patch. He grows Chinese cabbage, tomatoes and potatoes,
+      and he checks on the plants twice a day. When I visit, I sometimes join him and help water them.
+    - I notice his happiness most clearly when we have a family meal. If a dish contains vegetables from his garden, he points
+      it out with a big smile. He is clearly proud that everyone can enjoy something he has grown himself.
+    - I think he’s a happy person because he gets a lot of enjoyment from these everyday activities. Watching the plants grow
+      and sharing the vegetables with his family seem to mean a great deal to him. That’s the side of him I remember most
+      when I think about this topic.
+    translation:
+    - 我想说说我爷爷。他和奶奶住在一个小村庄里。从小到大，我每年春节都会去看他们。
+    - 照料菜地是爷爷的一大乐趣。他种白菜、西红柿和土豆，每天都去看两次。我去看他时，有时也会跟着去帮忙浇水。
+    - 全家人一起吃饭时，我最能看出他有多开心。只要桌上有自家种的菜，他就会笑着指给大家看。大家都能吃到他亲手种的菜，他显然很自豪。
+    - 我觉得爷爷生活得很快乐，因为这些日常小事就能给他带来很多乐趣。看着菜一点点长大，再和家人一起分享，对他来说似乎特别有意义。说到这个话题，我最先想到的就是爷爷的这一面。
+  - id: p2-011
+    question: Describe someone who is older than you that you admire.
+    zh: 请描述一位年纪比你大、令你钦佩的人。
+    cues:
+    - Who this person is
+    - How you knew this person
+    - What kinds of things you like to do together
+    - and explain how you feel about this person
+    answer:
+    - The person I’d like to talk about is my grandfather. He lives in a small village with my grandmother, and I’ve known
+      him all my life. My parents have taken me to visit them during Chinese New Year since I was little.
+    - One activity we sometimes do together is looking after his vegetable patch. He goes outside twice a day to water the
+      plants, remove weeds and check for insects. I sometimes follow him around and help with the watering.
+    - What I admire is the care he puts into this small part of family life. He takes time to look after the vegetables, and
+      he feels proud when the family eats them. At dinner, he often points to a dish from the garden with a big smile.
+    - I respect the way he shows his care through these everyday actions. Spending time with him also makes me appreciate
+      the food on our table. That’s why I chose him as an older person I admire.
+    translation:
+    - 我想说的人是我爷爷。他和奶奶住在一个小村庄里，我从小就认识他。打我记事起，父母每年春节都会带我去看他们。
+    - 我们有时会一起照料菜地。爷爷每天出去两次，给菜浇水、除草、检查有没有虫子。我有时会跟在他身后，帮忙浇水。
+    - 我佩服的是他对家里这件小事这么用心。他花时间把菜照料好，看到家人吃上自己种的菜就很自豪。吃饭时，他常常满脸笑容地指着一道用自家蔬菜做的菜。
+    - 他用这些日常小事表达对家人的关心，这让我很敬佩。和他相处也让我更珍惜餐桌上的食物。所以，说到我钦佩的长辈，我会选他。
+  - id: p2-055
+    question: Describe a home that you like to visit but do not want to live in.
+    zh: 请描述一处你喜欢去做客、却不想住进去的住所。
+    cues:
+    - Where it is
+    - What it is like
+    - Why you like to visit it
+    - And explain why you would not like to live there
+    answer:
+    - I’d like to talk about my grandparents’ house in a small village in the countryside. My parents have taken me there
+      during Chinese New Year since I was little.
+    - It’s a simple brick house with a cosy living room and a yard next to the kitchen. My grandparents use part of the yard
+      to grow vegetables, including Chinese cabbage, tomatoes and potatoes.
+    - What I enjoy most is spending time with them. I sometimes join my grandfather while he waters the plants, and we chat
+      as he works. The house feels especially warm and lively during Chinese New Year, when the family gets together for meals.
+    - However, I wouldn’t want to live there permanently. There aren’t many shops nearby, and buses don’t run very often,
+      so everyday errands would take more planning. I’m used to city life, and most of my friends are in the city as well.
+    - For me, it’s a lovely place to spend the holidays and enjoy time with my family. Living there all year round would be
+      less convenient.
+    translation:
+    - 我想说说爷爷奶奶在乡下小村庄里的家。从小到大，父母每年春节都会带我去那里。
+    - 那是一座朴素的砖房，客厅很温馨，厨房旁边还有个院子。爷爷奶奶在院子里辟了一块地，种白菜、西红柿和土豆等蔬菜。
+    - 我最喜欢的就是和他们一起度过的时光。爷爷浇水时，我有时会陪着他，边干活边聊天。春节期间，全家人聚在一起吃饭，家里格外温暖热闹。
+    - 不过，我不想在那里长住。附近商店不多，公交车班次也少，平时出门办事都得提前安排。我习惯了城市生活，大多数朋友也住在城里。
+    - 对我来说，那里很适合过节，能好好陪陪家人。但要是一年到头都住在那里，生活就没那么方便了。
+  - id: p2-019
+    question: Describe a party for a special event that impressed you a lot
+    zh: 请描述一场为某个特别事件举办、让你印象深刻的聚会。
+    cues:
+    - When and where it was held
+    - What the party was held for
+    - How many people attended it
+    - And explain why it impressed you a lot
+    answer:
+    - I'd like to talk about a birthday party we had for my grandfather last summer.
+    - It was held at my grandparents' house in a small village in the countryside. We organized the party to celebrate my
+      grandfather's 70th birthday.
+    - About fifteen people attended the party, including my parents, my uncles, my aunts and my cousins. Since we live in
+      different cities, we usually only get together during Chinese New Year.
+    - We prepared a big dinner together. Some of the vegetables came from my grandfather's garden, such as tomatoes and potatoes.
+      He was very happy to see everyone enjoying the food he had grown himself.
+    - The most memorable part was when we brought out the birthday cake. We sang Happy Birthday to him and asked him to make
+      a wish.
+    - He looked around and said with a big smile, "I already have everything I want. You're all here."
+    - I was really touched by his words. I realized that spending time with family was the best birthday gift for him.
+    - That's why this party left such a deep impression on me.
+    translation:
+    - 我想讲讲去年夏天我们为爷爷举办的一场生日聚会。
+    - 聚会在乡下一个小村庄里的爷爷奶奶家举行。我们举办这场聚会是为了庆祝爷爷的70岁生日。
+    - 大约有15个人参加了聚会，包括我的父母、叔叔、阿姨和堂表兄弟姐妹。由于我们住在不同的城市，通常只有在春节期间才能聚在一起。
+    - 我们一起准备了一顿丰盛的晚餐。有些蔬菜来自爷爷的菜园，比如西红柿和土豆。看到大家享用他亲手种的蔬菜，他非常开心。
+    - 最令人难忘的部分是我们拿出生日蛋糕的时候。我们为他唱了生日快乐歌，并让他许一个愿望。
+    - 他环顾四周，面带笑容地说：“我想要的东西已经都有了，你们都在这里。”
+    - 他的话让我非常感动。我意识到，对他来说，和家人共度时光就是最好的生日礼物。
+    - 这就是为什么这场聚会给我留下了如此深刻的印象。
+  - id: p2-038
+    question: Describe a boring place.
+    zh: 请描述一个你觉得无聊的地方。
+    cues:
+    - Where it is
+    - Who you went there with
+    - What you did there
+    - And explain why you think it is a boring place
+    answer:
+    - I’d like to talk about a classroom at my university where I took a compulsory course last semester. I went there twice
+      a week, so it was a place I knew quite well.
+    - The room was fairly plain, with rows of desks and a whiteboard at the front. What made it boring for me was mainly the
+      course itself. It was a general course that had little to do with electrical engineering, my major, and I found it difficult
+      to stay interested.
+    - The teacher spent most of the lesson reading from the slides. There was very little discussion, so I didn’t have many
+      chances to take part. I often felt sleepy, and quite a few classmates worked on assignments for their other subjects.
+    - I still attended because I needed the credits. Whenever I sat in that classroom, though, time seemed to pass very slowly.
+      That’s why it’s the first place that comes to mind when I think of somewhere boring.
+    translation:
+    - 我想说说大学里的一间教室。上学期我每周去那里上两次必修课，所以对那里很熟悉。教室很普通，里面摆着一排排桌子，前面有一块白板。
+    - 我觉得那里无聊，主要是因为课程本身。这是一门通识课，跟我的专业电气工程关系不大，我很难一直保持兴趣。
+    - 老师大部分时间都在照着课件念。课堂上几乎没有讨论，我也没什么机会参与。我常常犯困，不少同学则在写其他科目的作业。
+    - 为了拿到学分，我还是会去上课。可每次坐在那间教室里，我都觉得时间过得特别慢。所以一说到无聊的地方，我首先想到的就是那里。
+  - id: p2-039
+    question: Describe a time when you got up early.
+    zh: 请描述一次你起得很早的经历。
+    cues:
+    - When it was
+    - What you did
+    - Why you got up early
+    - And how you felt about it
+    answer:
+    - I remember one morning last semester when I had to get up early for a compulsory course at university. The course was
+      scheduled first thing in the morning, so I needed to get ready and reach the classroom on time.
+    - I found it quite difficult to get going that morning. The class had little to do with electrical engineering, my major,
+      so I wasn’t particularly looking forward to it. Still, I knew I needed the credits and had to attend.
+    - Once I got to the classroom, I tried to concentrate, but I felt sleepy. The teacher mainly read from the slides, and
+      there was very little discussion to keep us involved. That made it even harder for me to stay awake.
+    - By the end of the lesson, I felt quite tired. This experience stands out because getting up early was already a struggle,
+      and sitting through a class I wasn’t interested in made the morning feel especially long.
+    translation:
+    - 我记得上学期有一天早上，为了去上大学里的一门必修课，我不得不早起。那门课排在早上第一节，我得收拾好自己，准时赶到教室。
+    - 那天早上我好不容易才打起精神。这门课跟我的专业电气工程没多大关系，所以我不怎么期待去上课。不过我知道，为了拿到学分，我必须去。
+    - 到了教室，我努力集中注意力，可还是很困。老师主要是照着课件念，几乎没有能让我们参与的讨论，我就更难保持清醒了。
+    - 下课时，我已经很累了。这次经历让我印象深刻，因为早起本来就很难，还得坐着听完一堂自己不感兴趣的课，整个早晨显得格外漫长。
+  - id: p2-015
+    question: Describe a crowded place you went to.
+    zh: 请描述一个你去过的、人多拥挤的地方。
+    cues:
+    - Where it was
+    - When you went there
+    - Who you went there with
+    - What you did there
+    - And how you felt about it
+    answer:
+    - I’d like to describe a crowded classroom at my university. I went there twice a week last semester for a compulsory
+      course, along with the other students taking it.
+    - The room had rows of desks, and almost every seat was taken. People were sitting close together, with very little spare
+      space between them. The number of students made the classroom feel quite cramped.
+    - I was there to attend a general course. During the lesson, I tried to listen and follow the slides, but I found it difficult
+      to concentrate. Some students around me were doing assignments for other subjects, which added to the distractions.
+    - I felt uncomfortable sitting in such a packed room. The course itself didn’t interest me very much, and the crowded
+      surroundings made the experience less enjoyable. I still went because I needed the credits, but this classroom is a
+      good example of a crowded place I’ve been to.
+    translation:
+    - 我想描述一下我们大学里一间很拥挤的教室。上学期，我每周去那里两次，和其他选了这门必修课的同学一起上课。
+    - 教室里摆着一排排课桌，几乎座无虚席。大家挨得很近，彼此之间几乎没有空隙。人一多，教室就显得很挤。
+    - 我去那里上的是一门通识课。上课时，我努力听讲、跟着老师看课件，却很难集中注意力。身边还有同学在写其他科目的作业，让我更容易分心。
+    - 坐在这么挤的教室里，我觉得很不舒服。我本来对这门课就没什么兴趣，拥挤的环境让上课变得更难熬。为了拿到学分，我还是照常去上课。说到去过的拥挤场所，这间教室就是个很好的例子。
+  - id: p2-017
+    question: Describe a noisy place you have been to.
+    zh: 请描述一个你去过的、很嘈杂的地方。
+    cues:
+    - Where it is
+    - When you went there
+    - What you did there
+    - And explain why you feel it’s a noisy place
+    answer:
+    - I’d like to talk about a classroom at my university that was often quite noisy. I went there twice a week last semester
+      for a compulsory course.
+    - During the lessons, some students whispered to each other, while others worked on assignments for their main subjects.
+      There was a constant background noise of quiet conversations and rustling paper.
+    - The teacher usually read from the slides, with very little discussion or interaction. I found it hard to stay focused,
+      and the sounds around me kept distracting me whenever I tried to listen.
+    - I often felt tired and frustrated in that classroom. I knew I needed to attend for the credits, so I kept going, but
+      the background noise made the lesson feel even longer. That’s why I remember it as a noisy place, especially when I
+      was trying to concentrate on the class.
+    translation:
+    - 我想说说我们大学里一间经常很吵的教室。上学期，我每周去那里上两次必修课。
+    - 上课时，有些同学在窃窃私语，还有人在写专业课作业。周围一直有低声交谈的声音和翻动纸张的沙沙声。
+    - 老师通常照着课件念，几乎没有讨论和互动。我很难集中注意力，每次想认真听讲，周围的声音都会让我分心。
+    - 在那间教室里，我常常觉得又累又烦。为了拿学分，我知道自己得去上课，所以一直坚持去。可周围的噪声让这堂课显得更漫长了。也正因如此，我一直记得那里很吵，尤其是在我想专心听课的时候。
+  - id: p2-003
+    question: Describe a new skill you learned when you were a child.
+    zh: 请描述一项你小时候学会的新技能。
+    cues:
+    - What the skill was
+    - Who taught you this skill
+    - How you learned it
+    - And explain how you felt about learning the skill
+    answer:
+    - I’d like to talk about learning to grow vegetables with my grandpa when I was a child.
+    - He lived in a small village in Hubei. He had a small garden, and he grew vegetables there. When I visited him, I liked
+      to help him in the garden.
+    - He showed me how to plant seeds and water them. I watched him first, and then I tried it myself. When I needed help,
+      he showed me again. He was very patient, so I enjoyed learning from him.
+    - After that, I went to the garden every day to water the plants. I also wanted to see if they were growing. When I saw
+      the first green leaves, I was really happy. I felt proud because I had grown something myself.
+    - I don’t grow vegetables very often now, but I still remember that experience. I learned something useful, and I enjoyed
+      spending time with my grandpa.
+    translation:
+    - 我想讲讲小时候跟外公学种菜的经历。外公住在湖北的一个小村庄里，他有一小块菜地。我去看他时，喜欢在菜地里帮忙。
+    - 他教我怎么播种、浇水。我先看他做，然后自己试。遇到不会的地方，他就再示范一遍。他很有耐心，所以我很喜欢跟他学。
+    - 从那以后，我每天都去菜地浇水，也想看看菜有没有长大。看到第一批绿叶冒出来时，我特别开心。能亲手种出东西来，我很自豪。
+    - 现在我很少种菜了，但我一直记得那段经历。我学会了一项实用的技能，也很享受和外公在一起的时光。
+  - id: p2-036
+    question: Describe a tall building you like or dislike.
+    zh: 请描述一座你喜欢或不喜欢的高层建筑。
+    cues:
+    - What it is used for
+    - Where it is
+    - What it looks like
+    - And explain why you like/dislike it
+    answer:
+    - I’d like to talk about Kingkey 100, a tall building in Shenzhen. I visited it when I was in my final year of high school.
+    - It contains offices and a hotel, and it has a modern glass exterior and a striking shape. I remember standing on the
+      street and looking up at it. It was so tall that I had to tilt my head back to see the top.
+    - During that visit, I went up to the 95th floor. From there, I could see busy streets and many other buildings across
+      Shenzhen. Seeing the city from that height left a strong impression on me.
+    - I like this building because, to me, it represents Shenzhen’s development. Tall buildings also make good use of limited
+      space in the city centre. The view and the appearance of the building are the two things I remember most, and I’d say
+      it’s one of the buildings that stands out in my mind when I think of Shenzhen.
+    translation:
+    - 我想介绍深圳的一座高楼，京基100。我高三时去过那里。大楼里有办公室和酒店，玻璃外墙很有现代感，造型也很醒目。
+    - 我记得当时站在街上往上看。楼实在太高了，我得把头往后仰才能看到楼顶。
+    - 那次我上了95楼。从那里可以看到深圳繁忙的街道和许多其他建筑。从那么高的地方俯瞰整座城市，给我留下了很深的印象。
+    - 我喜欢这座楼，因为在我看来，它代表了深圳的发展。高楼也能充分利用市中心有限的空间。我印象最深的是楼上的景色和大楼的外观。每当想到深圳，这都是我最先想起的建筑之一。
+  - id: p2-045
+    question: Describe a plan that you had to change recently.
+    zh: 请描述一个你最近不得不改变的计划。
+    cues:
+    - When this happened
+    - What made you change the plan
+    - What the new plan was
+    - And how you felt about the change
+    answer:
+    - I'd like to talk about a dinner plan that I had to change recently.
+    - It happened about two weeks ago. My friend and I planned to have dinner at a restaurant near my home. We had been quite
+      busy with our studies, so we wanted to relax and spend some time together.
+    - However, when we arrived at the restaurant, we found that it was closed. We were both a little disappointed because
+      we had been looking forward to the meal.
+    - Then I came up with an idea. I invited my friend to my place and suggested cooking dinner together.
+    - We went to a nearby supermarket and bought some vegetables, eggs and meat. We also watched a cooking video on Bilibili
+      because neither of us was very good at cooking.
+    - The interesting thing was that we had to pause the video many times because the man in the video was much faster than
+      us. We both found it really funny.
+    - In the end, the food actually tasted better than we expected.
+    - Although I was a little disappointed at first, I was really happy with the change. We spent a lot of time talking and
+      laughing while cooking. I think it was much more interesting than simply eating out.
+    translation:
+    - 我想讲一个最近不得不改变的晚餐计划。
+    - 这件事发生在大约两周前。我和朋友原本计划去我家附近的一家餐厅吃晚饭。我们最近学习都比较忙，所以想放松一下，一起度过一些时间。
+    - 然而，到达餐厅时，我们发现餐厅没有营业。我们都有点失望，因为一直很期待这顿饭。
+    - 然后我想到了一个主意。我邀请朋友来我家，提议一起做晚饭。
+    - 我们去了附近的超市，买了一些蔬菜、鸡蛋和肉。我们还在 B 站看了一个做饭视频，因为我们两个都不太擅长做饭。
+    - 有趣的是，我们不得不多次暂停视频，因为视频里的人动作比我们快多了。我们都觉得很好笑。
+    - 最后，做出来的食物比我们预想的好吃。
+    - 虽然一开始我有点失望，但我对这个变化很满意。做饭时我们聊了很多，也一直说说笑笑。我觉得这比单纯出去吃饭有趣得多。
+- part: 3
+  questions:
+  - id: p3-256
+    question: Do people often change their plans?
+    zh: 人们经常改变计划吗？
+    answer:
+    - Yes, I think people change their plans quite often because unexpected things can happen at any time.
+    - For example, people may plan to go on a trip with their friends at the weekend. However, if it suddenly starts raining
+      heavily, they may have to stay at home or do something indoors instead.
+    - I think it's important to be flexible because things don't always go according to plan.
+    translation:
+    - 是的，我认为人们经常改变计划，因为意想不到的事情随时都可能发生。
+    - 例如，人们可能计划周末和朋友一起旅行。然而，如果突然下起大雨，他们可能不得不待在家里，或者改做室内活动。
+    - 我认为保持灵活很重要，因为事情并不总是按照计划进行。
+  - id: p3-258
+    question: Why do you think parents still make plans for their children nowadays?
+    zh: 你认为现在父母为什么仍然替孩子做计划？
+    answer:
+    - I think the main reason is that parents have more life experience than their children. They want to help their children
+      avoid making mistakes.
+    - For example, some children prefer playing video games to doing their homework. So their parents make study plans for
+      them to help them manage their time better.
+    - Besides, parents are often worried about their children's future, so they want to make sure their children are well
+      prepared for it.
+    translation:
+    - 我认为主要原因是父母比孩子有更多人生经验。他们希望帮助孩子避免犯错。
+    - 例如，有些孩子比起做作业更喜欢玩电子游戏。因此，父母会为他们制定学习计划，帮助他们更好地管理时间。
+    - 此外，父母经常担心孩子的未来，所以希望确保孩子为未来做好准备。
+  - id: p3-259
+    question: How does technology help people make plans?
+    zh: 科技如何帮助人们制订计划？
+    answer:
+    - I think technology makes planning much easier and saves people a lot of time.
+    - For example, when people plan a trip, they can use their phones to compare hotel prices, book tickets and check the
+      weather.
+    - They can also use online maps to find the best routes and see how long it takes to get from one place to another.
+    - With all this information, they can make better plans in a short time.
+    translation:
+    - 我认为科技让制定计划变得容易得多，也为人们节省了很多时间。
+    - 例如，计划旅行时，人们可以用手机比较酒店价格、预订车票和查看天气。
+    - 他们还可以使用在线地图寻找最佳路线，并查看从一个地方到另一个地方需要多长时间。
+    - 有了这些信息，人们就能在短时间内制定更好的计划。
+  - id: p3-261
+    question: Do you think people like the process of making plans more, or the moment of carrying them out?
+    zh: 你认为人们更喜欢制订计划的过程，还是将其付诸实施的那一刻？
+    answer:
+    - I think most people enjoy carrying out their plans more. When people make plans, they have to consider a lot of things,
+      which can sometimes be stressful.
+    - For example, when planning a trip, people need to compare hotel prices, book tickets and decide where to go.
+    - However, once they actually start their trip, they can finally relax and enjoy themselves. I think that's much more
+      exciting.
+    translation:
+    - 我认为大多数人更喜欢执行计划。制定计划时，人们需要考虑很多事情，这有时会让人感到有压力。
+    - 例如，计划旅行时，人们需要比较酒店价格、预订车票并决定去哪里。
+    - 然而，一旦真正开始旅行，他们终于可以放松下来，好好享受。我觉得那更加令人兴奋。
+  - id: p3-031
+    question: What kinds of people are frequently interviewed?
+    zh: 哪些人经常会受到采访？
+    answer:
+    - Celebrities, experts and people involved in important events are often interviewed. Reporters may ask celebrities about
+      their work and experts to explain a topic. Ordinary people may also be interviewed if they have an unusual experience
+      to share. This helps the audience hear different points of view.
+    translation:
+    - 名人、专家和参与重要事件的人经常会接受采访。记者可能会问名人有关他们工作的问题，也会请专家解释某个话题。如果普通人有特别的经历可以分享，他们也可能接受采访。这样观众就能听到不同的观点。
+  - id: p3-032
+    question: What kinds of things do famous people often say in an interview?
+    zh: 名人在接受采访时经常会说些什么？
+    answer:
+    - They often talk about their work, recent projects and personal experiences. They may also share some challenges they
+      have faced. For example, Jackie Chan has talked about doing dangerous stunts and feeling scared sometimes. I think these
+      stories help people see a more personal side of famous people.
+    translation:
+    - 他们经常会谈到自己的工作、近期项目和个人经历，也可能分享遇到过的挑战。比如，成龙谈过自己完成危险特技的经历，以及有时也会感到害怕。我觉得这些故事能让人们看到名人更真实的一面。
+  - id: p3-033
+    question: What can we do to get a job interview?
+    zh: 我们怎样才能获得求职面试的机会？
+    answer:
+    - First, we should prepare a clear résumé that shows our skills and experience. Then we can apply for suitable jobs on
+      company websites or job platforms. It’s also helpful to ask friends or former teachers if they know of any job openings.
+      Before applying, we should adjust our résumé to match the job.
+    translation:
+    - 首先，我们应该准备一份清晰的简历，展示自己的技能和经验。然后可以通过公司网站或招聘平台申请合适的工作。也可以问问朋友或以前的老师是否知道招聘信息。申请前，我们还应该根据职位要求调整简历。
+  - id: p3-036
+    question: What should people wear to a job interview?
+    zh: 求职面试时穿什么合适？
+    answer:
+    - I think people should wear clean, neat clothes that suit the company and the job. For an office job, a simple shirt
+      and trousers would be a good choice. They don’t need to wear expensive clothes, but looking tidy can help them make
+      a good first impression.
+    translation:
+    - 我觉得人们应该穿干净整洁、适合公司和职位的衣服。对于办公室工作，穿简单的衬衫和长裤就很好。不一定要穿很贵的衣服，但整洁的外表有助于给面试官留下好印象。
+  - id: p3-s001
+    question: Are there any differences between how young people and older people celebrate events with parties?
+    zh: 年轻人和年长的人在举办派对庆祝活动方面有什么不同吗？
+    answer:
+    - Yes, I think there are some differences. Young people often prefer lively parties with music and lots of friends, while
+      older people may prefer smaller family gatherings with a nice meal and more time to talk. Of course, it depends on each
+      person, but the atmosphere is often different.
+    translation:
+    - 有，我觉得还是有一些不同的。年轻人通常更喜欢热闹的派对，有音乐，也会邀请很多朋友。年长的人可能更喜欢小型的家庭聚会，一起吃顿饭、聊聊天。当然这也因人而异，不过聚会的氛围通常会有所不同。
+  - id: p3-109
+    question: When do people like to hold a party?
+    zh: 人们喜欢在什么时候举办聚会？
+    answer:
+    - People usually hold parties on special occasions, such as birthdays, weddings or festivals. They often choose a weekend
+      or a holiday so that friends and family have time to come. For example, many families get together during Chinese New
+      Year.
+    translation:
+    - 人们通常会在生日、婚礼或节日等特殊日子举办聚会。他们常选择周末或假期，这样亲朋好友就有时间参加。比如，很多家庭会在春节期间团聚。
+  - id: p3-114
+    question: What festivals are the most important for people in your country?
+    zh: 在你的国家，哪些节日对人们最重要？
+    answer:
+    - I think Chinese New Year is the most important festival in China. Many people travel home to have a reunion dinner with
+      their families, so it’s a special time for people to get together. The Mid-Autumn Festival is also important because
+      families often share mooncakes and spend time together.
+    translation:
+    - 我认为春节是中国最重要的节日。很多人会回家和家人吃团圆饭，所以这是亲人团聚的特别时刻。中秋节也很重要，因为家人通常会一起吃月饼、共度时光。
+  - id: p3-tall-enjoy
+    question: Do people around you like tall buildings? Why?
+    zh: 你身边的人喜欢高楼吗？为什么？
+    answer:
+    - Some of them do. They think tall buildings look modern and make good use of limited land in cities. In Shenzhen, buildings
+      like Kingkey 100 can also give people a sense of pride in their city. Other people are less keen on them because they
+      can block sunlight and make an area feel crowded. So people’s opinions often depend on how these buildings affect their
+      daily lives.
+    short:
+    - Some people like them because they look modern and save space. Others are less keen because they can block sunlight
+      and make an area feel crowded.
+    translation:
+    - 有人喜欢高楼的现代感和节地优势，也有人觉得高楼挡光，让街区显得拥挤。关键在于高楼如何影响日常生活。
+  - id: p3-tall-future
+    question: Do you think there will be more tall buildings in the future? Why?
+    zh: 未来会有更多高楼吗？为什么？
+    answer:
+    - Yes, probably, especially in large cities where land is limited and expensive. Building upwards allows more homes and
+      offices to fit into a smaller area. However, city planners also need to consider transport, public spaces and the quality
+      of life of local residents. So I think we’ll see more tall buildings, with more attention paid to where they are built.
+    short:
+    - Probably, especially in big cities where land is expensive. Tall buildings provide more space, but they need to be supported
+      by good planning and public transport.
+    translation:
+    - 大城市土地有限，向上建能容纳更多住宅和办公室。规划时也要考虑交通、公共空间和居民的生活质量。
+  - id: p3-tall-expand
+    question: Should cities expand outwards, or should we build new separate cities?
+    zh: 城市应该向外扩张，还是另建新城？
+    answer:
+    - I think it depends on the area. Expanding an existing city can make use of its transport and services, but spreading
+      too far may take over farmland and green spaces. Building a new city can reduce pressure on the old one, provided that
+      it has enough jobs, reliable transport and public services. Without those, people may still need to travel to the main
+      city every day.
+    short:
+    - Both can work. Existing cities need room to grow, while new cities can reduce pressure. In either case, jobs, transport
+      and public services need to be planned carefully.
+    translation:
+    - 扩建可以利用现有设施，但可能占用农田。新城能分担压力，前提是就业、交通和公共服务跟得上。
