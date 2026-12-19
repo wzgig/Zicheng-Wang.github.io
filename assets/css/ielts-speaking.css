@@ -1,0 +1,35 @@
+.ielts-note {
+  --accent: var(--global-theme-color, #126764);
+  max-width: 44rem;
+  margin: auto;
+}
+.ielts-note nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: .45rem; }
+.ielts-note nav a, .ielts-note button, .ielts-note .drill a {
+  text-align: center; padding: .55rem .35rem; background: var(--notes-tint);
+  border: 1px solid var(--notes-border); border-radius: .55rem; color: var(--accent); font-weight: 600;
+}
+.ielts-note small { display: block; color: var(--global-text-color); font-weight: 400; }
+.ielts-note .drill:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
+.ielts-note input { min-width: 0; flex: 1 1 10rem; border-radius: .55rem; padding: .55rem; border: 1px solid var(--notes-border); background: var(--global-bg-color); color: inherit; font-size: 16px; }
+.ielts-note button { padding-inline: .9rem; cursor: pointer; }
+.ielts-note [role=status]:not(:empty) { width: 100%; }
+.ielts-note h2 { margin: 2rem 0 1rem; font-size: 1.45rem; }
+.ielts-note h3 { font-size: 1.08rem; margin: 1.6rem 0 .7rem; line-height: 1.55; }
+.ielts-note .prompt { padding: .85rem 1rem .3rem; margin-bottom: 1rem; border: 1px solid var(--notes-border); border-radius: .8rem; }
+.ielts-note .prompt:target { border-color: var(--accent); }
+.ielts-note .code { font: 600 .8rem monospace; letter-spacing: .06em; }
+.ielts-note .ask { margin: .4rem 0; font-size: 1.14rem; font-weight: 600; line-height: 1.45; }
+.ielts-note .cn, .ielts-note ul { font-size: .96rem; margin-bottom: .8rem; }
+.ielts-note ul { padding-left: 1.25rem; }
+.ielts-note details { border-top: 1px solid var(--notes-border); }
+.ielts-note summary, .ielts-note .back { color: var(--accent); cursor: pointer; padding: .6rem 0; min-height: 46px; }
+.ielts-note details div { padding: .8rem; background: var(--notes-tint); border-radius: .45rem; margin-bottom: .7rem; }
+.ielts-note details div[lang=en] { font-size: 1.08rem; line-height: 1.75; }
+.ielts-note details p:last-child { margin-bottom: 0; }
+.ielts-note .back { display: inline-block; }
+.ielts-note, .ielts-note [id] { scroll-margin-top: 5.5rem; }
+.ielts-note {
+  --notes-border: color-mix(in srgb, var(--global-text-color, #222) 18%, transparent);
+  --notes-tint: color-mix(in srgb, var(--accent) 5%, var(--global-bg-color, white));
+  padding-bottom: 5rem;
+}
