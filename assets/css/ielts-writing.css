@@ -54,19 +54,6 @@ html[data-theme="dark"] .writing-guide {
 .writing-guide [tabindex="-1"] {
   scroll-margin-top: 5.5rem;
 }
-.writing-intro {
-  border-bottom: 1px solid var(--writing-rule);
-  padding-bottom: 1.15rem;
-  margin-bottom: 1.45rem;
-}
-.writing-intro strong {
-  color: var(--writing-accent);
-}
-.writing-intro p {
-  max-width: 44rem;
-  color: var(--writing-muted);
-  margin: 0.35rem 0 0;
-}
 .writing-reader {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -188,6 +175,7 @@ html[data-theme="dark"] .writing-guide {
   color: var(--writing-accent);
 }
 .writing-model {
+  margin-top: 0.75rem;
   background: var(--writing-paper);
   border: 0;
   border-radius: 0.45rem;
@@ -199,12 +187,6 @@ html[data-theme="dark"] .writing-guide {
 .writing-model-body h4 {
   font-size: 1rem;
   margin: 0.25rem 0 0.45rem;
-}
-.writing-guide .writing-source,
-.writing-guide .writing-editorial {
-  font-size: 0.79rem;
-  color: var(--writing-muted);
-  margin: 0.85rem 0 0;
 }
 .writing-steps {
   display: flex;
@@ -219,11 +201,6 @@ html[data-theme="dark"] .writing-guide {
   font-size: 0.88rem;
   text-decoration: underline;
   text-underline-offset: 0.15em;
-}
-.writing-guide .writing-editorial {
-  border-top: 1px solid var(--writing-rule);
-  padding-top: 1rem;
-  margin-top: 1.5rem;
 }
 
 @media (min-width: 800px) {

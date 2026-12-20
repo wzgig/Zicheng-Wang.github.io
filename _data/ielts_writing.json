@@ -4,8 +4,6 @@
     "slug": "tourism",
     "title": "旅游与旅行",
     "en": "Tourism & Travel",
-    "source": "DAY01_Tourism_Travel.pdf",
-    "pages": "5, 9–13, 17–30, 38–49",
     "type": "双边讨论",
     "question": "Should tourism be encouraged for the benefits it brings to host communities, or do its drawbacks make it less worthwhile? Discuss both views and give your opinion.",
     "zh": "讨论旅游给东道社区的收益和代价，再说明在什么条件下值得发展。",
@@ -68,16 +66,13 @@
     ],
     "modelTitle": "拥挤如何影响居民",
     "logic": "人数高峰超过服务容量 → 公交难上、垃圾增加 → 居民通勤与公共空间受影响 → 管理应针对高峰。",
-    "model": "Rapid growth in tourism can make everyday life harder for residents of small towns. On a holiday weekend, visitors may fill buses that were originally scheduled to meet local demand, leaving residents waiting longer to get to work. The same peak can leave public bins overflowing before the next collection. Advance booking at the busiest attractions would help spread arrivals across the day, while part of the visitor revenue could fund extra buses and cleaning. These measures would allow the town to benefit from tourism while protecting services that residents rely on.",
-    "practice": "任选「本地经济」或「过度旅游」，写一个 70–100 词的主体段。先写谁受到影响，再补一个能看出影响如何发生的具体场景。"
+    "model": "Rapid growth in tourism can make everyday life harder for residents of small towns. On a holiday weekend, visitors may fill buses that were originally scheduled to meet local demand, leaving residents waiting longer to get to work. The same peak can leave public bins overflowing before the next collection. Advance booking at the busiest attractions would help spread arrivals across the day, while part of the visitor revenue could fund extra buses and cleaning. These measures would allow the town to benefit from tourism while protecting services that residents rely on."
   },
   {
     "day": "02",
     "slug": "education",
     "title": "教育",
     "en": "Education",
-    "source": "DAY02_Education.pdf",
-    "pages": "4, 8–10, 14–33, 46–59",
     "type": "双边讨论",
     "question": "Should schools give priority to academic subjects, or should they attach equal importance to practical skills? Discuss both views and give your opinion.",
     "zh": "比较学术科目与实用技能的重要性，并说明两者在课程中如何分工。",
@@ -145,16 +140,13 @@
     ],
     "modelTitle": "职业教育如何连接课堂与职场",
     "logic": "理论学习 → 有监督的演练 → 发现并纠正偏差 → 入职时能把知识转化为行动。",
-    "model": "Schools can teach practical skills alongside academic subjects by giving students opportunities to apply what they learn. In a vocational healthcare programme, for example, trainees might first study why hygiene matters and then practise preparing equipment in a simulated ward. A supervisor can identify mistakes before the trainees perform the same task with patients. This process makes it easier for learners to see the purpose of the theory and carry it into the workplace. The placement is most valuable when it includes feedback and is linked to what students study in class.",
-    "practice": "从「网络课程如何补充课堂」或「职业教育怎样帮助就业」任选一项，写 80–100 词，并交代一项课堂以外的具体行为。"
+    "model": "Schools can teach practical skills alongside academic subjects by giving students opportunities to apply what they learn. In a vocational healthcare programme, for example, trainees might first study why hygiene matters and then practise preparing equipment in a simulated ward. A supervisor can identify mistakes before the trainees perform the same task with patients. This process makes it easier for learners to see the purpose of the theory and carry it into the workplace. The placement is most valuable when it includes feedback and is linked to what students study in class."
   },
   {
     "day": "03",
     "slug": "media",
     "title": "媒体与广告",
     "en": "Media & Advertising",
-    "source": "DAY03_Media_Advertising.pdf",
-    "pages": "2–13, 14–40, 42–48",
     "type": "讨论题 · 网页自拟",
     "question": "Does advertising encourage people to buy things they do not need, or does it mainly help people make informed choices? Discuss both views and give your opinion.",
     "zh": "这一天的讲义围绕广告如何刺激消费展开。这道题增加了信息价值一侧，供双边练习。",
@@ -227,16 +219,13 @@
     ],
     "modelTitle": "消费欲如何形成",
     "logic": "商品代表身份 → 拥有它似乎能得到认同 → 新需求替代对实用性的判断 → 物品提前更换。",
-    "model": "Advertising can create a reason to buy that has little to do with how well a product works. A sportswear campaign, for example, might show a close group of friends all wearing the same shoes. Viewers who want to feel part of that group may associate the brand with acceptance. Some may then replace shoes that still fit and meet their needs. The extra purchase stems from the social meaning attached to the product, which helps explain how advertising can increase spending even when customers already own suitable alternatives.",
-    "practice": "先用「手段 → 直接作用 → 后果」写一句社交平台的内容推荐，再写一小段解释广告接触怎样改变消费判断。"
+    "model": "Advertising can create a reason to buy that has little to do with how well a product works. A sportswear campaign, for example, might show a close group of friends all wearing the same shoes. Viewers who want to feel part of that group may associate the brand with acceptance. Some may then replace shoes that still fit and meet their needs. The extra purchase stems from the social meaning attached to the product, which helps explain how advertising can increase spending even when customers already own suitable alternatives."
   },
   {
     "day": "04",
     "slug": "transport",
     "title": "交通",
     "en": "Transport",
-    "source": "IELTS_Writing_Day04_Transport.pdf",
-    "pages": "4, 6–8, 11–34, 38–41",
     "type": "双边讨论",
     "question": "Should cities restrict private cars in their centres, or should they tackle congestion by improving public transport? Discuss both views and give your opinion.",
     "zh": "比较限制需求与提供出行替代两种办法，并说明实施条件。",
@@ -309,16 +298,13 @@
     ],
     "modelTitle": "先解决替代出行的可行性",
     "logic": "有出行限制 → 家长仍须准时接送和上班 → 如果公交换乘不稳就继续开车 → 提升班距和接驳后再限车。",
-    "model": "Cities should improve connections between residential areas and workplaces before limiting private cars. A parent who drops a child off at school before work may have to take two buses and wait between them. If either service runs infrequently, a missed connection can make the parent late for work. Running buses more frequently and coordinating the two timetables would make that journey easier to plan. Once the route offers a dependable alternative, restrictions on driving into the centre are more likely to reduce traffic without making ordinary journeys unreasonably difficult.",
-    "practice": "写 80–100 词解释「已有公交时，人们为什么仍开车」。选定一个人群和一趟日常行程，写清哪个环节最不可靠。"
+    "model": "Cities should improve connections between residential areas and workplaces before limiting private cars. A parent who drops a child off at school before work may have to take two buses and wait between them. If either service runs infrequently, a missed connection can make the parent late for work. Running buses more frequently and coordinating the two timetables would make that journey easier to plan. Once the route offers a dependable alternative, restrictions on driving into the centre are more likely to reduce traffic without making ordinary journeys unreasonably difficult."
   },
   {
     "day": "05",
     "slug": "crime",
     "title": "犯罪与惩罚",
     "en": "Crime & Punishment",
-    "source": "IELTS_Writing_Day05_Crime_Punishment.pdf",
-    "pages": "4, 6–8, 11–30, 34–39",
     "type": "双边讨论",
     "question": "Is imprisonment the most effective way to reduce crime, or are education and rehabilitation more effective? Discuss both views and give your opinion.",
     "zh": "区分短期保护公众和出狱后的再犯风险，比较刑罚与矫治能分别解决什么。",
@@ -376,16 +362,13 @@
     ],
     "modelTitle": "把矫治写成可观察的过程",
     "logic": "出狱后缺工作 → 收入不稳 → 狱中训练和出狱衔接降低就业门槛 → 可能降低再犯风险。",
-    "model": "Prison sentences can protect the public, but rehabilitation addresses a different problem: what happens when people return home. Someone who leaves prison without qualifications may struggle to find regular work, particularly if employers are reluctant to hire applicants with a criminal record. Training in prison can help, especially when it leads to a recognised certificate. An adviser who then arranges interviews or connects the applicant with employers can make that training useful after release. Stable work gives former prisoners a way to support themselves and may reduce their risk of offending again.",
-    "practice": "练习青少年是否应与成年人受同等惩罚。先写一句承认必须问责，再写一段解释为什么年龄或改过机会会影响刑罚选择。"
+    "model": "Prison sentences can protect the public, but rehabilitation addresses a different problem: what happens when people return home. Someone who leaves prison without qualifications may struggle to find regular work, particularly if employers are reluctant to hire applicants with a criminal record. Training in prison can help, especially when it leads to a recognised certificate. An adviser who then arranges interviews or connects the applicant with employers can make that training useful after release. Stable work gives former prisoners a way to support themselves and may reduce their risk of offending again."
   },
   {
     "day": "06",
     "slug": "technology",
     "title": "科技",
     "en": "Technology",
-    "source": "IELTS_Writing_Day06_Technology.pdf",
-    "pages": "4, 6–9, 12–30, 35–40",
     "type": "双边讨论",
     "question": "Has digital technology improved everyday life overall, or has it introduced problems that outweigh those benefits? Discuss both views and give your opinion.",
     "zh": "选择可以展开的具体领域，衡量科技增加的机会和随使用方式而来的风险。",
@@ -452,16 +435,13 @@
     ],
     "modelTitle": "在线工具怎样补充课堂",
     "logic": "资源可反复访问 → 学生按需复习 → 教师发现录播难以纠正的误解 → 工具和指导各有用途。",
-    "model": "Digital lessons work particularly well when they supplement classroom teaching. A student who has missed a mathematics class can pause a recording and replay the steps in a difficult example. Yet the recording cannot tell whether the student has understood the method or simply copied it. In class, a teacher can ask the student to solve a similar problem and identify the exact step that causes confusion. Combining access to recordings with this kind of feedback lets students practise independently while still receiving help with mistakes they might not notice themselves.",
-    "practice": "围绕 AI 创造与替代岗位写两句对照。扩写一段时，说明被替代的是哪类任务，以及再培训会怎样帮助具体劳动者。"
+    "model": "Digital lessons work particularly well when they supplement classroom teaching. A student who has missed a mathematics class can pause a recording and replay the steps in a difficult example. Yet the recording cannot tell whether the student has understood the method or simply copied it. In class, a teacher can ask the student to solve a similar problem and identify the exact step that causes confusion. Combining access to recordings with this kind of feedback lets students practise independently while still receiving help with mistakes they might not notice themselves."
   },
   {
     "day": "07",
     "slug": "health",
     "title": "健康",
     "en": "Health",
-    "source": "IELTS_Writing_Day07_Health.pdf",
-    "pages": "2, 4–6, 8–25, 27–31",
     "type": "原因与对策",
     "question": "Why do many people struggle to maintain healthy habits, and what can governments do to make these habits easier to adopt?",
     "zh": "第一问写生活环境中的障碍，第二问给能移除障碍的公共措施。",
@@ -529,16 +509,13 @@
     ],
     "modelTitle": "怎样把运动建议做成可行的选择",
     "logic": "宣传说明价值 → 会费和交通仍是障碍 → 社区中心提供就近免费课 → 开始和坚持都更容易。",
-    "model": "Public health campaigns can encourage regular exercise when local councils give residents a practical way to follow the advice. A poster might explain the benefits of being active, but it will do little for someone who cannot afford gym fees or travel to the nearest sports centre. Free beginner sessions in neighbourhood community centres would remove both barriers. Offering sessions at different times would also help people fit them around work or childcare. Residents could then try exercise without committing to a membership, making it easier to develop a routine they can sustain.",
-    "practice": "写 80–100 词讨论政府是否应资助低收入家庭的基本医疗。用一个就医决策场景展示自付费用怎样改变结果。"
+    "model": "Public health campaigns can encourage regular exercise when local councils give residents a practical way to follow the advice. A poster might explain the benefits of being active, but it will do little for someone who cannot afford gym fees or travel to the nearest sports centre. Free beginner sessions in neighbourhood community centres would remove both barriers. Offering sessions at different times would also help people fit them around work or childcare. Residents could then try exercise without committing to a membership, making it easier to develop a routine they can sustain."
   },
   {
     "day": "08",
     "slug": "work",
     "title": "工作与就业",
     "en": "Work",
-    "source": "IELTS_Writing_Day08_Work.pdf",
-    "pages": "2–6, 8–25, 27–31",
     "type": "问题与对策",
     "question": "What difficulties does automation create for workers, and how can governments and employers help those affected?",
     "zh": "先界定技能错配如何形成，再交代政府和企业能分别提供的支持。",
@@ -610,16 +587,13 @@
     ],
     "modelTitle": "再培训如何解决技能错配",
     "logic": "旧任务消失 → 邻近岗位要求新资格 → 补贴和带薪工时解除成本障碍 → 有机会转岗。",
-    "model": "Retraining can help workers move into new roles when employers introduce automation. A warehouse employee whose sorting duties are taken over by machines may know how the warehouse runs, but lack the qualification needed to service the equipment. Government subsidies could reduce the cost of a maintenance course, while employers could give staff paid time to attend. This matters because workers may be unable to give up wages to study. With those barriers reduced, experienced employees would have a more realistic chance of qualifying for new positions at the same site.",
-    "practice": "围绕「选择工作时高薪是否最重要」写 80–100 词，用具体场景说明工作量、福利或个人时间会怎样影响选择。"
+    "model": "Retraining can help workers move into new roles when employers introduce automation. A warehouse employee whose sorting duties are taken over by machines may know how the warehouse runs, but lack the qualification needed to service the equipment. Government subsidies could reduce the cost of a maintenance course, while employers could give staff paid time to attend. This matters because workers may be unable to give up wages to study. With those barriers reduced, experienced employees would have a more realistic chance of qualifying for new positions at the same site."
   },
   {
     "day": "09",
     "slug": "urbanization",
     "title": "城市化",
     "en": "Urbanization",
-    "source": "IELTS_Writing_Day09_Urbanization.pdf",
-    "pages": "2, 4–8, 9–23, 24–28",
     "type": "问题与对策",
     "question": "What problems can rapid urban growth create for city residents, and what measures can governments take to address them?",
     "zh": "从承压设施或人群着手识别问题，再把解决办法配到具体原因。",
@@ -681,16 +655,13 @@
     ],
     "modelTitle": "为什么交通和住房需要一起规划",
     "logic": "交通改善外围出行 → 低收入居民仍可能住不起就业区 → 保留邻近工作地的低价住房 → 降低通勤负担。",
-    "model": "City governments can manage rapid growth by planning public transport and affordable homes together. If new districts are built without good transport, residents may have to drive into the centre for work. Bus or rail connections can make those trips easier, but they cannot help workers who are priced out of every neighbourhood they serve. Reserving some lower-cost housing near employment centres and stations would give essential workers better access to their jobs. In combination, these policies can improve access to the city while reducing the number of long journeys made by car.",
-    "practice": "写 80–100 词的「问题段」。从住房、诊所、通勤或绿地选一项，说明人口增长如何增加压力，哪类居民最先感受到。"
+    "model": "City governments can manage rapid growth by planning public transport and affordable homes together. If new districts are built without good transport, residents may have to drive into the centre for work. Bus or rail connections can make those trips easier, but they cannot help workers who are priced out of every neighbourhood they serve. Reserving some lower-cost housing near employment centres and stations would give essential workers better access to their jobs. In combination, these policies can improve access to the city while reducing the number of long journeys made by car."
   },
   {
     "day": "10",
     "slug": "ageing",
     "title": "人口老龄化",
     "en": "Ageing Population",
-    "source": "IELTS_Writing_Day10_Elderly.pdf",
-    "pages": "2, 4–8, 9–23, 24–28",
     "type": "挑战与对策",
     "question": "How can an ageing population affect the economy and the support older people need, and what measures could address those pressures?",
     "zh": "兼顾经济稳定和晚年生活需求。选择两个相连的角度，再写对应的政策杠杆。",
@@ -752,16 +723,13 @@
     ],
     "modelTitle": "双轨回应经济压力和生活需求",
     "logic": "自愿延长部分人的工作时间 → 留住经验并延后部分养老金支出 → 无障碍社区增加自主性 → 减轻家庭日常陪同行程。",
-    "model": "Governments can respond to population ageing by offering flexible retirement and making neighbourhoods easier to use. Older workers who choose to move to part-time employment can pass on experience and continue earning without having to maintain a full workload. Separately, step-free routes to shops and clinics would allow some older residents to make everyday trips without relying on relatives. Although accessible infrastructure requires upfront spending, it may reduce the amount of help families have to provide. These policies support people at different stages of later life while easing pressure on both pension budgets and households.",
-    "practice": "以家庭或医疗系统为中心写 80–100 词的问题段。展开一个具体负担，例如上班与陪诊冲突，或长期照护挤占门诊资源。"
+    "model": "Governments can respond to population ageing by offering flexible retirement and making neighbourhoods easier to use. Older workers who choose to move to part-time employment can pass on experience and continue earning without having to maintain a full workload. Separately, step-free routes to shops and clinics would allow some older residents to make everyday trips without relying on relatives. Although accessible infrastructure requires upfront spending, it may reduce the amount of help families have to provide. These policies support people at different stages of later life while easing pressure on both pension budgets and households."
   },
   {
     "day": "11",
     "slug": "culture",
     "title": "文化、艺术与语言",
     "en": "Culture, Art & Language",
-    "source": "IELTS_Writing_Day11_Culture_Art_Language.pdf",
-    "pages": "2, 4–7, 8–24, 25–29",
     "type": "同意程度",
     "question": "Some people argue that learning a global language is sufficient and that protecting minority languages is no longer worth the effort. To what extent do you agree or disagree?",
     "zh": "有人认为掌握一门通用语已经足够，不值得再花力气保护小语种。说明你在多大程度上同意这一观点。",
@@ -824,16 +792,13 @@
     ],
     "modelTitle": "小语种为何值得保护",
     "logic": "语言保存故事和地方知识 → 代际传递保持记忆 → 使用场景消失时传承中断 → 通用语与母语可以并学。",
-    "model": "Protecting minority languages helps communities pass on knowledge and stories that are difficult to preserve in translation. Local expressions, for example, may distinguish landscape features that a global language describes with a single word. When young speakers stop using those expressions, they may lose access to the observations and memories behind them. Schools could offer community-language activities alongside instruction in an international language, allowing students to build both kinds of proficiency. This would give young people wider opportunities for communication while keeping local knowledge in everyday use.",
-    "practice": "围绕「学校应否只重视科学与技术」写 80–100 词。选一个可观察的艺术活动，解释它训练的能力及其价值。"
+    "model": "Protecting minority languages helps communities pass on knowledge and stories that are difficult to preserve in translation. Local expressions, for example, may distinguish landscape features that a global language describes with a single word. When young speakers stop using those expressions, they may lose access to the observations and memories behind them. Schools could offer community-language activities alongside instruction in an international language, allowing students to build both kinds of proficiency. This would give young people wider opportunities for communication while keeping local knowledge in everyday use."
   },
   {
     "day": "12",
     "slug": "government",
     "title": "政府与社会",
     "en": "Government & Society",
-    "source": "IELTS_Writing_Day12_Government_Society.pdf",
-    "pages": "2, 4–7, 8–20, 21–25",
     "type": "同意程度",
     "question": "Should governments fund only services that produce quick economic returns, even if that means reducing support for healthcare and vulnerable households? To what extent do you agree?",
     "zh": "判断是否接受「只看即时回报」的前提，再比较短期兜底与长期公共收益。",
@@ -886,7 +851,6 @@
     ],
     "modelTitle": "公共服务如何产生长期经济收益",
     "logic": "降低就医门槛 → 更早处理疾病 → 失业支持稳定住房 → 人更容易恢复生活并返回岗位。",
-    "model": "Governments should assess healthcare and welfare spending over a longer period than a single budget cycle. An affordable appointment can help a patient seek treatment before a minor condition prevents them from working. Similarly, temporary income support can allow a dismissed worker to keep paying rent while applying for a new job. Without that support, the same person might have to deal with eviction as well as unemployment, making it harder to return to work. By preventing temporary setbacks from becoming lasting problems, basic public services can produce economic benefits alongside their immediate social value.",
-    "practice": "围绕「减税还是维持税率以提供服务」写双边提纲，再写 80–100 词说明一项公共服务如何影响纳税意愿或长期产出。"
+    "model": "Governments should assess healthcare and welfare spending over a longer period than a single budget cycle. An affordable appointment can help a patient seek treatment before a minor condition prevents them from working. Similarly, temporary income support can allow a dismissed worker to keep paying rent while applying for a new job. Without that support, the same person might have to deal with eviction as well as unemployment, making it harder to return to work. By preventing temporary setbacks from becoming lasting problems, basic public services can produce economic benefits alongside their immediate social value."
   }
 ]

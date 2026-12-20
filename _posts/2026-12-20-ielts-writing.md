@@ -3,7 +3,7 @@ layout: post
 title: 雅思作文
 date: 2026-12-20 00:00:00 +0800
 lang: zh-CN
-description: IELTS Writing Task 2 · 12 天主题讲义、论证思路与主体段练习
+description: IELTS Writing Task 2 · 12 个写作主题、论证思路与示范段落
 tags: [ielts, writing]
 categories: [english-learning]
 related_posts: false
@@ -13,11 +13,6 @@ related_posts: false
 <link rel="stylesheet" href="{{ '/assets/css/ielts-writing.css' | relative_url }}">
 
 <div class="writing-guide" lang="zh-CN" markdown="0">
-  <header class="writing-intro">
-    <strong lang="en">IELTS Writing Task 2</strong>
-    <p>12 天练习，从审题到写出一个完整的主体段。按主题选一课，先列出「观点 → 原因 → 例子 → 结果」，动笔后再展开示范对照。</p>
-  </header>
-
   <div class="writing-reader">
     <nav id="writing-contents" class="writing-index" aria-labelledby="writing-index-title" tabindex="-1">
       <h2 id="writing-index-title">主题目录</h2>
@@ -70,9 +65,6 @@ related_posts: false
           </dl>
         </details>
 
-        <h3 class="writing-practice">动笔练习</h3>
-        <p>{{ topic.practice | escape }}</p>
-
         <details class="writing-fold writing-model">
           <summary>示范主体段与思路</summary>
           <div class="writing-model-body">
@@ -81,8 +73,6 @@ related_posts: false
             <p lang="en">{{ topic.model | escape }}</p>
           </div>
         </details>
-
-        <p class="writing-source">讲义对应页 <span lang="en">{{ topic.source | escape }}</span>，第 {{ topic.pages | escape }} 页</p>
 
         <nav class="writing-steps" aria-label="{{ topic.title | escape }}主题导航">
           <a href="#writing-contents">返回目录</a>
@@ -94,8 +84,6 @@ related_posts: false
         </nav>
       </section>
       {% endfor %}
-
-      <p class="writing-editorial">内容按《12 天雅思写作 7+ 计划》整理。练习题为讲义改述或网页自拟，英文示范段落为改写练习稿。</p>
     </div>
   </div>
 </div>
