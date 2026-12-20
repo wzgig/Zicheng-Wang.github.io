@@ -1,0 +1,892 @@
+[
+  {
+    "day": "01",
+    "slug": "tourism",
+    "title": "旅游与旅行",
+    "en": "Tourism & Travel",
+    "source": "DAY01_Tourism_Travel.pdf",
+    "pages": "5, 9–13, 17–30, 38–49",
+    "type": "双边讨论",
+    "question": "Should tourism be encouraged for the benefits it brings to host communities, or do its drawbacks make it less worthwhile? Discuss both views and give your opinion.",
+    "zh": "讨论旅游给东道社区的收益和代价，再说明在什么条件下值得发展。",
+    "plan": "收益段可写游客消费如何支持本地商家。代价段选交通、垃圾或文化商业化中的一个讲透。立场可以是有条件地支持，说明承载力和本地参与为什么重要。",
+    "patterns": [
+      {
+        "name": "利益与代价",
+        "example": "Sustainable tourism requires visitor management so that extra income does not come at the cost of clean beaches."
+      },
+      {
+        "name": "条件触发后果",
+        "example": "When visitor numbers exceed a town’s carrying capacity, residents may find it harder to use local buses."
+      },
+      {
+        "name": "名气与真实性",
+        "example": "A festival may become more popular but less authentic if it is redesigned mainly for visitors."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "本地经济",
+        "reason": "游客在餐饮、住宿和交通上花钱，给小企业带来订单和岗位。",
+        "phrase": "support local businesses"
+      },
+      {
+        "name": "文化交流",
+        "reason": "居民主导的节庆和导览能让游客理解习俗背后的来历。",
+        "phrase": "encourage cultural exchange"
+      },
+      {
+        "name": "数字旅行工具",
+        "reason": "地图、翻译和在线预订能降低独立出行的难度。",
+        "phrase": "plan a trip independently"
+      },
+      {
+        "name": "过度旅游",
+        "reason": "旺季需求集中在少数街区，公交、道路和公共空间同时变挤。",
+        "phrase": "exceed carrying capacity"
+      },
+      {
+        "name": "环境压力",
+        "reason": "垃圾和步道磨损会随游客量上升，尤其在处理能力有限的地区。",
+        "phrase": "put pressure on local ecosystems"
+      },
+      {
+        "name": "文化真实性",
+        "reason": "表演为了迎合游客而缩短或改编时，知名度和文化传承可能朝不同方向变化。",
+        "phrase": "preserve cultural authenticity"
+      },
+      {
+        "name": "公共管理",
+        "reason": "预约分流和把部分旅游收入用于清洁维护，可减少居民承担的成本。",
+        "phrase": "manage visitor flows"
+      },
+      {
+        "name": "生态旅游",
+        "reason": "限制脆弱区域的参观强度，把有导览的旅游收入投向保护。",
+        "phrase": "fund conservation"
+      }
+    ],
+    "modelTitle": "拥挤如何影响居民",
+    "logic": "人数高峰超过服务容量 → 公交难上、垃圾增加 → 居民通勤与公共空间受影响 → 管理应针对高峰。",
+    "model": "Rapid growth in tourism can make everyday life harder for residents of small towns. On a holiday weekend, visitors may fill buses that were originally scheduled to meet local demand, leaving residents waiting longer to get to work. The same peak can leave public bins overflowing before the next collection. Advance booking at the busiest attractions would help spread arrivals across the day, while part of the visitor revenue could fund extra buses and cleaning. These measures would allow the town to benefit from tourism while protecting services that residents rely on.",
+    "practice": "任选「本地经济」或「过度旅游」，写一个 70–100 词的主体段。先写谁受到影响，再补一个能看出影响如何发生的具体场景。"
+  },
+  {
+    "day": "02",
+    "slug": "education",
+    "title": "教育",
+    "en": "Education",
+    "source": "DAY02_Education.pdf",
+    "pages": "4, 8–10, 14–33, 46–59",
+    "type": "双边讨论",
+    "question": "Should schools give priority to academic subjects, or should they attach equal importance to practical skills? Discuss both views and give your opinion.",
+    "zh": "比较学术科目与实用技能的重要性，并说明两者在课程中如何分工。",
+    "plan": "先说明学术基础的用途，例如用科学训练评估证据。再选财务素养或职业实践，解释学生如何把知识用于实际决定。立场可写课程互补。",
+    "patterns": [
+      {
+        "name": "互补关系",
+        "example": "Recorded lessons can complement classroom teaching by giving students time to review difficult material."
+      },
+      {
+        "name": "缩小差距",
+        "example": "Supervised placements can bridge the gap between training and employment by letting students practise job tasks."
+      },
+      {
+        "name": "把能力写成行为",
+        "example": "Science classes develop critical thinking when students compare evidence and explain their conclusions."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "小班与个别指导",
+        "reason": "教师更容易发现同一任务中的不同困难，给出针对性反馈。",
+        "phrase": "give targeted feedback"
+      },
+      {
+        "name": "先广后深",
+        "reason": "广泛课程让学生接触不同领域，随后选修帮助他们深入擅长的方向。",
+        "phrase": "specialise in a subject"
+      },
+      {
+        "name": "在线学习",
+        "reason": "录播让偏远地区或时间有限的学习者有机会按自己的节奏复习。",
+        "phrase": "study at one’s own pace"
+      },
+      {
+        "name": "教育技术",
+        "reason": "即时反馈能提示薄弱环节，教师可以据此调整任务或进一步讲解。",
+        "phrase": "tailor instruction"
+      },
+      {
+        "name": "职业教育",
+        "reason": "模拟训练和实习将理论变成可在岗位上使用的技能。",
+        "phrase": "supervised practical training"
+      },
+      {
+        "name": "学费与公平",
+        "reason": "高学费可能使低收入学生举债或放弃申请，助学金可降低门槛。",
+        "phrase": "means-tested grants"
+      },
+      {
+        "name": "理财教育",
+        "reason": "通过编预算和比较借贷成本，学生可练习做日常财务决定。",
+        "phrase": "build financial literacy"
+      },
+      {
+        "name": "科学与判断",
+        "reason": "要求学生检验假设、评估证据并解释结论，能把判断力写具体。",
+        "phrase": "evaluate evidence"
+      },
+      {
+        "name": "背诵与独立思考",
+        "reason": "记忆能打基础，遇到新问题还要能选择并解释如何运用知识。",
+        "phrase": "apply knowledge to unfamiliar problems"
+      }
+    ],
+    "modelTitle": "职业教育如何连接课堂与职场",
+    "logic": "理论学习 → 有监督的演练 → 发现并纠正偏差 → 入职时能把知识转化为行动。",
+    "model": "Schools can teach practical skills alongside academic subjects by giving students opportunities to apply what they learn. In a vocational healthcare programme, for example, trainees might first study why hygiene matters and then practise preparing equipment in a simulated ward. A supervisor can identify mistakes before the trainees perform the same task with patients. This process makes it easier for learners to see the purpose of the theory and carry it into the workplace. The placement is most valuable when it includes feedback and is linked to what students study in class.",
+    "practice": "从「网络课程如何补充课堂」或「职业教育怎样帮助就业」任选一项，写 80–100 词，并交代一项课堂以外的具体行为。"
+  },
+  {
+    "day": "03",
+    "slug": "media",
+    "title": "媒体与广告",
+    "en": "Media & Advertising",
+    "source": "DAY03_Media_Advertising.pdf",
+    "pages": "2–13, 14–40, 42–48",
+    "type": "讨论题 · 网页自拟",
+    "question": "Does advertising encourage people to buy things they do not need, or does it mainly help people make informed choices? Discuss both views and give your opinion.",
+    "zh": "这一天的讲义围绕广告如何刺激消费展开。这道题增加了信息价值一侧，供双边练习。",
+    "plan": "信息价值可写产品比较，过度消费侧解释广告如何把商品同身份联系起来。结尾交代广告在什么情况下更容易劝服消费者。",
+    "patterns": [
+      {
+        "name": "表层作用与深层影响",
+        "example": "Advertising can both describe a product and influence what consumers think they need."
+      },
+      {
+        "name": "手段、过程与后果",
+        "example": "By showing popular creators using a brand, marketers can make ownership seem socially rewarding, which may encourage impulse buying."
+      },
+      {
+        "name": "条件、结果与原因",
+        "example": "When penalties are rare, misleading claims may persist because firms expect little financial cost."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "制造购买欲",
+        "reason": "重复展示新品的吸引力，使原本没购物计划的人也考虑下单。",
+        "phrase": "encourage unnecessary spending"
+      },
+      {
+        "name": "身份象征",
+        "reason": "把商品和社会地位、群体归属联系起来，让购买像是在表明身份。",
+        "phrase": "turn a product into a status symbol"
+      },
+      {
+        "name": "名人代言",
+        "reason": "消费者可能把对名人的信任转移到产品上，减少对质量的核查。",
+        "phrase": "celebrity endorsements"
+      },
+      {
+        "name": "儿童广告",
+        "reason": "儿童未必能分清内容和商业劝诱，容易把推销当作普通推荐。",
+        "phrase": "distinguish advertising from information"
+      },
+      {
+        "name": "审美标准",
+        "reason": "反复出现的修饰图像会强化比较，可能增加对容貌的焦虑。",
+        "phrase": "promote unrealistic beauty standards"
+      },
+      {
+        "name": "精准广告与隐私",
+        "reason": "按浏览记录投放的广告更加相关，但数据如何被收集和使用需要说明。",
+        "phrase": "obtain informed consent"
+      },
+      {
+        "name": "夸大宣传",
+        "reason": "过度承诺制造错误预期，买家多次遇到落差后会降低对品牌的信任。",
+        "phrase": "make misleading claims"
+      },
+      {
+        "name": "媒体与舆论",
+        "reason": "偏向性叙述和错误信息会改变人们如何理解公共议题。",
+        "phrase": "shape public opinion"
+      },
+      {
+        "name": "监管执行",
+        "reason": "有清晰标准并处罚违规，企业才有理由核验广告说法。",
+        "phrase": "enforce advertising standards"
+      },
+      {
+        "name": "公益广告",
+        "reason": "清楚说明风险并给出可行动的步骤，能帮助公众采用安全习惯。",
+        "phrase": "raise public awareness"
+      }
+    ],
+    "modelTitle": "消费欲如何形成",
+    "logic": "商品代表身份 → 拥有它似乎能得到认同 → 新需求替代对实用性的判断 → 物品提前更换。",
+    "model": "Advertising can create a reason to buy that has little to do with how well a product works. A sportswear campaign, for example, might show a close group of friends all wearing the same shoes. Viewers who want to feel part of that group may associate the brand with acceptance. Some may then replace shoes that still fit and meet their needs. The extra purchase stems from the social meaning attached to the product, which helps explain how advertising can increase spending even when customers already own suitable alternatives.",
+    "practice": "先用「手段 → 直接作用 → 后果」写一句社交平台的内容推荐，再写一小段解释广告接触怎样改变消费判断。"
+  },
+  {
+    "day": "04",
+    "slug": "transport",
+    "title": "交通",
+    "en": "Transport",
+    "source": "IELTS_Writing_Day04_Transport.pdf",
+    "pages": "4, 6–8, 11–34, 38–41",
+    "type": "双边讨论",
+    "question": "Should cities restrict private cars in their centres, or should they tackle congestion by improving public transport? Discuss both views and give your opinion.",
+    "zh": "比较限制需求与提供出行替代两种办法，并说明实施条件。",
+    "plan": "写限车可从腾出道路空间切入。写改善公交时要解释班次、换乘、覆盖如何影响实际选择。若支持先改善公交，交代何时限车才可能见效。",
+    "patterns": [
+      {
+        "name": "从偏好写到现实约束",
+        "example": "Many residents drive because the bus timetable does not match their work hours."
+      },
+      {
+        "name": "政策生效的前提",
+        "example": "Unless late services improve, limits on car use are unlikely to help workers on evening shifts."
+      },
+      {
+        "name": "短期收益与副作用",
+        "example": "Although extra lanes may initially cut delays, they may also attract more drivers onto the same route."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "私家车的实际用途",
+        "reason": "接送孩子、携带物品和多站出行需要灵活调度。",
+        "phrase": "meet practical travel needs"
+      },
+      {
+        "name": "公交可靠性",
+        "reason": "候车和换乘时间不确定时，乘客难以保证准时到达。",
+        "phrase": "provide reliable alternatives"
+      },
+      {
+        "name": "政策与生活需求",
+        "reason": "通勤距离、工作时段和接送需求决定人们能否响应减车号召。",
+        "phrase": "meet commuters’ needs"
+      },
+      {
+        "name": "拥堵与效率",
+        "reason": "长时间堵车浪费通勤和配送时间，也让到达时间难预测。",
+        "phrase": "lose time in traffic"
+      },
+      {
+        "name": "限制用车",
+        "reason": "收费或限制进入可缓解核心区压力，但应考虑缺乏替代方式的人。",
+        "phrase": "restrict car access"
+      },
+      {
+        "name": "扩路与新增需求",
+        "reason": "通行初期更快，可能吸引原来不驾车的人改开车。",
+        "phrase": "induced demand"
+      },
+      {
+        "name": "轨道与载客能力",
+        "reason": "高峰期铁路能集中运送大量乘客，缓解通勤走廊的车流压力。",
+        "phrase": "carry large numbers of passengers"
+      },
+      {
+        "name": "短途骑行",
+        "reason": "连续车道和安全路口能让一部分短程驾车转为骑行。",
+        "phrase": "provide protected cycle lanes"
+      },
+      {
+        "name": "主动通勤与健康",
+        "reason": "步行、骑行可把身体活动嵌入日常出行。",
+        "phrase": "build exercise into daily routines"
+      },
+      {
+        "name": "城市蔓延",
+        "reason": "低密度住宅远离岗位与商店，公交运营困难，居民更依赖汽车。",
+        "phrase": "reduce car dependence"
+      }
+    ],
+    "modelTitle": "先解决替代出行的可行性",
+    "logic": "有出行限制 → 家长仍须准时接送和上班 → 如果公交换乘不稳就继续开车 → 提升班距和接驳后再限车。",
+    "model": "Cities should improve connections between residential areas and workplaces before limiting private cars. A parent who drops a child off at school before work may have to take two buses and wait between them. If either service runs infrequently, a missed connection can make the parent late for work. Running buses more frequently and coordinating the two timetables would make that journey easier to plan. Once the route offers a dependable alternative, restrictions on driving into the centre are more likely to reduce traffic without making ordinary journeys unreasonably difficult.",
+    "practice": "写 80–100 词解释「已有公交时，人们为什么仍开车」。选定一个人群和一趟日常行程，写清哪个环节最不可靠。"
+  },
+  {
+    "day": "05",
+    "slug": "crime",
+    "title": "犯罪与惩罚",
+    "en": "Crime & Punishment",
+    "source": "IELTS_Writing_Day05_Crime_Punishment.pdf",
+    "pages": "4, 6–8, 11–30, 34–39",
+    "type": "双边讨论",
+    "question": "Is imprisonment the most effective way to reduce crime, or are education and rehabilitation more effective? Discuss both views and give your opinion.",
+    "zh": "区分短期保护公众和出狱后的再犯风险，比较刑罚与矫治能分别解决什么。",
+    "plan": "在监禁段解释立即隔离危险人员的作用。矫治段把技能、就业和出狱支持连起来。判断可按风险程度和政策目标给条件。",
+    "patterns": [
+      {
+        "name": "承认收益并限定范围",
+        "example": "Prison can protect the public immediately, although that benefit does not resolve barriers people face on release."
+      },
+      {
+        "name": "措施与两项作用",
+        "example": "By offering supervised training, prisons can teach job skills and build links with local employers."
+      },
+      {
+        "name": "措施遇到根源障碍",
+        "example": "Without stable housing and work after release, longer sentences may have little effect on reoffending."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "监禁和再犯",
+        "reason": "监禁保护公众，但释放后仍可能面临与入狱前相同的生计困境。",
+        "phrase": "reduce reoffending"
+      },
+      {
+        "name": "矫治与重返社会",
+        "reason": "职业培训和持续辅导能帮助有犯罪记录的人找到合法收入。",
+        "phrase": "support reintegration"
+      },
+      {
+        "name": "早期干预",
+        "reason": "给处于辍学或失业风险中的青少年提供教育和家庭支持，可减少进入高风险环境的机会。",
+        "phrase": "provide early intervention"
+      },
+      {
+        "name": "青少年与成年人",
+        "reason": "问责仍然必要，处理方式可考虑年龄、成熟度和改过机会。",
+        "phrase": "proportionate punishment"
+      },
+      {
+        "name": "网络诈骗",
+        "reason": "公众需要识别可疑请求并知道如何报告，平台也应减少欺诈信息的传播。",
+        "phrase": "report online fraud"
+      },
+      {
+        "name": "监控技术",
+        "reason": "监控可协助调查和威慑，但收集范围、用途和保留期限要有约束。",
+        "phrase": "balance public safety and privacy"
+      },
+      {
+        "name": "犯罪报道",
+        "reason": "集中报道罕见的严重案件，可能让读者高估此类案件的普遍程度。",
+        "phrase": "distort perceptions of crime"
+      }
+    ],
+    "modelTitle": "把矫治写成可观察的过程",
+    "logic": "出狱后缺工作 → 收入不稳 → 狱中训练和出狱衔接降低就业门槛 → 可能降低再犯风险。",
+    "model": "Prison sentences can protect the public, but rehabilitation addresses a different problem: what happens when people return home. Someone who leaves prison without qualifications may struggle to find regular work, particularly if employers are reluctant to hire applicants with a criminal record. Training in prison can help, especially when it leads to a recognised certificate. An adviser who then arranges interviews or connects the applicant with employers can make that training useful after release. Stable work gives former prisoners a way to support themselves and may reduce their risk of offending again.",
+    "practice": "练习青少年是否应与成年人受同等惩罚。先写一句承认必须问责，再写一段解释为什么年龄或改过机会会影响刑罚选择。"
+  },
+  {
+    "day": "06",
+    "slug": "technology",
+    "title": "科技",
+    "en": "Technology",
+    "source": "IELTS_Writing_Day06_Technology.pdf",
+    "pages": "4, 6–9, 12–30, 35–40",
+    "type": "双边讨论",
+    "question": "Has digital technology improved everyday life overall, or has it introduced problems that outweigh those benefits? Discuss both views and give your opinion.",
+    "zh": "选择可以展开的具体领域，衡量科技增加的机会和随使用方式而来的风险。",
+    "plan": "可用教育做切入点，先写获得资源的好处，再写判断信息和持续参与为何需要指导。明确你的结论适用在哪些条件下。",
+    "patterns": [
+      {
+        "name": "环境变化与新技能",
+        "example": "As online information becomes easier to find, students need stronger skills in assessing sources."
+      },
+      {
+        "name": "替代与适应",
+        "example": "When machines take over routine tasks, workers without training may struggle to move into new roles."
+      },
+      {
+        "name": "收益与代价并存",
+        "example": "Despite saving time on routine work, AI can increase job insecurity for some employees."
+      },
+      {
+        "name": "新风险与责任",
+        "example": "The privacy risks of large-scale data collection highlight the need for clear limits on reuse."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "数据隐私",
+        "reason": "数据收集和二次使用需要明确目的、必要范围和用户知情。",
+        "phrase": "collect personal data"
+      },
+      {
+        "name": "现代沟通",
+        "reason": "消息和视频能维持远距离联系，但难替代某些面对面交流的线索。",
+        "phrase": "stay in touch across distances"
+      },
+      {
+        "name": "独立思考",
+        "reason": "现成答案降低搜索成本，也可能减少核对证据和自行推理的机会。",
+        "phrase": "evaluate sources independently"
+      },
+      {
+        "name": "在线学习",
+        "reason": "录播提供重复学习和时间灵活性，师生互动可补即时反馈。",
+        "phrase": "access learning resources"
+      },
+      {
+        "name": "人工智能",
+        "reason": "可重复的工作环节更快完成，判断错误和责任归属仍需有人处理。",
+        "phrase": "maintain human oversight"
+      },
+      {
+        "name": "自动化与技能",
+        "reason": "例行岗位缩减后，新技术岗位可能要求不同资格，转岗需要再培训。",
+        "phrase": "reskill displaced workers"
+      },
+      {
+        "name": "设备与专注",
+        "reason": "通知让任务频繁中断，学习者需要时间重新进入原本的推理过程。",
+        "phrase": "interrupt sustained attention"
+      },
+      {
+        "name": "信息过载",
+        "reason": "来源越多，挑选可靠材料和判断优先级的时间成本越高。",
+        "phrase": "cope with information overload"
+      }
+    ],
+    "modelTitle": "在线工具怎样补充课堂",
+    "logic": "资源可反复访问 → 学生按需复习 → 教师发现录播难以纠正的误解 → 工具和指导各有用途。",
+    "model": "Digital lessons work particularly well when they supplement classroom teaching. A student who has missed a mathematics class can pause a recording and replay the steps in a difficult example. Yet the recording cannot tell whether the student has understood the method or simply copied it. In class, a teacher can ask the student to solve a similar problem and identify the exact step that causes confusion. Combining access to recordings with this kind of feedback lets students practise independently while still receiving help with mistakes they might not notice themselves.",
+    "practice": "围绕 AI 创造与替代岗位写两句对照。扩写一段时，说明被替代的是哪类任务，以及再培训会怎样帮助具体劳动者。"
+  },
+  {
+    "day": "07",
+    "slug": "health",
+    "title": "健康",
+    "en": "Health",
+    "source": "IELTS_Writing_Day07_Health.pdf",
+    "pages": "2, 4–6, 8–25, 27–31",
+    "type": "原因与对策",
+    "question": "Why do many people struggle to maintain healthy habits, and what can governments do to make these habits easier to adopt?",
+    "zh": "第一问写生活环境中的障碍，第二问给能移除障碍的公共措施。",
+    "plan": "可以把成本、场地或食品获得作为原因。措施段让每个做法对应一个障碍，例如社区课的就近解决路程，免费解决会费。",
+    "patterns": [
+      {
+        "name": "多个因素的共同解释",
+        "example": "Poor diets can result from high food prices and limited shopping options, both of which restrict everyday choices."
+      },
+      {
+        "name": "让建议变成行动",
+        "example": "Pairing health advice with nearby exercise classes helps people build a routine."
+      },
+      {
+        "name": "服务可及性的实际区别",
+        "example": "For a low-income family, affordable care can determine whether treatment begins early or is delayed."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "均衡饮食",
+        "reason": "用多样食物替代长期依赖高糖高盐选项，可从日常采购环境写起。",
+        "phrase": "maintain a balanced diet"
+      },
+      {
+        "name": "运动与压力",
+        "reason": "把规律活动排进日程，可提供放松和社交机会。",
+        "phrase": "manage stress through exercise"
+      },
+      {
+        "name": "晚年活动",
+        "reason": "设置适合体力和年龄的低门槛课程，有助于老年人维持日常活动能力。",
+        "phrase": "stay active in later life"
+      },
+      {
+        "name": "肥胖的多重成因",
+        "reason": "饮食选择与活动量受食品供应、安全步行条件和工作时间共同影响。",
+        "phrase": "shape dietary choices"
+      },
+      {
+        "name": "高度加工食品",
+        "reason": "便宜、方便且易买的食品，在时间和预算不足时会成为默认选择。",
+        "phrase": "rely on highly processed foods"
+      },
+      {
+        "name": "健康宣传与服务",
+        "reason": "知道有益之后还需要时间、地点和负担得起的活动机会。",
+        "phrase": "turn advice into action"
+      },
+      {
+        "name": "面向儿童的食品营销",
+        "reason": "促销和包装影响儿童偏好，也可能影响家长的购买决定。",
+        "phrase": "restrict marketing to children"
+      },
+      {
+        "name": "公共医疗与账单",
+        "reason": "基本服务获得保障时，家庭较少因费用推迟就诊。",
+        "phrase": "reduce out-of-pocket costs"
+      },
+      {
+        "name": "私立医疗与公平",
+        "reason": "更多服务渠道可能分流部分需求，但能否使用取决于费用和保险覆盖。",
+        "phrase": "improve access to care"
+      }
+    ],
+    "modelTitle": "怎样把运动建议做成可行的选择",
+    "logic": "宣传说明价值 → 会费和交通仍是障碍 → 社区中心提供就近免费课 → 开始和坚持都更容易。",
+    "model": "Public health campaigns can encourage regular exercise when local councils give residents a practical way to follow the advice. A poster might explain the benefits of being active, but it will do little for someone who cannot afford gym fees or travel to the nearest sports centre. Free beginner sessions in neighbourhood community centres would remove both barriers. Offering sessions at different times would also help people fit them around work or childcare. Residents could then try exercise without committing to a membership, making it easier to develop a routine they can sustain.",
+    "practice": "写 80–100 词讨论政府是否应资助低收入家庭的基本医疗。用一个就医决策场景展示自付费用怎样改变结果。"
+  },
+  {
+    "day": "08",
+    "slug": "work",
+    "title": "工作与就业",
+    "en": "Work",
+    "source": "IELTS_Writing_Day08_Work.pdf",
+    "pages": "2–6, 8–25, 27–31",
+    "type": "问题与对策",
+    "question": "What difficulties does automation create for workers, and how can governments and employers help those affected?",
+    "zh": "先界定技能错配如何形成，再交代政府和企业能分别提供的支持。",
+    "plan": "写清自动化替代哪些任务以及新岗位缺什么资格。补贴课程降低费用，带薪学习降低短期收入损失。两种措施应各有作用。",
+    "patterns": [
+      {
+        "name": "让步与风险条件",
+        "example": "Remote work saves commuting time, but frequent evening messages can prevent employees from switching off."
+      },
+      {
+        "name": "长期目标与手段",
+        "example": "Retention may depend more on manageable workloads and reliable benefits than on salary increases alone."
+      },
+      {
+        "name": "趋势与动机",
+        "example": "The spread of flexible schedules reflects demand for greater control over the working day."
+      },
+      {
+        "name": "支持理由与实施条件",
+        "example": "A higher retirement age can retain experienced staff if employers adapt jobs to different physical needs."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "自动化与岗位",
+        "reason": "重复任务被替代后，即使新岗位增加，原员工也未必拥有所需证书和技术。",
+        "phrase": "displace workers"
+      },
+      {
+        "name": "远程办公边界",
+        "reason": "减少通勤是好处，工作消息延伸到晚间则侵占个人时间。",
+        "phrase": "set boundaries around working hours"
+      },
+      {
+        "name": "生活平衡与福利",
+        "reason": "合理工作量、带薪休假和福利有助于留住员工。",
+        "phrase": "improve employee retention"
+      },
+      {
+        "name": "薪酬与满意度",
+        "reason": "高薪能改善财务安全，长期压力和低自主性也会影响是否愿意留任。",
+        "phrase": "manage a demanding workload"
+      },
+      {
+        "name": "职业转型",
+        "reason": "补贴课程、工作指导和带薪学习时间让转岗更可行。",
+        "phrase": "invest in retraining"
+      },
+      {
+        "name": "延后退休的收益",
+        "reason": "愿意继续工作的熟手能保留经验传承，也减少养老金支出压力。",
+        "phrase": "retain experienced employees"
+      },
+      {
+        "name": "延后退休的局限",
+        "reason": "体力劳动者和身体欠佳者的负担不同，需要灵活安排。",
+        "phrase": "accommodate different health needs"
+      },
+      {
+        "name": "高管薪酬与公平",
+        "reason": "承担决策责任可支持较高报酬，差距过大时应解释绩效与分配是否相称。",
+        "phrase": "justify executive pay"
+      },
+      {
+        "name": "零工经济",
+        "reason": "接单方式提供灵活时间，但订单和收入起伏，保障也可能较弱。",
+        "phrase": "face income insecurity"
+      }
+    ],
+    "modelTitle": "再培训如何解决技能错配",
+    "logic": "旧任务消失 → 邻近岗位要求新资格 → 补贴和带薪工时解除成本障碍 → 有机会转岗。",
+    "model": "Retraining can help workers move into new roles when employers introduce automation. A warehouse employee whose sorting duties are taken over by machines may know how the warehouse runs, but lack the qualification needed to service the equipment. Government subsidies could reduce the cost of a maintenance course, while employers could give staff paid time to attend. This matters because workers may be unable to give up wages to study. With those barriers reduced, experienced employees would have a more realistic chance of qualifying for new positions at the same site.",
+    "practice": "围绕「选择工作时高薪是否最重要」写 80–100 词，用具体场景说明工作量、福利或个人时间会怎样影响选择。"
+  },
+  {
+    "day": "09",
+    "slug": "urbanization",
+    "title": "城市化",
+    "en": "Urbanization",
+    "source": "IELTS_Writing_Day09_Urbanization.pdf",
+    "pages": "2, 4–8, 9–23, 24–28",
+    "type": "问题与对策",
+    "question": "What problems can rapid urban growth create for city residents, and what measures can governments take to address them?",
+    "zh": "从承压设施或人群着手识别问题，再把解决办法配到具体原因。",
+    "plan": "住房供给跟不上时可写租金与通勤。对策段可把交通规划和可负担住房连起来，解释为何需要一起做。",
+    "patterns": [
+      {
+        "name": "增长、压力与结果",
+        "example": "Rapid population growth strains local clinics, which can lead to longer waits for appointments."
+      },
+      {
+        "name": "迁移动机与城市收益",
+        "example": "Cities attract workers seeking better jobs, bringing skills and new demand to local businesses."
+      },
+      {
+        "name": "双轨规划干预",
+        "example": "To keep growth manageable, authorities can connect new homes to public transport and reserve land for parks."
+      },
+      {
+        "name": "城市资源集中与代价",
+        "example": "While cities offer wider employment options, outward growth can come at the expense of farmland."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "城乡迁移",
+        "reason": "岗位和服务集中在城市会吸引劳动力，迁出地可能更难维持部分公共服务。",
+        "phrase": "rural-to-urban migration"
+      },
+      {
+        "name": "人口密集与服务",
+        "reason": "住房、学校和诊所供给慢于人口增加时，租金、排队和班额可能上升。",
+        "phrase": "strain public infrastructure"
+      },
+      {
+        "name": "长通勤与车依赖",
+        "reason": "就业和住房远离，公交连不起来时，长距离驾车加剧拥堵。",
+        "phrase": "increase reliance on private cars"
+      },
+      {
+        "name": "扩张生态代价",
+        "reason": "低密度开发延长管网和道路，增加能源消耗并割裂栖息地。",
+        "phrase": "fragment wildlife habitats"
+      },
+      {
+        "name": "绿地和农田流失",
+        "reason": "外围建设占用耕地与公园空间，可能减少遮阴、消暑和休闲机会。",
+        "phrase": "protect green space"
+      },
+      {
+        "name": "可持续规划",
+        "reason": "在新片区提前安排公共交通、节能设施与公共绿地，减少事后补救。",
+        "phrase": "guide orderly growth"
+      },
+      {
+        "name": "可负担住房",
+        "reason": "把低价住房建在就业区附近，能减少必要岗位员工被高租金挤到远郊的概率。",
+        "phrase": "invest in affordable housing"
+      }
+    ],
+    "modelTitle": "为什么交通和住房需要一起规划",
+    "logic": "交通改善外围出行 → 低收入居民仍可能住不起就业区 → 保留邻近工作地的低价住房 → 降低通勤负担。",
+    "model": "City governments can manage rapid growth by planning public transport and affordable homes together. If new districts are built without good transport, residents may have to drive into the centre for work. Bus or rail connections can make those trips easier, but they cannot help workers who are priced out of every neighbourhood they serve. Reserving some lower-cost housing near employment centres and stations would give essential workers better access to their jobs. In combination, these policies can improve access to the city while reducing the number of long journeys made by car.",
+    "practice": "写 80–100 词的「问题段」。从住房、诊所、通勤或绿地选一项，说明人口增长如何增加压力，哪类居民最先感受到。"
+  },
+  {
+    "day": "10",
+    "slug": "ageing",
+    "title": "人口老龄化",
+    "en": "Ageing Population",
+    "source": "IELTS_Writing_Day10_Elderly.pdf",
+    "pages": "2, 4–8, 9–23, 24–28",
+    "type": "挑战与对策",
+    "question": "How can an ageing population affect the economy and the support older people need, and what measures could address those pressures?",
+    "zh": "兼顾经济稳定和晚年生活需求。选择两个相连的角度，再写对应的政策杠杆。",
+    "plan": "挑战段可写缴费人口和长期照护需求的变化。对策段可写自愿灵活退休与适老社区，各自说明能减轻谁的压力。",
+    "patterns": [
+      {
+        "name": "系统承压与财政取舍",
+        "example": "A rising demand for long-term care can strain public budgets and force choices about which services to expand first."
+      },
+      {
+        "name": "投入成本与长期回报",
+        "example": "Although step-free access requires initial funding, it can help older adults travel independently for longer."
+      },
+      {
+        "name": "两项措施与共同目标",
+        "example": "Governments can pair flexible retirement with part-time training, making it easier for willing older staff to remain employed."
+      },
+      {
+        "name": "难题与触发条件",
+        "example": "Social isolation may be particularly serious when people lose everyday contact after leaving work."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "福利财政",
+        "reason": "缴费劳动力减少而医疗、养老金需求上升时，政府面临筹资和支出取舍。",
+        "phrase": "ease pressure on pension funds"
+      },
+      {
+        "name": "慢病照护",
+        "reason": "医院能处理急性问题，长期随访、居家照护和康复需要不同的资源。",
+        "phrase": "provide long-term care"
+      },
+      {
+        "name": "家庭负担与代际摩擦",
+        "reason": "照护占用工作和家庭时间，照护安排也可能因生活习惯不同引发分歧。",
+        "phrase": "share caregiving responsibilities"
+      },
+      {
+        "name": "社交孤立",
+        "reason": "行动不便和丧偶会减少日常交流，接送与社区活动可提供稳定联系。",
+        "phrase": "reduce social isolation"
+      },
+      {
+        "name": "数字鸿沟",
+        "reason": "挂号和缴费转到线上时，缺少指导或线下选项的老年人可能失去独立办事机会。",
+        "phrase": "improve digital literacy"
+      },
+      {
+        "name": "灵活退休与志愿服务",
+        "reason": "健康且愿意继续工作的人可做兼职或指导新人，退休者也能通过志愿服务贡献经验。",
+        "phrase": "offer flexible retirement"
+      },
+      {
+        "name": "适老社区",
+        "reason": "无障碍通路、座椅和就近活动中心让出行与社交更容易。",
+        "phrase": "build age-friendly facilities"
+      }
+    ],
+    "modelTitle": "双轨回应经济压力和生活需求",
+    "logic": "自愿延长部分人的工作时间 → 留住经验并延后部分养老金支出 → 无障碍社区增加自主性 → 减轻家庭日常陪同行程。",
+    "model": "Governments can respond to population ageing by offering flexible retirement and making neighbourhoods easier to use. Older workers who choose to move to part-time employment can pass on experience and continue earning without having to maintain a full workload. Separately, step-free routes to shops and clinics would allow some older residents to make everyday trips without relying on relatives. Although accessible infrastructure requires upfront spending, it may reduce the amount of help families have to provide. These policies support people at different stages of later life while easing pressure on both pension budgets and households.",
+    "practice": "以家庭或医疗系统为中心写 80–100 词的问题段。展开一个具体负担，例如上班与陪诊冲突，或长期照护挤占门诊资源。"
+  },
+  {
+    "day": "11",
+    "slug": "culture",
+    "title": "文化、艺术与语言",
+    "en": "Culture, Art & Language",
+    "source": "IELTS_Writing_Day11_Culture_Art_Language.pdf",
+    "pages": "2, 4–7, 8–24, 25–29",
+    "type": "同意程度",
+    "question": "Some people argue that learning a global language is sufficient and that protecting minority languages is no longer worth the effort. To what extent do you agree or disagree?",
+    "zh": "有人认为掌握一门通用语已经足够，不值得再花力气保护小语种。说明你在多大程度上同意这一观点。",
+    "plan": "可承认通用语帮助跨国协作，再说明地方语言保存哪些无法简单翻译的内容。结论回答是否有必要投入保护，以及投入可以是什么。",
+    "patterns": [
+      {
+        "name": "表层用途与深层价值",
+        "example": "A local language can serve as a record of how a community understands its history and surroundings."
+      },
+      {
+        "name": "在价值之间设边界",
+        "example": "The challenge is to protect audiences from harm while preserving room for artistic experimentation."
+      },
+      {
+        "name": "便利性与不可替代性",
+        "example": "While online collections reach remote audiences, they cannot reproduce all the details of seeing an object in person."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "艺术表达与心理",
+        "reason": "绘画和音乐既能跨语言交流，也可为情绪表达提供途径。",
+        "phrase": "support emotional expression"
+      },
+      {
+        "name": "艺术教育与理工课程",
+        "reason": "科学训练证据推理，艺术提供创造和表达的练习，课程安排可兼顾二者。",
+        "phrase": "develop creative skills"
+      },
+      {
+        "name": "审查与创作自由",
+        "reason": "对儿童分级和直接伤害设置底线时，标准应避免任意限制表达。",
+        "phrase": "protect artistic freedom"
+      },
+      {
+        "name": "博物馆与代际传承",
+        "reason": "策展和互动活动把文物与地方故事连接起来，帮助年轻人理解其来历。",
+        "phrase": "engage younger audiences"
+      },
+      {
+        "name": "线上展品与实地参观",
+        "reason": "线上降低距离门槛，实地更容易感受尺度、材质和展陈环境。",
+        "phrase": "widen access to collections"
+      },
+      {
+        "name": "母语与身份认同",
+        "reason": "地方用语和故事保留群体经验，日常使用能增强归属感。",
+        "phrase": "maintain a sense of belonging"
+      },
+      {
+        "name": "通用语与小语种",
+        "reason": "共同语言降低跨境交流成本，独占教学与公共空间却可能压缩本地语言的使用。",
+        "phrase": "protect minority languages"
+      },
+      {
+        "name": "多语学习与科技",
+        "reason": "语言能力能扩展工作和旅行中的沟通范围，线上工具可降低练习门槛。",
+        "phrase": "practise a second language"
+      }
+    ],
+    "modelTitle": "小语种为何值得保护",
+    "logic": "语言保存故事和地方知识 → 代际传递保持记忆 → 使用场景消失时传承中断 → 通用语与母语可以并学。",
+    "model": "Protecting minority languages helps communities pass on knowledge and stories that are difficult to preserve in translation. Local expressions, for example, may distinguish landscape features that a global language describes with a single word. When young speakers stop using those expressions, they may lose access to the observations and memories behind them. Schools could offer community-language activities alongside instruction in an international language, allowing students to build both kinds of proficiency. This would give young people wider opportunities for communication while keeping local knowledge in everyday use.",
+    "practice": "围绕「学校应否只重视科学与技术」写 80–100 词。选一个可观察的艺术活动，解释它训练的能力及其价值。"
+  },
+  {
+    "day": "12",
+    "slug": "government",
+    "title": "政府与社会",
+    "en": "Government & Society",
+    "source": "IELTS_Writing_Day12_Government_Society.pdf",
+    "pages": "2, 4–7, 8–20, 21–25",
+    "type": "同意程度",
+    "question": "Should governments fund only services that produce quick economic returns, even if that means reducing support for healthcare and vulnerable households? To what extent do you agree?",
+    "zh": "判断是否接受「只看即时回报」的前提，再比较短期兜底与长期公共收益。",
+    "plan": "可承认公共资金需要有明确效益，然后解释看病不拖延和家庭收入骤降时的支持怎样减少后续成本。",
+    "patterns": [
+      {
+        "name": "监管举例",
+        "example": "Clear competition rules can protect consumer choice by preventing dominant firms from blocking new entrants."
+      },
+      {
+        "name": "有限预算的优先级",
+        "example": "Although festivals can benefit local businesses, limited tax revenue may need to go first to essential care."
+      },
+      {
+        "name": "从短期作用推向长期回报",
+        "example": "Affordable early treatment can ease immediate hardship and help more people remain in work over time."
+      }
+    ],
+    "ideas": [
+      {
+        "name": "市场监管",
+        "reason": "反垄断与清晰准入规则能减少排挤，保护小企业和消费者选择。",
+        "phrase": "promote fair competition"
+      },
+      {
+        "name": "税收、服务与信任",
+        "reason": "当税收转化为看得见的公共服务，公众更容易理解缴税的用途。",
+        "phrase": "build trust in public services"
+      },
+      {
+        "name": "可负担医疗",
+        "reason": "支付门槛降低后，小病可较早处理，减少后来更复杂的治疗。",
+        "phrase": "make early treatment affordable"
+      },
+      {
+        "name": "弱势群体与机会",
+        "reason": "健康、住房或技能障碍会限制选择，针对性支持可帮助恢复行动能力。",
+        "phrase": "remove structural barriers"
+      },
+      {
+        "name": "社会安全网",
+        "reason": "失业补助和公租房缓冲意外打击，让家庭维持居所和求职条件。",
+        "phrase": "cushion financial shocks"
+      },
+      {
+        "name": "公共投资与远期收益",
+        "reason": "交通、医疗或教育的回报可以体现为更稳定的就业和较低的后续社会成本。",
+        "phrase": "improve long-term productivity"
+      }
+    ],
+    "modelTitle": "公共服务如何产生长期经济收益",
+    "logic": "降低就医门槛 → 更早处理疾病 → 失业支持稳定住房 → 人更容易恢复生活并返回岗位。",
+    "model": "Governments should assess healthcare and welfare spending over a longer period than a single budget cycle. An affordable appointment can help a patient seek treatment before a minor condition prevents them from working. Similarly, temporary income support can allow a dismissed worker to keep paying rent while applying for a new job. Without that support, the same person might have to deal with eviction as well as unemployment, making it harder to return to work. By preventing temporary setbacks from becoming lasting problems, basic public services can produce economic benefits alongside their immediate social value.",
+    "practice": "围绕「减税还是维持税率以提供服务」写双边提纲，再写 80–100 词说明一项公共服务如何影响纳税意愿或长期产出。"
+  }
+]
