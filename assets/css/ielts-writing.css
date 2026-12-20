@@ -52,7 +52,7 @@ html[data-theme="dark"] .writing-guide {
   outline-offset: 3px;
 }
 .writing-guide [tabindex="-1"] {
-  scroll-margin-top: 7rem;
+  scroll-margin-top: 5.5rem;
 }
 .writing-intro {
   border-bottom: 1px solid var(--writing-rule);
