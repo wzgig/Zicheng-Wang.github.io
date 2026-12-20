@@ -15,15 +15,21 @@
     question: What subjects are you studying?
     zh: 你现在在学哪些科目？
     topic: Work or studies 工作或学习
-    answer: []
-    translation: []
+    answer:
+    - I’m studying electrical engineering. I mainly learn about electricity and power systems, and I also do a lot of
+      experiments. These experiments help me understand what I learn in class.
+    translation:
+    - 我学电气工程，主要学习电和电力系统，也做很多实验。这些实验能帮我理解课堂上的知识。
     parent: P1-T01
   - id: p1-003
     question: Do you like your subject?
     zh: 你喜欢自己学的专业吗？
     topic: Work or studies 工作或学习
-    answer: []
-    translation: []
+    answer:
+    - I like the practical side of my major. I can use what I learn to solve problems and do experiments. It is satisfying
+      when I finally understand something difficult.
+    translation:
+    - 我喜欢这个专业的实践部分。我能用所学知识解决问题、做实验。终于弄懂难题时，我很有成就感。
     parent: P1-T01
   - id: p1-004
     question: Why did you choose to study that subject?
@@ -43,8 +49,11 @@
     question: Do you have any plans for your studies in the next five years?
     zh: 对于未来五年的学业，你有什么计划吗？
     topic: Work or studies 工作或学习
-    answer: []
-    translation: []
+    answer:
+    - I want to study my major seriously. Then I plan to go to The Hong Kong Polytechnic University for a PhD and start
+      my doctoral career.
+    translation:
+    - 我想认真学好自己的专业，然后前往香港理工大学读博，开启我的博士生涯。
     parent: P1-T01
   - id: p1-007
     question: What are the benefits of being your age?
@@ -1285,8 +1294,11 @@
     question: What kinds of websites are popular in your country?
     zh: 在你的国家，什么类型的网站受欢迎？
     topic: Websites 网站
-    answer: []
-    translation: []
+    answer:
+    - I think shopping websites and video websites are very popular. People use shopping websites to buy everyday things,
+      and they watch videos to relax or learn something new. Both are convenient to use.
+    translation:
+    - 我觉得购物网站和视频网站很受欢迎。大家上网买日用品，也会看视频放松或学习新东西。两种网站用起来都很方便。
     parent: P1-T27
   - id: p1-176
     question: Do you prefer getting information from websites or books?
@@ -1306,8 +1318,12 @@
     question: What have you learned from websites that help with your life or studies?
     zh: 你从网站上学到了哪些对生活或学业有帮助的东西？
     topic: Websites 网站
-    answer: []
-    translation: []
+    answer:
+    - I often visit video websites, especially Bilibili. I mainly watch videos for fun, but I also use it to learn new
+      things. For example, if I want to cook a new dish, I can look for a video that shows me what to do. It’s useful
+      and easy to follow.
+    translation:
+    - 我经常看视频网站，尤其是 B 站。主要是娱乐，也会学新东西。例如想做一道新菜时，可以找视频学习，很实用，也容易跟着做。
     parent: P1-T27
   - id: p1-179
     question: Do you wear a watch?
@@ -1561,15 +1577,21 @@
     question: Have you ever learnt about outer space and stars?
     zh: 你学过有关太空和恒星的知识吗？
     topic: Outer space and stars 外太空与星星
-    answer: []
-    translation: []
+    answer:
+    - Yes, a little. I learned some basic facts at school, such as how the Earth moves around the Sun. I’ve also watched
+      a few videos about space, but I don’t know much about it.
+    translation:
+    - 学过一点。我在学校学过一些基础知识，比如地球如何绕太阳运行。我也看过一些太空视频，不过了解得不多。
     parent: P1-T34
   - id: p1-212
     question: Do you like science fiction movies? Why?
     zh: 你喜欢科幻电影吗？为什么？
     topic: Outer space and stars 外太空与星星
-    answer: []
-    translation: []
+    answer:
+    - Yes, I do. I like them because the stories are exciting and full of imagination. They often show future technology
+      and space travel, so I can enjoy the story and think about the future at the same time.
+    translation:
+    - 喜欢。故事很精彩，也充满想象力。科幻电影经常展示未来科技和太空旅行，让我可以一边欣赏故事，一边想象未来。
     parent: P1-T34
   - id: p1-213
     question: Do you want to know more about outer space?
@@ -1582,8 +1604,11 @@
     question: Do you want to go into outer space in the future?
     zh: 你将来想去太空吗？
     topic: Outer space and stars 外太空与星星
-    answer: []
-    translation: []
+    answer:
+    - Yes, I do. I think it would be exciting to see the Earth from space. I could also learn more about space and experience
+      something completely different. It would be a once-in-a-lifetime experience.
+    translation:
+    - 想去。从太空看地球一定很令人兴奋。我还能学到更多太空知识，体验完全不同的生活。这会是一次一生难得的经历。
     parent: P1-T34
   - id: p1-215
     question: Do you like singing? Why?
@@ -2063,6 +2088,43 @@
     - 有时会。大家有空时我会去朋友家，可能聊天、吃饭或一起看点东西，比在吵闹的公共场合见面更放松。
     source: 用户提供中文，英文为译文
     note: 沿用聊天示范，到朋友家拜访的习惯为练习设定。
+  - id: p1-s007
+    question: What do you want to do with your work in the future?
+    zh: 未来想用你的工作做什么？
+    topic: 用户补充题
+    answer:
+    - I want to study my major seriously. Then I plan to go to The Hong Kong Polytechnic University for a PhD and start
+      my doctoral career.
+    translation:
+    - 我想认真学好自己的专业，然后前往香港理工大学读博，开启我的博士生涯。
+  - id: p1-s008
+    question: What websites do you use to study?
+    zh: 你用什么网站学习？
+    topic: 用户补充题
+    answer:
+    - I often visit video websites, especially Bilibili. I mainly watch videos for fun, but I also use it to learn new
+      things. For example, if I want to cook a new dish, I can look for a video that shows me what to do. It’s useful
+      and easy to follow.
+    translation:
+    - 我经常看视频网站，尤其是 B 站。主要是娱乐，也会学新东西。例如想做一道新菜时，可以找视频学习，很实用，也容易跟着做。
+  - id: p1-s009
+    question: Have you ever been on a car trip?
+    zh: 你坐汽车旅行过吗？
+    topic: 用户补充题
+    answer:
+    - Yes, I have. I liked looking out of the window and enjoying the views. I could also chat with my family along the
+      way, so the journey was usually fun.
+    translation:
+    - 有。我喜欢看窗外的风景，也可以一路上和家人聊天，所以旅程通常很有趣。
+  - id: p1-s010
+    question: What do you like about your major?
+    zh: 你喜欢自己专业的哪一点？
+    topic: 用户补充题
+    answer:
+    - I like the practical side of my major. I can use what I learn to solve problems and do experiments. It is satisfying
+      when I finally understand something difficult.
+    translation:
+    - 我喜欢这个专业的实践部分。我能用所学知识解决问题、做实验。终于弄懂难题时，我很有成就感。
 - part: 2
   questions:
   - id: p2-001
@@ -3123,8 +3185,23 @@
     question: Describe a food that people eat on special occasions/events
     zh: 请描述一种人们在特殊场合或活动中吃的食物。
     topic: 特别场合的食物
-    answer: []
-    translation: []
+    answer:
+    - I’d like to talk about dumplings, which are a traditional food in China. People usually eat them during the Spring
+      Festival. It is an important time for families to return home and spend time together.
+    - Dumplings are made with flour, water, meat and vegetables. First, people make the dough and prepare the filling.
+      Then they put some filling in the middle of a wrapper and fold it carefully. Finally, they boil the dumplings in
+      hot water. The whole process is quite simple, and family members can do it together.
+    - People eat dumplings during the Spring Festival because they have a special meaning. Their shape is similar to
+      traditional Chinese money, so they represent wealth and good luck. Making and eating dumplings also gives family
+      members a chance to talk and enjoy time together.
+    - I like dumplings because they are delicious and easy to share. When I was younger, my family often made dumplings
+      together during the Spring Festival. I usually helped prepare the filling or put the dumplings on a plate. For
+      me, dumplings are more than just food. They remind me of family, tradition and a happy festival.
+    translation:
+    - 我想讲的是饺子，一种中国传统食物。人们通常在春节吃饺子。春节是家人回家团聚的重要时刻。
+    - 做饺子需要面粉、水、肉和蔬菜。先和面、备馅，再把馅放在饺子皮中间，仔细包好，最后下锅煮熟。整个过程比较简单，一家人可以一起做。
+    - 春节吃饺子有特殊的寓意。饺子的形状像中国古代的元宝，象征财富和好运。一起包饺子、吃饺子，也让家人有机会聊天，享受相聚的时光。
+    - 我喜欢饺子，因为它好吃，也方便分享。小时候，我们家经常在春节一起包饺子。我通常帮忙备馅或者把饺子摆到盘子里。对我来说，饺子也让我想起家人、传统和过节的快乐。
     cues:
     - What it is
     - What the special event/occasion is
@@ -3236,8 +3313,26 @@
     question: Describe a story/book with animals in it
     zh: 请描述一个有动物出现的故事或一本写到动物的书。
     topic: 包含动物的故事或书
-    answer: []
-    translation: []
+    answer:
+    - I’d like to talk about a well-known story called The Tortoise and the Hare. The two main characters are a tortoise
+      and a hare.
+    - The story is about a race between them. The hare can run much faster, so he is very confident that he will win.
+      During the race, he decides to stop and take a nap. However, he sleeps for too long. The tortoise keeps moving
+      slowly and reaches the finish line first.
+    - I first read this story in a children’s book when I was in primary school. The pictures caught my attention, and
+      the story was easy to understand. At first, I thought the hare would definitely win, so I was surprised by the
+      ending.
+    - What I like most is its simple message. Being talented is helpful, but we also need to make an effort and keep
+      going. This is something I can relate to as a student. When I’m doing a difficult experiment, I may not get the
+      result I want straight away. I need to be patient and try again.
+    - Although it’s a short children’s story, I think its message is useful for adults too. That’s why I still remember
+      it.
+    translation:
+    - 我想讲一个很有名的故事《龟兔赛跑》。两位主角是一只乌龟和一只兔子。
+    - 它们比赛跑步。兔子跑得快得多，觉得自己一定能赢，就在途中停下来睡了一觉。结果它睡得太久，乌龟一直慢慢往前走，先到了终点。
+    - 小学时，我第一次在一本童书里读到这个故事。插图吸引了我，故事也很容易懂。起初我觉得兔子肯定会赢，所以结局让我很意外。
+    - 我最喜欢的是它讲的简单道理。有天赋当然好，但也要努力和坚持。作为学生，我对此深有体会。做难度较大的实验时，我可能没法马上得到想要的结果，需要耐心地再试一次。
+    - 虽然这是一个简短的儿童故事，但我觉得其中的道理对成年人也有用。这就是我至今还记得它的原因。
     cues:
     - What animals are in it
     - What the story/book is about
@@ -5602,22 +5697,32 @@
     question: Why are there special foods on special occasions or events?
     zh: 为什么特殊场合或活动会有特定的食物？
     topic: 特别场合的食物
-    answer: []
-    translation: []
+    answer:
+    - People eat dumplings during the Spring Festival because they have a special meaning. Their shape is similar to
+      traditional Chinese money, so they represent wealth and good luck. Making and eating dumplings also gives family
+      members a chance to talk and enjoy time together.
+    translation:
+    - 春节吃饺子有特殊的寓意。饺子的形状像中国古代的元宝，象征财富和好运。一起包饺子、吃饺子，也让家人有机会聊天，享受相聚的时光。
     parent: P2-050
   - id: p3-285
     question: What are the differences between everyday food and festival food?
     zh: 日常食物和节庆食品有什么不同？
     topic: 特别场合的食物
-    answer: []
-    translation: []
+    answer:
+    - Everyday food is usually simple and practical because people eat it regularly. Festival food is often more special
+      and may take more time to prepare. It can also have a symbolic meaning, such as reunion or good luck.
+    translation:
+    - 日常食物经常吃，通常简单实用。节庆食品往往更特别，可能需要更多时间准备，还可能象征团圆或好运。
     parent: P2-050
   - id: p3-286
     question: Are there any differences between the food people eat today and the food people ate in the past?
     zh: 现在人们吃的食物和过去有什么差别吗？
     topic: 特别场合的食物
-    answer: []
-    translation: []
+    answer:
+    - Yes, they have changed quite a lot. People today eat more fast food, takeout and food from different countries.
+      They also pay more attention to health, so many people try to eat less sugar and oil.
+    translation:
+    - 是的，变化很大。现在人们吃更多快餐、外卖和各国美食。大家也更关注健康，所以很多人尽量少吃糖和油。
     parent: P2-050
   - id: p3-287
     question: Do people today prefer eating at home or in a restaurant?
@@ -5861,8 +5966,12 @@
     question: Should schools teach children about animals?
     zh: 学校应该教孩子有关动物的知识吗？
     topic: 包含动物的故事或书
-    answer: []
-    translation: []
+    answer:
+    - Yes, I think so. Children should learn some basic facts about animals, such as where they live and what they eat.
+      This can help children understand nature and learn to treat animals with care. Schools could use pictures and videos
+      to make the lessons interesting.
+    translation:
+    - 我认为应该。孩子应该了解动物住在哪里、吃什么等基本知识。这有助于他们认识自然、学会爱护动物。学校可以用图片和视频让课堂更有趣。
     parent: P2-056
   - id: p3-320
     question: Some people think pets should not be kept in cities. What do you think?
@@ -5882,22 +5991,33 @@
     question: Do many people keep pets in your country?
     zh: 在你的国家，养宠物的人多吗？
     topic: 包含动物的故事或书
-    answer: []
-    translation: []
+    answer:
+    - Yes, I think quite a lot of people do, especially cats and dogs. One reason is that pets provide company, so people
+      may feel less lonely at home. Looking after a pet can also be enjoyable. For example, walking a dog gives people
+      a reason to go outside and get some exercise.
+    translation:
+    - 我觉得养宠物的人很多，尤其是养猫和狗的人。宠物能提供陪伴，让人在家时不那么孤单。照顾宠物也很有趣，比如遛狗就给了人们出门锻炼的理由。
     parent: P2-056
   - id: p3-323
     question: What are the advantages of keeping a pet?
     zh: 养宠物有哪些好处？
     topic: 包含动物的故事或书
-    answer: []
-    translation: []
+    answer:
+    - One reason is that pets provide company, so people may feel less lonely at home. Looking after a pet can also be
+      enjoyable. For example, walking a dog gives people a reason to go outside and get some exercise.
+    translation:
+    - 宠物能提供陪伴，让人在家时不那么孤单。照顾宠物也很有趣，比如遛狗就给了人们出门锻炼的理由。
     parent: P2-056
   - id: p3-324
     question: Why do people always tell children stories with animals?
     zh: 为什么人们常给孩子讲有动物角色的故事？
     topic: 包含动物的故事或书
-    answer: []
-    translation: []
+    answer:
+    - I think animal characters make stories more interesting for children. They can talk and behave like people, which
+      makes them fun to read about. These stories can also teach simple lessons. For example, The Tortoise and the Hare
+      shows children the importance of patience and effort.
+    translation:
+    - 我觉得动物角色能让故事更吸引孩子。动物像人一样说话、做事，读起来很有趣。这些故事也能教孩子简单的道理，比如《龟兔赛跑》告诉孩子耐心和努力有多重要。
     parent: P2-056
   - id: p3-325
     question: How does technology affect the law?
@@ -6464,3 +6584,67 @@
       and public services need to be planned carefully.
     translation:
     - 扩建可以利用现有设施，但可能占用农田。新城能分担压力，前提是就业、交通和公共服务跟得上。
+  - id: p3-s004
+    question: When else do people eat special food?
+    zh: 人们还会在什么时候吃特别的食物？
+    topic: 用户补充题
+    answer:
+    - People usually eat special food during festivals, birthdays, weddings and family gatherings. For example, people
+      eat mooncakes during the Mid-Autumn Festival and dumplings during the Spring Festival. These foods make the occasion
+      feel more special.
+    translation:
+    - 人们通常在节日、生日、婚礼和家庭聚会时吃特别的食物，比如中秋节吃月饼、春节吃饺子。这些食物让人更有过节的感觉。
+    parent: P2-050
+  - id: p3-s005
+    question: Do dumplings and mooncakes have symbolic meanings?
+    zh: 饺子和月饼有什么象征意义吗？
+    topic: 用户补充题
+    answer:
+    - Yes, they do. Dumplings often represent wealth because their shape is similar to old Chinese money. Mooncakes are
+      round, so they represent family unity and reunion. These meanings make the food more important during festivals.
+    translation:
+    - 有。饺子形似古代元宝，常常象征财富。月饼是圆的，象征家庭和睦、团圆。这些寓意让它们在节日中更重要。
+    parent: P2-050
+  - id: p3-s006
+    question: Can people celebrate properly without food?
+    zh: 没有食物，人们还能好好庆祝吗？
+    topic: 用户补充题
+    answer:
+    - Yes, they can, but food usually makes a celebration more enjoyable. People can celebrate by talking, giving gifts
+      or spending time together. However, sharing a special meal helps create a warm atmosphere and gives people a chance
+      to connect.
+    translation:
+    - 可以，但食物通常让庆祝更愉快。人们可以聊天、送礼物或共度时光。不过，一起吃顿特别的饭有助于营造温馨的氛围，也让大家有机会增进感情。
+    parent: P2-050
+  - id: p3-s007
+    question: Have older people’s eating habits changed?
+    zh: 老年人的饮食习惯有变化吗？
+    topic: 用户补充题
+    answer:
+    - Yes, they have changed to some extent. In the past, many older people mainly ate simple home-cooked food. Now they
+      can buy more kinds of food, including fruit, dairy products and food from restaurants. However, many of them still
+      prefer traditional dishes.
+    translation:
+    - 有一定变化。以前很多老年人主要吃简单的家常菜。现在他们可以买到更多种类的食物，包括水果、奶制品和餐馆的饭菜。不过，很多人依然偏爱传统菜肴。
+    parent: P2-050
+  - id: p3-s008
+    question: Have people’s eating habits changed nowadays?
+    zh: 现在人们的饮食习惯有变化吗？
+    topic: 用户补充题
+    answer:
+    - Yes, they have changed quite a lot. People today eat more fast food, takeout and food from different countries.
+      They also pay more attention to health, so many people try to eat less sugar and oil.
+    translation:
+    - 是的，变化很大。现在人们吃更多快餐、外卖和各国美食。大家也更关注健康，所以很多人尽量少吃糖和油。
+    parent: P2-050
+  - id: p3-zoo
+    question: Should children go to zoos to see animals?
+    zh: 孩子应该去动物园看动物吗？
+    parent: P2-056
+    source: 延伸练习
+    answer:
+    - Yes, I think visiting a well-managed zoo can be useful for children. Seeing real animals may help them understand
+      and remember what they learn in class. However, parents should choose places where animals are properly cared for.
+      They should also teach children to watch quietly and avoid disturbing the animals.
+    translation:
+    - 我觉得参观管理良好的动物园对孩子有帮助。看到真实的动物有助于他们理解和记住课堂知识。不过，家长应该选择能妥善照顾动物的地方，也要教孩子安静观察，避免打扰动物。
