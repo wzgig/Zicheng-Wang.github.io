@@ -613,10 +613,10 @@
     topic: Fruit and Vegetables 水果和蔬菜
     answer:
     - Yes, I think many people in China enjoy growing vegetables, especially older people in the countryside. For example,
-      my grandfather grows tomatoes and potatoes in his yard. He feels proud when our family eats the vegetables he grows
+      my grandpa on my mother’s side grows tomatoes and potatoes in his yard in rural Hubei. He feels proud when our family eats the vegetables he grows
       himself.
     translation:
-    - 是的，我认为中国很多人都喜欢种菜，尤其是农村的老年人。例如，我爷爷在院子里种西红柿和土豆。当我们一家人吃到他亲手种的蔬菜时，他会感到很自豪。
+    - 是的，我认为中国很多人都喜欢种菜，尤其是农村的老年人。例如，我外公在湖北乡下的院子里种西红柿和土豆。当我们一家人吃到他亲手种的蔬菜时，他会感到很自豪。
     parent: P1-T07
   - id: p1-084
     question: How did you learn to be polite as a child?
@@ -2137,7 +2137,7 @@
     zh: 请描述一项你小时候学会的新技能。
     topic: 小时候学到的新技能
     answer:
-    - I’d like to talk about learning to grow vegetables with my grandpa when I was a child.
+    - I’d like to talk about learning to grow vegetables with my grandpa on my mother’s side when I was a child.
     - He lived in a small village in Hubei. He had a small garden, and he grew vegetables there. When I visited him,
       I liked to help him in the garden.
     - He showed me how to plant seeds and water them. I watched him first, and then I tried it myself. When I needed
@@ -2232,7 +2232,7 @@
     zh: 请描述一位你认识的、生活得很快乐的人。
     topic: 快乐人士
     answer:
-    - I’d like to talk about my grandfather. He lives with my grandmother in a small village, and I’ve visited them during
+    - I’d like to talk about my grandpa on my mother’s side. He lives with my grandma in a small village in Hubei, and I’ve visited them during
       Chinese New Year since I was little.
     - One thing that makes him happy is looking after his vegetable patch. He grows Chinese cabbage, tomatoes and potatoes,
       and he checks on the plants twice a day. When I visit, I sometimes join him and help water them.
@@ -2242,10 +2242,10 @@
       grow and sharing the vegetables with his family seem to mean a great deal to him. That’s the side of him I remember
       most when I think about this topic.
     translation:
-    - 我想说说我爷爷。他和奶奶住在一个小村庄里。从小到大，我每年春节都会去看他们。
-    - 照料菜地是爷爷的一大乐趣。他种白菜、西红柿和土豆，每天都去看两次。我去看他时，有时也会跟着去帮忙浇水。
+    - 我想说说我外公。他和外婆住在湖北的一个小村庄里。从小到大，我每年春节都会去看他们。
+    - 照料菜地是外公的一大乐趣。他种白菜、西红柿和土豆，每天都去看两次。我去看他时，有时也会跟着去帮忙浇水。
     - 全家人一起吃饭时，我最能看出他有多开心。只要桌上有自家种的菜，他就会笑着指给大家看。大家都能吃到他亲手种的菜，他显然很自豪。
-    - 我觉得爷爷生活得很快乐，因为这些日常小事就能给他带来很多乐趣。看着菜一点点长大，再和家人一起分享，对他来说似乎特别有意义。说到这个话题，我最先想到的就是爷爷的这一面。
+    - 我觉得外公生活得很快乐，因为这些日常小事就能给他带来很多乐趣。看着菜一点点长大，再和家人一起分享，对他来说似乎特别有意义。说到这个话题，我最先想到的就是外公的这一面。
     cues:
     - Who this person is
     - What he/she is like
@@ -2321,7 +2321,7 @@
     zh: 请描述一位年纪比你大、令你钦佩的人。
     topic: 尊敬的比你年长的人
     answer:
-    - The person I’d like to talk about is my grandfather. He lives in a small village with my grandmother, and I’ve
+    - The person I’d like to talk about is my grandpa on my mother’s side. He lives in a small village in Hubei with my grandma, and I’ve
       known him all my life. My parents have taken me to visit them during Chinese New Year since I was little.
     - One activity we sometimes do together is looking after his vegetable patch. He goes outside twice a day to water
       the plants, remove weeds and check for insects. I sometimes follow him around and help with the watering.
@@ -2330,8 +2330,8 @@
     - I respect the way he shows his care through these everyday actions. Spending time with him also makes me appreciate
       the food on our table. That’s why I chose him as an older person I admire.
     translation:
-    - 我想说的人是我爷爷。他和奶奶住在一个小村庄里，我从小就认识他。打我记事起，父母每年春节都会带我去看他们。
-    - 我们有时会一起照料菜地。爷爷每天出去两次，给菜浇水、除草、检查有没有虫子。我有时会跟在他身后，帮忙浇水。
+    - 我想说的人是我外公。他和外婆住在湖北的一个小村庄里，我从小就认识他。打我记事起，父母每年春节都会带我去看他们。
+    - 我们有时会一起照料菜地。外公每天出去两次，给菜浇水、除草、检查有没有虫子。我有时会跟在他身后，帮忙浇水。
     - 我佩服的是他对家里这件小事这么用心。他花时间把菜照料好，看到家人吃上自己种的菜就很自豪。吃饭时，他常常满脸笑容地指着一道用自家蔬菜做的菜。
     - 他用这些日常小事表达对家人的关心，这让我很敬佩。和他相处也让我更珍惜餐桌上的食物。所以，说到我钦佩的长辈，我会选他。
     cues:
@@ -2490,12 +2490,12 @@
     zh: 请描述一场为某个特别事件举办、让你印象深刻的聚会。
     topic: 印象深刻的聚会
     answer:
-    - I'd like to talk about a birthday party we had for my grandfather last summer.
-    - It was held at my grandparents' house in a small village in the countryside. We organized the party to celebrate
-      my grandfather's 70th birthday.
+    - I'd like to talk about a birthday party we had for my grandpa on my mother’s side last summer.
+    - It was held at my grandparents' house in a small village in Hubei. We organized the party to celebrate
+      my grandpa's 70th birthday.
     - About fifteen people attended the party, including my parents, my uncles, my aunts and my cousins. Since we live
       in different cities, we usually only get together during Chinese New Year.
-    - We prepared a big dinner together. Some of the vegetables came from my grandfather's garden, such as tomatoes and
+    - We prepared a big dinner together. Some of the vegetables came from my grandpa's garden, such as tomatoes and
       potatoes. He was very happy to see everyone enjoying the food he had grown himself.
     - The most memorable part was when we brought out the birthday cake. We sang Happy Birthday to him and asked him
       to make a wish.
@@ -2503,10 +2503,10 @@
     - I was really touched by his words. I realized that spending time with family was the best birthday gift for him.
     - That's why this party left such a deep impression on me.
     translation:
-    - 我想讲讲去年夏天我们为爷爷举办的一场生日聚会。
-    - 聚会在乡下一个小村庄里的爷爷奶奶家举行。我们举办这场聚会是为了庆祝爷爷的70岁生日。
+    - 我想讲讲去年夏天我们为外公举办的一场生日聚会。
+    - 聚会在湖北乡下一个小村庄里的外公外婆家举行。我们举办这场聚会是为了庆祝外公的70岁生日。
     - 大约有15个人参加了聚会，包括我的父母、叔叔、阿姨和堂表兄弟姐妹。由于我们住在不同的城市，通常只有在春节期间才能聚在一起。
-    - 我们一起准备了一顿丰盛的晚餐。有些蔬菜来自爷爷的菜园，比如西红柿和土豆。看到大家享用他亲手种的蔬菜，他非常开心。
+    - 我们一起准备了一顿丰盛的晚餐。有些蔬菜来自外公的菜园，比如西红柿和土豆。看到大家享用他亲手种的蔬菜，他非常开心。
     - 最令人难忘的部分是我们拿出生日蛋糕的时候。我们为他唱了生日快乐歌，并让他许一个愿望。
     - 他环顾四周，面带笑容地说：“我想要的东西已经都有了，你们都在这里。”
     - 他的话让我非常感动。我意识到，对他来说，和家人共度时光就是最好的生日礼物。
@@ -2939,20 +2939,20 @@
     zh: 请描述一位喜欢在家里或花园里种菜的人。
     topic: 喜欢在家/花园种菜的人
     answer:
-    - I’d like to talk about my grandfather, who lives in a small village in the countryside. My parents have taken me
+    - I’d like to talk about my grandpa on my mother’s side, who lives in a small village in Hubei. My parents have taken me
       to visit him during Chinese New Year since I was little.
-    - He and my grandmother have a small vegetable patch in the yard next to their kitchen. They grow vegetables such
+    - He and my grandma have a small vegetable patch in the yard next to their kitchen. They grow vegetables such
       as Chinese cabbage, tomatoes and potatoes at different times of the year.
-    - My grandfather goes outside twice a day to look after the plants. He waters them, removes weeds and checks the
+    - My grandpa goes outside twice a day to look after the plants. He waters them, removes weeds and checks the
       leaves for insects. When I visit, I sometimes follow him around and help with the watering.
     - I think he enjoys it because he can see the results of his work. At dinner, he sometimes points to a dish and says,
       “That came from our garden,” with a big smile. He feels proud that the family can enjoy the food he has grown.
     - For him, the garden is part of everyday life and a way to care for the family. I find that really lovely, and it
       makes me appreciate the food on our table.
     translation:
-    - 我想说说我爷爷。他住在乡下的一个小村庄里。从我小时候起，父母每年春节都会带我去看他。
-    - 爷爷奶奶在厨房旁边的院子里有一小块菜地。他们会根据季节种白菜、西红柿和土豆等蔬菜。
-    - 爷爷每天都会出去两次照料这些菜。他会浇水、除草，还会检查叶子上有没有虫子。我去看他时，有时会跟在他身后帮忙浇水。
+    - 我想说说我外公。他住在湖北乡下的一个小村庄里。从我小时候起，父母每年春节都会带我去看他。
+    - 外公外婆在厨房旁边的院子里有一小块菜地。他们会根据季节种白菜、西红柿和土豆等蔬菜。
+    - 外公每天都会出去两次照料这些菜。他会浇水、除草，还会检查叶子上有没有虫子。我去看他时，有时会跟在他身后帮忙浇水。
     - 我觉得他喜欢种菜，是因为他能看到自己的劳动成果。吃饭时，他有时会笑着指着一道菜说：“这是咱们自己种的。”家人能吃到他亲手种的菜，他很自豪。
     - 对他来说，打理菜地是日常生活的一部分，也是照顾家人的一种方式。我觉得这很温馨，也让我更珍惜餐桌上的食物。
     cues:
@@ -3252,11 +3252,11 @@
     zh: 请描述一处你喜欢去做客、却不想住进去的住所。
     topic: 喜欢拜访但不想住的家
     answer:
-    - I’d like to talk about my grandparents’ house in a small village in the countryside. My parents have taken me there
+    - I’d like to talk about my maternal grandparents’ house in a small village in Hubei. My parents have taken me there
       during Chinese New Year since I was little.
     - It’s a simple brick house with a cosy living room and a yard next to the kitchen. My grandparents use part of the
       yard to grow vegetables, including Chinese cabbage, tomatoes and potatoes.
-    - What I enjoy most is spending time with them. I sometimes join my grandfather while he waters the plants, and we
+    - What I enjoy most is spending time with them. I sometimes join my grandpa while he waters the plants, and we
       chat as he works. The house feels especially warm and lively during Chinese New Year, when the family gets together
       for meals.
     - However, I wouldn’t want to live there permanently. There aren’t many shops nearby, and buses don’t run very often,
@@ -3265,9 +3265,9 @@
     - For me, it’s a lovely place to spend the holidays and enjoy time with my family. Living there all year round would
       be less convenient.
     translation:
-    - 我想说说爷爷奶奶在乡下小村庄里的家。从小到大，父母每年春节都会带我去那里。
-    - 那是一座朴素的砖房，客厅很温馨，厨房旁边还有个院子。爷爷奶奶在院子里辟了一块地，种白菜、西红柿和土豆等蔬菜。
-    - 我最喜欢的就是和他们一起度过的时光。爷爷浇水时，我有时会陪着他，边干活边聊天。春节期间，全家人聚在一起吃饭，家里格外温暖热闹。
+    - 我想说说外公外婆在湖北乡下小村庄里的家。从小到大，父母每年春节都会带我去那里。
+    - 那是一座朴素的砖房，客厅很温馨，厨房旁边还有个院子。外公外婆在院子里辟了一块地，种白菜、西红柿和土豆等蔬菜。
+    - 我最喜欢的就是和他们一起度过的时光。外公浇水时，我有时会陪着他，边干活边聊天。春节期间，全家人聚在一起吃饭，家里格外温暖热闹。
     - 不过，我不想在那里长住。附近商店不多，公交车班次也少，平时出门办事都得提前安排。我习惯了城市生活，大多数朋友也住在城里。
     - 对我来说，那里很适合过节，能好好陪陪家人。但要是一年到头都住在那里，生活就没那么方便了。
     cues:
