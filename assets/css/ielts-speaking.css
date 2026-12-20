@@ -33,7 +33,7 @@ body:has(.ielts-note) { padding-bottom: 0; }
 .ielts-note .question-filters { padding: .7rem .8rem; }
 .ielts-note .question-filters label { display: block; font-size: .8rem; margin: .2rem 0; }
 .ielts-note .question-filters input, .ielts-note .question-filters select { width: 100%; min-height: 2.4rem; background: var(--global-bg-color); color: var(--ink); border: 1px solid var(--line); border-radius: .35rem; padding: .35rem; }
-.ielts-note .filter-result, .ielts-note .practice-note { color: var(--quiet); font-size: .85rem; line-height: 1.6; }
+.ielts-note .filter-result { color: var(--quiet); font-size: .85rem; line-height: 1.6; }
 .ielts-note .filter-result { margin: .5rem 0 0; }
 .ielts-note .empty-answer { padding: .9rem 0; color: var(--quiet); border-top: 1px solid var(--line); }
 .ielts-note .question-index a[aria-current=true] { background: var(--soft); color: var(--accent); box-shadow: inset 3px 0 currentColor; font-weight: 600; }

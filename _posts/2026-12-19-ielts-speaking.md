@@ -36,9 +36,6 @@ related_posts: false
 <h2 lang="en" class="ask" tabindex="-1">{{ q.question | escape }}</h2>
 <p class="cn">{{ q.zh | escape }}</p>
 {% if q.cues %}<ul lang="en">{% for cue in q.cues %}<li>{{ cue | escape }}</li>{% endfor %}</ul>{% endif %}
-{% if q.editor_note %}<p class="practice-note">{{ q.editor_note | escape }}</p>{% endif %}
-{% if q.source %}<p class="practice-note">{{ q.source | escape }}</p>{% endif %}
-{% if q.note %}<p class="practice-note">{{ q.note | escape }}</p>{% endif %}
 {% if q.answer.size > 0 %}
 <details open><summary>英文</summary><div lang="en">{% for line in q.answer %}<p>{{ line | escape }}</p>{% endfor %}</div></details>
 {% if q.short %}<details><summary>英文短版</summary><div lang="en">{% for line in q.short %}<p>{{ line | escape }}</p>{% endfor %}</div></details>{% endif %}

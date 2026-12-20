@@ -10,7 +10,6 @@
     translation:
     - 我目前是大四学生，学习电气工程，并从事需要做很多实验的研究。我也正在准备前往香港理工大学读博士。
     parent: P1-T01
-    note: 依据用户本轮确认的大四、电气工程、实验及即将赴港理工读博信息，替换此前错误的在职设定。
   - id: p1-002
     question: What subjects are you studying?
     zh: 你现在在学哪些科目？
@@ -387,7 +386,6 @@
     translation:
     - 是的。深圳有很多工作机会，尤其是科技方面。年轻人可以在这里学到很多东西，提升技能。不过，生活成本比较高。
     parent: P1-T03
-    note: 沿用本轮聊天中的参考回答。
   - id: p1-054
     question: Have you learned anything about the history of your hometown?
     zh: 你了解过家乡的历史吗？
@@ -398,7 +396,6 @@
     translation:
     - 了解一点。我知道深圳过去是一个小渔村，但在过去几十年里发展成了一座大城市。我觉得这种变化很有意思。
     parent: P1-T03
-    note: 保留聊天练习稿。“小渔村”是简化的口语概括，不代表深圳全部地区的历史。
   - id: p1-055
     question: Did you learn about the culture of your hometown in your childhood?
     zh: 你小时候了解过家乡的文化吗？
@@ -444,7 +441,6 @@
     translation:
     - 认识。周围邻居大多是同班同学，大家很熟。我们经常一起吃饭、参加活动，让宿舍生活更有意思。
     parent: P1-T04
-    note: 使用用户已确认信息，替换此前不熟悉邻居的设定。
   - id: p1-061
     question: Are the people in your neighborhood nice and friendly?
     zh: 你所在社区的人和善、友好吗？
@@ -462,7 +458,6 @@
     translation:
     - 我住的地方比较吵，因为住在大学宿舍。四个同学住一间，聊天或一起活动时会比较吵。不过大家都是同班同学，我已经习惯了。
     parent: P1-T04
-    note: 依据用户本轮确认的四人宿舍和同班同学信息，替换此前安静住宅的设定。
   - id: p1-063
     question: What city do you live in?
     zh: 你住在哪座城市？
@@ -1271,7 +1266,6 @@
     translation:
     - 我经常看视频网站，尤其是 B 站。主要是娱乐，也会学新东西。例如想做一道新菜时，可以找视频学习，很实用，也容易跟着做。
     parent: P1-T27
-    note: 常看 B 站、自己烹饪为已有素材，跟视频学做菜为练习补写。
   - id: p1-173
     question: What is your favourite website?
     zh: 你最喜欢哪个网站？
@@ -1282,7 +1276,6 @@
     translation:
     - 我最喜欢的网站是 B 站。我主要看视频娱乐，也会学新东西。例如想做一道新菜时，可以找视频学习，很实用，也容易跟着做。
     parent: P1-T27
-    note: 按聊天中给出的首句替换方法复用 P1-172，最喜欢 B 站及学做菜均为练习设定。
   - id: p1-174
     question: Are there any changes to the websites you often visit?
     zh: 你常去的网站有什么变化吗？
@@ -1391,7 +1384,6 @@
     translation:
     - 喜欢。我喜欢看窗外的风景，也可以一路上和家人聊天，所以旅程通常很有趣。
     parent: P1-T30
-    note: 按“小时候喜欢坐汽车旅行”写的练习设定，未确认为个人经历。
   - id: p1-188
     question: What types of cars do you like?
     zh: 你喜欢什么类型的汽车？
@@ -1409,7 +1401,6 @@
     translation:
     - 我更喜欢当乘客，因为更放松。我可以欣赏风景，或者一路上和司机聊天，也不用担心找停车位。
     parent: P1-T30
-    note: 沿用本轮已讨论版本，未另写答案。
   - id: p1-190
     question: What do you usually do when there is a traffic jam?
     zh: 遇到堵车时，你通常做什么？
@@ -1434,7 +1425,6 @@
     translation:
     - 可能不会。我更愿意买可靠、舒适、实用的车。我觉得日常生活不需要昂贵的汽车，宁愿把钱花在其他地方。
     parent: P1-T30
-    note: 沿用聊天示范，未来购车选择为练习设定。
   - id: p1-193
     question: Did you like going to parks as a child?
     zh: 你小时候喜欢去公园吗？
@@ -1452,7 +1442,6 @@
     translation:
     - 喜欢。在公园散步可以让我在学习或做事后放松。我也喜欢看看树木、呼吸新鲜空气。这是一种简单的休息方式。
     parent: P1-T31
-    note: 沿用聊天示范，喜欢公园和散步是尚未单独确认的练习设定。
   - id: p1-195
     question: Would you like to see more parks in your city?
     zh: 你希望你所在的城市有更多公园吗？
@@ -1463,7 +1452,6 @@
     translation:
     - 希望。更多公园意味着更多散步、锻炼和休息的地方，也能让城市更绿、更舒适。我觉得公园对孩子和老人尤其有用。
     parent: P1-T31
-    note: 沿用本轮聊天中的参考回答。
   - id: p1-196
     question: Are there any parks you want to go to in the future?
     zh: 将来有没有哪座公园是你想去的？
@@ -1509,7 +1497,6 @@
     translation:
     - 喜欢。我对电气工程尤其感兴趣，因为它和科学技术密切相关。我喜欢学习电气系统如何运行，也喜欢做实验。
     parent: P1-T32
-    note: 沿用本轮修订版。研究和实验为已确认事实，兴趣和感受为练习表达。
   - id: p1-202
     question: When did you start to learn about science?
     zh: 你从什么时候开始接触科学？
@@ -1940,7 +1927,6 @@
     translation:
     - 不完全一样。工作日晚上我通常工作或学习。周末晚上，我会花些时间放松、看一些视频。我喜欢更悠闲的夜晚，因为这样能让我恢复精力，迎接接下来的一周。
     parent: P1-T43
-    note: 沿用本轮已归档版本。未经确认的周末或晚间安排为练习设定。
   - id: p1-260
     question: What do you hate doing in the evening?
     zh: 你最讨厌在晚上做什么？
@@ -1979,7 +1965,6 @@
     translation:
     - 喜欢。我早到办公室时，通常只有我一个人。那里很安静，所以我可以不受打扰地专注于工作和学习。
     parent: P1-T44
-    note: 使用用户明确指定的早起理由，办公室不表示已经就业。
   - id: p1-265
     question: Do you like watching sports programs on TV?
     zh: 你喜欢在电视上看体育节目吗？
@@ -2031,8 +2016,6 @@
       get up early, but I take my time over breakfast and watch some videos. I like having a more relaxed morning.
     translation:
     - 不完全一样。工作日我会早到办公室，这样就能专注于工作和学习。周末我仍然早起，但会慢慢吃早餐、看一些视频。我喜欢更悠闲的早晨。
-    source: 用户提供中英文
-    note: 沿用本轮已归档版本。未经确认的周末或晚间安排为练习设定。
   - id: p1-s002
     question: Should more parks be built near where you live?
     zh: 住所周围应该建更多公园吗？
@@ -2042,8 +2025,6 @@
       and older people could meet their friends. It would be especially convenient to have a park within walking distance.
     translation:
     - 我认为应该。更多公园能给附近居民提供散步、锻炼和休息的地方。孩子可以玩，老人可以和朋友见面。步行就能到公园会特别方便。
-    source: 用户提供中文，英文为译文
-    note: 沿用本轮聊天中的参考回答。
   - id: p1-s003
     question: Do you know the area where you live well?
     zh: 你了解自己居住的地方吗？
@@ -2053,8 +2034,6 @@
       and bus stops are. I also know a few quiet places where I can take a walk.
     translation:
     - 比较了解，因为住过一段时间。我知道超市、餐馆和公交站在哪里，也知道几个可以散步的安静地方。
-    source: 用户提供中文，英文为译文
-    note: 沿用聊天示范。对周边设施的熟悉程度及散步地点尚未确认。不能把本答案直接对应到问描述住所的 P1-032。
   - id: p1-s004
     question: Is what you study related to science?
     zh: 你学的东西和科学有关吗？
@@ -2064,8 +2043,6 @@
       about electricity, electrical systems and different kinds of equipment. I also do experiments as part of my research.
     translation:
     - 有关。我学电气工程，和科学技术密切相关。我需要学习电、电气系统和各种设备，也需要为研究做实验。
-    source: 用户提供中文，英文为译文
-    note: 依据用户确认的专业、研究和实验背景，沿用修订版。
   - id: p1-s005
     question: Have you learned about any new technology products?
     zh: 你了解过新的科技产品吗？
@@ -2075,8 +2052,6 @@
       simple review. I like comparing their functions and seeing whether they are useful in daily life.
     translation:
     - 了解过。我有时在网上了解新手机、电脑和人工智能工具，通常看短视频或简单评测，比较功能，看看日常生活中是否有用。
-    source: 用户提供中文，英文为译文
-    note: 沿用聊天示范，具体浏览习惯为练习设定。
   - id: p1-s006
     question: Do you visit your friends at their homes?
     zh: 你会去朋友家拜访吗？
@@ -2086,8 +2061,6 @@
       together. It feels more relaxed than meeting in a noisy public place.
     translation:
     - 有时会。大家有空时我会去朋友家，可能聊天、吃饭或一起看点东西，比在吵闹的公共场合见面更放松。
-    source: 用户提供中文，英文为译文
-    note: 沿用聊天示范，到朋友家拜访的习惯为练习设定。
   - id: p1-s007
     question: What do you want to do with your work in the future?
     zh: 未来想用你的工作做什么？
@@ -2682,7 +2655,6 @@
       - file: '03'
         page: 12
       question_zh: 请描述一座你喜欢去的公共建筑，例如图书馆或购物中心。
-    note: 沿用京基一百素材及用户确认的知名地标理由，外观按最后要求简化为 with large glass windows。高三和 95 楼沿用原稿，未新增经常到访的设定。感受为练习补写，不表示办公区或 95 楼可随意进入。
   - id: p2-026
     question: Describe a city that you have been to and would like to visit again
     zh: 请描述一座你去过并且想再去一次的城市。
@@ -2779,7 +2751,6 @@
     - 你为什么帮助对方？
     - 你是怎么帮助对方的？
     - 请说明这件事做起来容易还是困难。
-    editor_note: 原 PDF 第 33 页的题干是健康习惯与作息，但提示点写的是为何及如何帮助此人，与题干不符，疑似来源复制或排版错误。已对照页面图像确认并按原文保留，练习时请先核对。
   - id: p2-032
     question: Describe a famous person in your local area
     zh: 请描述一位你所在地区的名人。
@@ -3393,7 +3364,6 @@
     - 你最初是怎样得知这项法律的？
     - 谁能从中受益？
     - 请谈谈你对这项法律的看法。
-    note: 沿用本轮垃圾分类条例示范。通过视频得知、个人感受及生活习惯为练习设定，未改成已核实的本人经历。
   - id: p2-059
     question: Describe a time when you sent a message or an email to someone but received no reply for a long time
     zh: 请描述一次你给别人发了消息或邮件，却很久没收到回复的经历。
@@ -3598,14 +3568,12 @@
     topic: 听不感兴趣的话但仍然倾听
     answer: []
     translation: []
-    editor_note: 原讲义此处只列题干，没有配套提示点或 Part 3。本次按原文提取，不自行补写。
   - id: p2-072
     question: Describe a person who solved a problem in a smart way
     zh: 请描述一位巧妙地解决了某个问题的人。
     topic: 聪明地解决问题的人
     answer: []
     translation: []
-    editor_note: 原讲义此处只列题干，没有配套提示点或 Part 3。本次按原文提取，不自行补写。
 - part: 3
   questions:
   - id: p3-001
@@ -4695,7 +4663,6 @@
     translation:
     - 取决于需求。公寓通常靠近市中心，出行方便。独栋住宅通常空间更大，尤其有花园时更有家的感觉。我个人更喜欢公寓，因为去上班、购物或见朋友都方便。
     parent: P2-025
-    note: 沿用用户指定的交通便利、住宅空间和个人选择思路。位置优势随具体住宅而变。
   - id: p3-148
     question: Is it important to protect historic buildings? Why?
     zh: 保护历史建筑重要吗？为什么？
@@ -4707,7 +4674,6 @@
     translation:
     - 重要。老建筑能让我们了解一个地方的历史，也让城市更有意思，吸引游客。例如，人们可以参观老房子，了解过去的生活并拍照，所以我们应该好好保护这些建筑。
     parent: P2-025
-    note: 使用用户要求再次简化后的最终版本。
   - id: p3-149
     question: Why is it hard to protect historic buildings?
     zh: 为什么保护历史建筑很困难？
@@ -4719,7 +4685,6 @@
     translation:
     - 主要原因是花费很高。老建筑经常需要维修，也可能很难找到懂得如何妥善修缮的人。材料也可能很贵。如果资金不足，这些建筑就可能逐渐破损。
     parent: P2-025
-    note: 使用用户要求简化后的维修费用版本。
   - id: p3-150
     question: Why do some people prefer to live in the countryside?
     zh: 为什么有些人更喜欢住在乡村？
@@ -4769,7 +4734,6 @@
     topic: 想再去的城市 (海外)
     answer: []
     translation: []
-    editor_note: 原 PDF 第 31 页的一个项目中串接了三段英文问句，涉及纪录片真实性、年龄与偏好、公民安全，疑似来源排版错误。已对照页面图像确认并保留原文，不建议把整段当成一个问题练习。
     parent: P2-026
   - id: p3-157
     question: Is it necessary for children to learn time management?
@@ -5931,7 +5895,6 @@
     translation:
     - 取决于生活方式。许多年轻人喜欢城市，因为工作机会、交通和服务更多。部分老人或家庭可能喜欢乡村，因为更安静、空间更大。我更喜欢城市，因为生活方便。
     parent: P2-055
-    note: 修正此前遗漏，住宅选择题更贴近已有 P3-315。沿用此前对应回答。
   - id: p3-316
     question: What's the difference between homes in cities and those in the countryside?
     zh: 城市里的住宅和乡村的住宅有什么不同？
@@ -5943,7 +5906,6 @@
     translation:
     - 城市住宅通常更小、更贵，因为土地有限，多为靠近商店、学校和公共交通的公寓。乡村住宅通常空间更大，可能有院子，但离服务设施更远，也更安静、更接近自然。
     parent: P2-055
-    note: 沿用本轮聊天中的参考回答。
   - id: p3-317
     question: What kind of gifts do people usually bring when they visit others?
     zh: 人们去别人家做客时通常会带什么礼物？
@@ -5961,7 +5923,6 @@
     translation:
     - 不太频繁，因为大家都忙。我通常几个月去看一次朋友，尤其是周末有空的时候。平时也通过信息和电话保持联系。
     parent: P2-055
-    note: 用于考生记忆中的拜访频率题。题库原题属于 Part 3，兼问亲戚和朋友。“每几个月一次”为练习设定。
   - id: p3-319
     question: Should schools teach children about animals?
     zh: 学校应该教孩子有关动物的知识吗？
@@ -6079,7 +6040,6 @@
     translation:
     - 人们应该守时、按时完成工作，礼貌对待同事，遵守安全规定。有些工作场合需要合适的着装。我认为规定应该清楚、合理。
     parent: P2-058
-    note: 沿用本轮聊天中的参考回答。
   - id: p3-333
     question: What is the purpose of punishment?
     zh: 惩罚的目的是什么？
@@ -6517,7 +6477,6 @@
       on each person, but the atmosphere is often different.
     translation:
     - 有，我觉得还是有一些不同的。年轻人通常更喜欢热闹的派对，有音乐，也会邀请很多朋友。年长的人可能更喜欢小型的家庭聚会，一起吃顿饭、聊聊天。当然这也因人而异，不过聚会的氛围通常会有所不同。
-    source: 用户确认英文题干与题库版本一致
     parent: P2-019
   - id: p3-s002
     question: Why do people visit historic buildings?
@@ -6530,9 +6489,7 @@
       to take photos.
     translation:
     - 人们主要是为了了解过去。他们可以了解人们过去的生活，听这些地方背后的故事。例如，参观老房子可以了解几百年前的家庭生活。有些人则是为了欣赏建筑和拍照。
-    source: 用户提供中文，英文为译文
     parent: P2-025
-    note: 沿用本轮聊天中的参考回答。
   - id: p3-s003
     question: Should there be rules about what people wear at work?
     zh: 工作应该限制个人着装吗？
@@ -6543,8 +6500,6 @@
       long as their clothes are clean and suitable for work, strict rules aren’t always necessary.
     translation:
     - 取决于工作。有些工作的着装规定是为了安全，例如工厂工人可能需要穿防护服。普通办公室工作可以有更多选择，只要干净、适合工作，就不一定需要严格规定。
-    source: 用户提供中文，英文为译文
-    note: 沿用本轮聊天中的参考回答。
   - id: p3-tall-enjoy
     question: Do people around you like tall buildings? Why?
     zh: 你身边的人喜欢高楼吗？为什么？
@@ -6641,7 +6596,6 @@
     question: Should children go to zoos to see animals?
     zh: 孩子应该去动物园看动物吗？
     parent: P2-056
-    source: 延伸练习
     answer:
     - Yes, I think visiting a well-managed zoo can be useful for children. Seeing real animals may help them understand
       and remember what they learn in class. However, parents should choose places where animals are properly cared for.
