@@ -1322,29 +1322,33 @@
     question: Do you wear a watch?
     zh: 你戴手表吗？
     topic: Watch 手表
-    answer: []
-    translation: []
+    practice: true
+    answer: ["Yes, I do. I wear a smartwatch almost every day. Apart from checking the time, I also use it to track my steps and monitor my sleep. I find it quite useful in my daily life."]
+    translation: ["是的，我几乎每天都戴智能手表。除了看时间，我还用它记录步数和监测睡眠。我觉得它在日常生活中非常实用。"]
     parent: P1-T28
   - id: p1-180
     question: Have you ever got a watch as a gift?
     zh: 你收到过手表作为礼物吗？
     topic: Watch 手表
-    answer: []
-    translation: []
+    practice: true
+    answer: ["Yes, I have. My parents gave me a smartwatch as a birthday gift a few years ago. I was really happy because I had wanted one for a long time. I still wear it almost every day."]
+    translation: ["收到过。几年前，我父母送给我一块智能手表作为生日礼物。我当时非常开心，因为我早就想要一块了。现在我仍然几乎每天都戴着它。"]
     parent: P1-T28
   - id: p1-181
     question: Why do some people wear expensive watches?
     zh: 为什么有些人戴昂贵的手表？
     topic: Watch 手表
-    answer: []
-    translation: []
+    practice: true
+    answer: ["I think some people wear expensive watches to show their wealth and social status. Others simply appreciate the design and quality of these watches. Personally, I care more about how useful a watch is than how much it costs."]
+    translation: ["我认为有些人戴昂贵的手表是为了展示自己的财富和社会地位。另一些人只是单纯欣赏这些手表的设计和品质。就我个人而言，比起价格，我更关心手表是否实用。"]
     parent: P1-T28
   - id: p1-182
     question: Do you think it is important to wear a watch? Why?
     zh: 你觉得戴手表重要吗？为什么？
     topic: Watch 手表
-    answer: []
-    translation: []
+    practice: true
+    answer: ["I don't think it's necessary to wear a watch these days because most people can check the time on their phones. However, I still find it convenient, especially when I'm in class. I can just glance at my wrist without taking out my phone."]
+    translation: ["我觉得现在没有必要一定戴手表，因为大多数人都可以用手机看时间。不过，我还是觉得戴手表很方便，尤其是在上课的时候。我只需要看一眼手腕，不用把手机拿出来。"]
     parent: P1-T28
   - id: p1-183
     question: Do you like shopping?

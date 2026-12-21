@@ -18,6 +18,14 @@ related_posts: false
 <a href="#part{{ group.part }}">Part {{ group.part }} <small>{{ group.questions | size }}</small></a>
 {% endfor %}
 </nav>
+<button type="button" id="mock-open" hidden>随机抽题模考</button>
+<dialog id="mock" aria-labelledby="mock-title">
+<div class="mock-row"><strong id="mock-title">口语模考</strong><button type="button" id="mock-exit">退出</button></div>
+<progress aria-label="模考进度"></progress>
+<div class="mock-row"><span id="mock-stage"></span><time></time></div>
+<div id="mock-content" tabindex="-1"></div>
+<div class="mock-row"><button type="button" id="mock-pause">暂停</button><button type="button" id="mock-next"></button></div>
+</dialog>
 <div class="story-tools" hidden>
 <label for="story-select">Part 2 串题</label>
 <select id="story-select"><option value="">全部 72 题 · 按题号</option>
@@ -39,7 +47,7 @@ related_posts: false
 <section id="part{{ group.part }}" aria-label="Part {{ group.part }}">
 {% for q in group.questions %}
 {% assign variant = site.data.ielts_stories.cards[q.id] %}
-<div class="prompt" data-story="{{ variant.group }}" id="{{ q.id }}" data-answered="{% if variant or q.answer.size > 0 %}true{% else %}false{% endif %}">
+<div class="prompt" data-parent="{{ q.parent | downcase }}" data-topic="{{ q.topic | escape }}" data-story="{{ variant.group }}" id="{{ q.id }}" data-answered="{% if variant or q.answer.size > 0 %}true{% else %}false{% endif %}">
 <div class="folio"><a href="#{{ q.id }}">{% if q.id contains 'tall' %}Part 3{% else %}{{ q.id | upcase }}{% endif %}</a><span>{{ forloop.index }} / {{ group.questions | size }}</span></div>
 <h2 lang="en" class="ask" tabindex="-1">{{ q.question | escape }}</h2>
 <p class="cn">{{ q.zh | escape }}</p>
@@ -61,6 +69,7 @@ related_posts: false
 <div class="shared"><small>共用段</small>{% for line in story.body %}<p>{{ line[1] | escape }}</p>{% endfor %}</div>
 <small>换收尾</small><p>{{ variant.end[1] | escape }}</p></div></details>
 {% endif %}
+{% if q.practice %}<small>手表话题 · 练习设定</small>{% endif %}
 {% if q.answer.size > 0 %}
 <details{% unless variant %} open{% endunless %}><summary>英文{% if variant %}原稿{% endif %}</summary><div lang="en">{% for line in q.answer %}<p>{{ line | escape }}</p>{% endfor %}</div></details>
 {% if q.short %}<details><summary>英文短版</summary><div lang="en">{% for line in q.short %}<p>{{ line | escape }}</p>{% endfor %}</div></details>{% endif %}

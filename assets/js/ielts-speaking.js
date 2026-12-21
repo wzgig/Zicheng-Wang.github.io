@@ -102,3 +102,154 @@
   window.addEventListener('hashchange', () => show(true));
   show(Boolean(location.hash));
 })();
+
+(() => {
+  const dialog = document.querySelector('#mock');
+  if (!dialog?.showModal) return;
+  const open = document.querySelector('#mock-open');
+  const content = dialog.querySelector('#mock-content');
+  const stage = dialog.querySelector('#mock-stage');
+  const timer = dialog.querySelector('time');
+  const progress = dialog.querySelector('progress');
+  const next = dialog.querySelector('#mock-next');
+  const pause = dialog.querySelector('#mock-pause');
+
+  function groupByParent(cards) {
+    const groups = new Map();
+    for (const card of cards) {
+      const key = card.dataset.parent;
+      if (!key) continue;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(card);
+    }
+    return groups;
+  }
+  const local = [...document.querySelectorAll('#part1 .prompt')].filter(
+    c => c.dataset.parent && !c.dataset.topic.includes('海外')
+  );
+  const topics = [...groupByParent(local).values()].filter(group => group.length >= 3);
+  const followups = groupByParent(document.querySelectorAll('#part3 .prompt'));
+  const longTurns = [...document.querySelectorAll('#part2 .prompt')].filter(
+    c => c.querySelector('ul') && followups.get(c.id)?.length >= 3
+  );
+
+  function sample(pool, count) {
+    const copy = pool.slice();
+    for (let i = 0; i < count; i++) {
+      const j = i + Math.floor(Math.random() * (copy.length - i));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy.slice(0, count);
+  }
+
+  let paper, index, preparing, deadline, interval, remaining;
+  function draw() {
+    const [card] = sample(longTurns, 1);
+    const related = followups.get(card.id);
+    const count = related.length >= 4 && Math.random() < 0.5 ? 4 : 3;
+    paper = [...sample(topics, 3).flatMap(group => sample(group, 3)), card, ...sample(related, count)];
+    index = 0;
+    preparing = false;
+    progress.max = paper.length;
+    render();
+  }
+
+  function tick() {
+    const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    if (!seconds && preparing) {
+      preparing = false;
+      render();
+      return;
+    }
+    timer.textContent = seconds
+      ? [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':')
+      : '时间到';
+  }
+  function render() {
+    clearInterval(interval);
+    remaining = null;
+    pause.textContent = '暂停';
+    content.replaceChildren();
+    const card = paper[index];
+    progress.hidden = timer.hidden = pause.hidden = !card;
+    if (!card) {
+      stage.textContent = '模考完成 · 共 ' + paper.length + ' 题';
+      next.textContent = '再抽一套';
+      for (const q of paper) {
+        const link = document.createElement('a');
+        link.href = '#' + q.id;
+        link.textContent = q.id.toUpperCase() + ' · ' + q.querySelector('.ask').textContent;
+        link.onclick = () => dialog.close();
+        content.append(link);
+      }
+    } else {
+      progress.value = index + 1;
+      const title = document.createElement('h2');
+      title.lang = 'en';
+      title.textContent = card.querySelector('.ask').textContent;
+      content.append(title);
+      if (index < 9) {
+        stage.textContent = 'Part 1 · 主题 ' + (1 + Math.floor(index / 3)) + '/3 · 第 ' + (index % 3 + 1) + ' 题';
+      } else if (index === 9) {
+        stage.textContent = preparing ? 'Part 2 · 准备，可记笔记' : 'Part 2 · 陈述 1–2 分钟';
+        content.append(card.querySelector('ul').cloneNode(true));
+      } else {
+        stage.textContent = 'Part 3 · 讨论 ' + (index - 9) + '/' + (paper.length - 10);
+      }
+      next.textContent = preparing ? '开始陈述' : index === paper.length - 1 ? '完成并复盘' :
+        index === 8 ? '进入 Part 2' : index === 9 ? '进入 Part 3' : '下一题';
+      // Parts 1 and 3 share one countdown each across all their questions.
+      if (index === 0 || index === 9 || index === 10) {
+        deadline = Date.now() + (index === 9 ? (preparing ? 60 : 120) : 300) * 1000;
+      }
+      tick();
+      interval = setInterval(tick, 250);
+    }
+    dialog.scrollTop = 0;
+    content.focus({preventScroll:true});
+  }
+
+  open.hidden = false;
+  open.onclick = () => {
+    paper = null;
+    stage.textContent = '全套练习 · 约 11–14 分钟';
+    progress.hidden = timer.hidden = pause.hidden = true;
+    content.replaceChildren();
+    for (const line of [
+      'Part 1　随机抽 3 个非海外主题，每个主题 3 题，共 5 分钟。',
+      'Part 2　抽 1 张题卡，准备 1 分钟后自动开始陈述，限时 2 分钟。',
+      'Part 3　围绕同一题卡讨论 3–4 题，共 5 分钟。',
+      '答完点下一题。除准备阶段外，时间到只提醒。全程不录音，结束后可查看题库答案。'
+    ]) {
+      const p = document.createElement('p');
+      p.textContent = line;
+      content.append(p);
+    }
+    const ready = topics.length >= 3 && longTurns.length > 0;
+    next.disabled = !ready;
+    next.textContent = ready ? '抽题并开始' : '配套题目不足';
+    dialog.showModal();
+    next.focus();
+  };
+  next.onclick = () => {
+    if (!paper || index === paper.length) return draw();
+    if (!preparing) index++;
+    preparing = index === 9 && !preparing;
+    render();
+  };
+  pause.onclick = () => {
+    if (remaining === null) {
+      remaining = Math.max(0, deadline - Date.now());
+      clearInterval(interval);
+      pause.textContent = '继续';
+    } else {
+      deadline = Date.now() + remaining;
+      remaining = null;
+      interval = setInterval(tick, 250);
+      pause.textContent = '暂停';
+    }
+    next.disabled = remaining !== null;
+  };
+  dialog.querySelector('#mock-exit').onclick = () => dialog.close();
+  dialog.onclose = () => clearInterval(interval);
+})();
