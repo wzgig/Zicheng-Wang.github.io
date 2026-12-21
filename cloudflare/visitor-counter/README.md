@@ -22,7 +22,7 @@ Confirm the footer shows a visitor number, that profile's visit count, and total
 On the Windows account used for the initial deployment, the statistics token is saved in an encrypted credential file. Run the following in PowerShell to read the totals.
 
 ```powershell
-$portalCounterUrl = "https://zicheng-wang-portal-counter.icheng--ang-personal-portal.workers.dev"
+$portalCounterUrl = "https://zicheng-wang-portal-counter.zicheng-wang.workers.dev"
 $portalCredentialPath = Join-Path $env:LOCALAPPDATA "Zicheng-Wang-Personal-Portal/stats-token.xml"
 $portalCredential = Import-Clixml -LiteralPath $portalCredentialPath
 $portalToken = [pscredential]::new("stats", $portalCredential).GetNetworkCredential().Password
