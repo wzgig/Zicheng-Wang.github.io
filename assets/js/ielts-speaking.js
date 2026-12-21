@@ -115,6 +115,31 @@
   outline.hidden = pager.hidden = false;
   let activeSection;
   const filters = new Map();
+  const blind = document.createElement('button');
+  blind.type = 'button';
+  blind.className = 'blind-toggle';
+  const reveal = document.createElement('button');
+  reveal.type = 'button';
+  reveal.className = 'reveal-answer';
+  let practicing = false;
+  function resetView(card) {
+    blind.textContent = practicing ? '退出自答' : '先自己答';
+    blind.setAttribute('aria-pressed', String(practicing));
+    root.classList.toggle('blind', practicing);
+    root.classList.remove('revealed');
+    reveal.textContent = '查看译文与答案';
+    reveal.hidden = !practicing;
+    (card.querySelector(':scope > ul') || card.querySelector('.ask')).after(reveal);
+  }
+  blind.onclick = () => {
+    practicing = !practicing;
+    resetView(cards.find(c => !c.hidden));
+  };
+  reveal.onclick = () => {
+    const visible = root.classList.toggle('revealed');
+    reveal.textContent = visible ? '再次遮住' : '查看译文与答案';
+  };
+  root.querySelector('#mock-open').before(blind);
   function filterIndex() {
     const query = search.value.trim().toLocaleLowerCase();
     const state = answerFilter.value;
@@ -125,7 +150,21 @@
       entries[i].hidden = card.parentElement !== activeSection || (select.value && card.dataset.story !== select.value) || !matchesText || !matchesAnswer;
       if (!entries[i].hidden) count++;
     });
+    updatePager(cards.find(c => !c.hidden));
     filterResult.textContent = count ? `显示 ${count} 道题` : '没有匹配的题目，请更换关键词或答案状态。';
+  }
+  const cardIndices = new Map(cards.map((card,i) => [card,i]));
+  function updatePager(card) {
+    const filtered = search.value.trim() || answerFilter.value !== 'all';
+    const sequence = select.value
+      ? [...card.querySelectorAll('.story-guide a')].map(a => document.getElementById(a.hash.slice(1)))
+      : cards;
+    const order = filtered ? sequence.filter(c => !entries[cardIndices.get(c)].hidden) : sequence;
+    const pos = order.indexOf(card);
+    for (const [link, next] of [[pager.firstElementChild, order[pos-1]], [pager.lastElementChild, order[pos+1]]]) {
+      if (next) link.href = '#' + next.id;
+      else link.removeAttribute('href');
+    }
   }
   search.addEventListener('input', filterIndex);
   answerFilter.addEventListener('change', filterIndex);
@@ -137,6 +176,7 @@
       if (activeSection) filters.set(activeSection, [search.value, answerFilter.value, select.value]);
       [search.value, answerFilter.value, select.value] = filters.get(section) || ['', 'all', ''];
     }
+    resetView(card);
     showTopic(card);
     tools.hidden = section.id !== 'part2';
     if (tools.hidden || select.value !== card.dataset.story) select.value = '';
@@ -149,14 +189,6 @@
     });
     filterIndex();
     tabs.forEach(a => a.setAttribute('aria-current', String(a.hash === '#' + section.id)));
-    const sequence = select.value
-      ? [...card.querySelectorAll('.story-guide a')].map(a => document.getElementById(a.hash.slice(1)))
-      : cards;
-    const pos = sequence.indexOf(card);
-    for (const [link, next] of [[pager.firstElementChild, sequence[pos-1]], [pager.lastElementChild, sequence[pos+1]]]) {
-      if (next) link.href = '#' + next.id;
-      else link.removeAttribute('href');
-    }
     if (!wide.matches) outline.open = false;
     const list = entries[index].parentElement;
     const top = entries[index].offsetTop;
@@ -284,114 +316,331 @@
     return copy.slice(0, count);
   }
 
-  let paper, index, preparing, deadline, interval, remaining;
+  const make = (tag, text, cls) => {
+    const el = document.createElement(tag);
+    if (text) el.textContent = text;
+    if (cls) el.className = cls;
+    return el;
+  };
+  const bar = make('div', '', 'practice-bar');
+  open.before(bar);
+  const drill = make('button', '练当前题');
+  const recent = make('button', '上次复盘');
+  recent.hidden = true;
+  bar.append(open, drill, document.querySelector('.blind-toggle'), recent);
+  const flag = make('button', '标记重练');
+  pause.after(flag);
+  const exit = dialog.querySelector('#mock-exit');
+  const clock = ms => {
+    const seconds = Math.ceil(Math.max(0, ms) / 1000);
+    return [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
+  };
+  const part = q => Number(q.id[1]);
+  const meaning = q => q.querySelector('.ask').textContent;
+  // The first five bank topics cover work/studies, home and local area.
+  const groups = topics.filter(g => /^p1-t0[1-5]$/.test(g[0].dataset.parent));
+  const other = topics.filter(g => !groups.includes(g));
+  let paper, index, preparing, deadline, interval, pausedAt, started, runs, strict, running, last;
+  let profile = 'study';
+  let mode = 'guide';
+  let scope = 'full';
+  let current;
+  const notes = make('textarea');
+  notes.placeholder = '记几个关键词，陈述时仍可查看';
+  notes.setAttribute('aria-label', 'Part 2 临时笔记');
+  notes.rows = 2;
+  notes.maxLength = 800;
+  notes.autocomplete = 'off';
+  notes.spellcheck = false;
+  const setup = make('div');
+  setup.innerHTML = `
+    <label>练习范围<select id="mock-scope">
+      <option value="full">完整模考 · Part 1–3</option>
+      <option value="intro">Part 1 · 三组问答</option>
+      <option value="pair">Part 2 + 3 · 同主题练习</option>
+      <option value="one">只练当前题</option>
+    </select></label>
+    <label>工作或学习话题<select id="mock-profile"><option value="study">在读学生</option><option value="work">在职人士</option></select></label>
+    <label>时间到后<select id="mock-mode"><option value="guide">提醒我，手动继续</option><option value="strict">自动进入下一部分</option></select></label>
+    <div class="outline-plan"></div>
+    <small>题量为本站练习设置。全程不录音，笔记仅本轮可见。</small>`;
+  const range = setup.querySelector('#mock-scope');
+  const role = setup.querySelector('#mock-profile');
+  const timing = setup.querySelector('#mock-mode');
+  const plan = setup.querySelector('.outline-plan');
+  const parentsById = new Map([...document.querySelectorAll('#part2 .prompt')].map(q => [q.id,q]));
+  const topicCard = q => part(q) === 2 ? q : parentsById.get(q.dataset.parent);
+  const paired = q => q?.querySelector('ul') && followups.get(q.id)?.length > 0;
+  const drawIntro = () => {
+    const [first] = sample(groups, 1);
+    let intro;
+    if (first[0].dataset.parent === 'p1-t01') {
+      const branch = first.filter(q => {
+        const n = Number(q.id.slice(3));
+        return profile === 'study' ? n >= 2 && n <= 13 : n >= 14;
+      });
+      intro = [first[0], ...sample(branch, 2)];
+    } else intro = sample(first, 3);
+    return [...intro, ...sample(other, 2).flatMap(group => sample(group, 3))];
+  };
   function draw() {
-    const [card] = sample(longTurns, 1);
-    const related = followups.get(card.id);
-    const count = related.length >= 4 && Math.random() < 0.5 ? 4 : 3;
-    paper = [...sample(topics, 3).flatMap(group => sample(group, 3)), card, ...sample(related, count)];
-    index = 0;
-    preparing = false;
-    progress.max = paper.length;
-    render();
+    if (scope === 'one') return start([current]);
+    const questions = scope === 'pair' ? [] : drawIntro();
+    if (scope !== 'intro') {
+      const q = scope === 'pair' && paired(topicCard(current))
+        ? topicCard(current) : sample(longTurns, 1)[0];
+      const pool = followups.get(q.id);
+      const selected = sample(pool, pool.length >= 4 && Math.random() < .5 ? 4 : Math.min(pool.length,3));
+      // Preserve the source order so questions that refer back to an idea come later.
+      questions.push(q,...pool.filter(item => selected.includes(item)));
+    }
+    start(questions);
+  }
+  function idle() {
+    running = false;
+    clearInterval(interval);
+    pausedAt = null;
+    next.disabled = false;
+    timer.hidden = progress.hidden = pause.hidden = flag.hidden = true;
+    content.replaceChildren();
+    dialog.scrollTop = 0;
+    exit.textContent = '关闭';
+  }
+  function describe() {
+    scope = range.value;
+    const intro = scope === 'full' || scope === 'intro';
+    role.parentElement.hidden = !intro;
+    plan.replaceChildren();
+    const line = (name, text) => {
+      const p = make('p');
+      p.append(make('strong',name), make('span',text));
+      plan.append(p);
+    };
+    if (intro) line('Part 1','5 分钟 · 从日常话题开始，3 组各 3 题，排除海外题。');
+    if (scope === 'one') {
+      line(current.id.toUpperCase(), part(current) === 2 ? '准备 1 分钟后自动开始，陈述 1–2 分钟。' :
+        part(current) === 1 ? '单题建议 30 秒，直接回答并补充一个细节。' : '单题建议 75 秒，给出观点、理由和例子。');
+      if (part(current) === 2 && !current.querySelector('ul')) line('提示','题库未收录这道题的提示点。');
+    } else if (scope !== 'intro') {
+      line('Part 2','准备 1 分钟后自动开始，陈述 1–2 分钟。');
+      const parent = topicCard(current);
+      const size = scope === 'pair' && paired(parent) ? followups.get(parent.id).length : 4;
+      line('Part 3','5 分钟 · 围绕同一话题讨论 ' + (size < 4 ? size : '3–4') + ' 题。');
+    }
+    const parent = topicCard(current);
+    stage.textContent = scope === 'full' ? '全套练习 · 约 11–14 分钟' :
+      scope === 'pair' ? (paired(parent) ? '指定题卡 · ' + parent.id.toUpperCase() : '随机抽取配套完整的题卡') :
+      scope === 'intro' ? '日常问答' : '单题练习';
+    next.textContent = scope === 'one' ? '开始练习' : '抽题并开始';
+    next.disabled = (intro && (!groups.length || other.length < 2)) ||
+      (['full','pair'].includes(scope) && !longTurns.length);
+  }
+  range.onchange = describe;
+  function configure(single) {
+    idle();
+    current = document.querySelector('#practice .prompt:not([hidden])');
+    range.value = single ? 'one' : 'full';
+    role.value = profile;
+    timing.value = mode;
+    content.append(setup);
+    describe();
+    next.onclick = () => {
+      profile = role.value;
+      mode = timing.value;
+      draw();
+    };
+    if (!dialog.open) dialog.showModal();
+    next.focus();
   }
 
+  function start(questions) {
+    paper = questions;
+    strict = mode === 'strict';
+    runs = paper.map(q => ({q,marked:false,ms:null,prep:0}));
+    index = 0;
+    notes.value = '';
+    running = true;
+    exit.textContent = '结束';
+    next.onclick = () => advance(false);
+    progress.max = paper.length;
+    progress.hidden = timer.hidden = pause.hidden = flag.hidden = false;
+    enter(true);
+  }
+  function enter(newPart) {
+    const q = paper[index];
+    started = Date.now();
+    preparing = part(q) === 2;
+    if (newPart) {
+      const seconds = preparing ? 60 : paper.length > 1 ? 300 : part(q) === 1 ? 30 : 75;
+      deadline = started + seconds * 1000;
+    }
+    render();
+  }
   function tick() {
-    const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-    if (!seconds && preparing) {
+    const left = deadline - Date.now();
+    if (left <= 0 && (preparing || strict)) return advance(true);
+    const value = left > 0 ? clock(left) : '超时 ' + clock(-left);
+    if (timer.textContent !== value) timer.textContent = value;
+    timer.classList.toggle('urgent',left <= 10000);
+  }
+  function advance(expired) {
+    if (!running || pausedAt !== null) return;
+    clearInterval(interval);
+    const now = Date.now();
+    expired ||= now >= deadline && (strict || preparing);
+    const end = expired ? Math.min(now,deadline) : now;
+    const run = runs[index];
+    if (preparing) {
+      run.prep = Math.max(0,end - started);
       preparing = false;
+      started = now;
+      deadline = now + 120000;
       render();
       return;
     }
-    timer.textContent = seconds
-      ? [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':')
-      : '时间到';
+    run.ms = Math.max(0,end - started);
+    const section = part(run.q);
+    index++;
+    if (expired) while (index < paper.length && part(paper[index]) === section) index++;
+    if (section === 2) notes.value = '';
+    if (index === paper.length) return finish();
+    enter(section !== part(paper[index]));
   }
+  function markLabel() {
+    flag.setAttribute('aria-pressed',String(runs[index].marked));
+    flag.textContent = runs[index].marked ? '已标记' : '标记重练';
+  }
+  flag.onclick = () => { runs[index].marked = !runs[index].marked; markLabel(); };
   function render() {
     clearInterval(interval);
-    remaining = null;
     pause.textContent = '暂停';
-    content.replaceChildren();
-    const card = paper[index];
-    progress.hidden = timer.hidden = pause.hidden = !card;
-    if (!card) {
-      stage.textContent = '模考完成 · 共 ' + paper.length + ' 题';
-      next.textContent = '再抽一套';
-      for (const q of paper) {
-        const link = document.createElement('a');
-        link.href = '#' + q.id;
-        link.textContent = q.id.toUpperCase() + ' · ' + q.querySelector('.ask').textContent;
-        link.onclick = () => dialog.close();
-        content.append(link);
-      }
+    next.disabled = false;
+    const q = paper[index];
+    const n = part(q);
+    progress.value = index + 1;
+    markLabel();
+    const section = paper.filter(item => part(item) === n);
+    const pos = section.indexOf(q);
+    const title = make('h2',meaning(q));
+    title.lang = 'en';
+    content.replaceChildren(title);
+    if (n === 2) {
+      const cues = q.querySelector('ul');
+      if (cues) content.append(cues.cloneNode(true));
+      notes.readOnly = !preparing;
+      if (preparing || notes.value) content.append(notes);
+      stage.textContent = preparing ? 'Part 2 · 准备' : 'Part 2 · 陈述 1–2 分钟';
     } else {
-      progress.value = index + 1;
-      const title = document.createElement('h2');
-      title.lang = 'en';
-      title.textContent = card.querySelector('.ask').textContent;
-      content.append(title);
-      if (index < 9) {
-        stage.textContent = 'Part 1 · 主题 ' + (1 + Math.floor(index / 3)) + '/3 · 第 ' + (index % 3 + 1) + ' 题';
-      } else if (index === 9) {
-        stage.textContent = preparing ? 'Part 2 · 准备，可记笔记' : 'Part 2 · 陈述 1–2 分钟';
-        content.append(card.querySelector('ul').cloneNode(true));
-      } else {
-        stage.textContent = 'Part 3 · 讨论 ' + (index - 9) + '/' + (paper.length - 10);
-      }
-      next.textContent = preparing ? '开始陈述' : index === paper.length - 1 ? '完成并复盘' :
-        index === 8 ? '进入 Part 2' : index === 9 ? '进入 Part 3' : '下一题';
-      // Parts 1 and 3 share one countdown each across all their questions.
-      if (index === 0 || index === 9 || index === 10) {
-        deadline = Date.now() + (index === 9 ? (preparing ? 60 : 120) : 300) * 1000;
-      }
-      tick();
-      interval = setInterval(tick, 250);
+      stage.textContent = paper.length === 1 ? 'Part ' + n + ' · 单题' : n === 1 && section.length === 9 ?
+        'Part 1 · 主题 ' + (1+Math.floor(pos/3)) + '/3 · 第 ' + (1+pos%3) + ' 题' :
+        'Part ' + n + ' · 第 ' + (pos+1) + '/' + section.length;
     }
+    next.textContent = preparing ? '开始陈述' : index === paper.length-1 ? '完成并复盘' :
+      part(paper[index+1]) !== n ? '进入 Part ' + part(paper[index+1]) : '下一题';
     dialog.scrollTop = 0;
     content.focus({preventScroll:true});
+    interval = setInterval(tick,200);
+    tick();
   }
-
-  open.hidden = false;
-  open.onclick = () => {
-    paper = null;
-    stage.textContent = '全套练习 · 约 11–14 分钟';
-    progress.hidden = timer.hidden = pause.hidden = true;
-    content.replaceChildren();
-    for (const line of [
-      'Part 1　随机抽 3 个非海外主题，每个主题 3 题，共 5 分钟。',
-      'Part 2　抽 1 张题卡，准备 1 分钟后自动开始陈述，限时 2 分钟。',
-      'Part 3　围绕同一题卡讨论 3–4 题，共 5 分钟。',
-      '答完点下一题。除准备阶段外，时间到只提醒。全程不录音，结束后可查看题库答案。'
-    ]) {
-      const p = document.createElement('p');
-      p.textContent = line;
-      content.append(p);
-    }
-    const ready = topics.length >= 3 && longTurns.length > 0;
-    next.disabled = !ready;
-    next.textContent = ready ? '抽题并开始' : '配套题目不足';
-    dialog.showModal();
-    next.focus();
-  };
-  next.onclick = () => {
-    if (!paper || index === paper.length) return draw();
-    if (!preparing) index++;
-    preparing = index === 9 && !preparing;
-    render();
-  };
   pause.onclick = () => {
-    if (remaining === null) {
-      remaining = Math.max(0, deadline - Date.now());
+    if (pausedAt === null) {
+      pausedAt = Date.now();
       clearInterval(interval);
       pause.textContent = '继续';
     } else {
-      deadline = Date.now() + remaining;
-      remaining = null;
-      interval = setInterval(tick, 250);
+      const delta = Date.now()-pausedAt;
+      deadline += delta;
+      started += delta;
+      pausedAt = null;
       pause.textContent = '暂停';
+      interval = setInterval(tick,200);
     }
-    next.disabled = remaining !== null;
+    next.disabled = notes.disabled = pausedAt !== null;
   };
-  dialog.querySelector('#mock-exit').onclick = () => dialog.close();
-  dialog.onclose = () => clearInterval(interval);
+  function finish() {
+    notes.value = '';
+    notes.disabled = false;
+    last = runs;
+    recent.hidden = false;
+    review();
+  }
+  function review() {
+    idle();
+    if (!dialog.open) dialog.showModal();
+    const total = last.reduce((sum,r)=>sum + r.prep + (r.ms || 0),0);
+    stage.textContent = '复盘 · 已练 ' + last.filter(r=>r.ms !== null).length + '/' + last.length + ' 题 · ' + clock(total);
+    content.append(make('small','计时含读题和准备，不含暂停。点击题目对照答案，本页保留最近一次复盘。'));
+    const checklist = make('details','','self-check');
+    checklist.append(make('summary','按四项评分标准自查'));
+    for (const item of [
+      '流利与连贯 · 有没有因找词反复停顿？理由和例子是否连得起来？',
+      '词汇 · 能否换个说法表达同一意思？搭配是否自然？',
+      '语法 · 时态、单复数是否准确？能否自然地使用从句？',
+      '发音 · 重音和停顿能否帮助听者理解？哪些词要再练？'
+    ]) checklist.append(make('p',item));
+    content.append(checklist);
+    const retry = make('button','重练标记题');
+    const update = () => {
+      const count = last.filter(r=>r.marked).length;
+      retry.hidden = !count;
+      retry.textContent = '重练标记题（' + count + '）';
+    };
+    update();
+    retry.onclick = () => start(last.filter(r=>r.marked).map(r=>r.q));
+    const again = make('button','再练原题');
+    again.onclick = () => start(last.map(r=>r.q));
+    const actions = make('div','','retry-row');
+    actions.append(again,retry);
+    content.append(actions);
+    for (const r of last) {
+      const row = make('div','','review-item');
+      const link = make('a');
+      link.href = '#' + r.q.id;
+      link.onclick = () => {
+        dialog.close();
+        const toggle = document.querySelector('.blind-toggle');
+        if (toggle.getAttribute('aria-pressed') === 'true') toggle.click();
+      };
+      const short = part(r.q) === 2 && r.ms !== null && r.ms < 60000;
+      const info = r.ms === null ? (r.prep ? '准备 ' + clock(r.prep) + ' · 未陈述' : '未作答') : (r.prep ? '准备 ' + clock(r.prep) + ' · 陈述 ' : '') + clock(r.ms);
+      link.append(make('small',r.q.id.toUpperCase() + ' · ' + info + (short ? ' · 不足 1 分钟' : '')),
+        make('span',meaning(r.q)));
+      link.lastChild.lang = 'en';
+      const mark = make('button');
+      const paint = () => {
+        mark.textContent = r.marked ? '已标记' : '标记';
+        mark.setAttribute('aria-pressed',String(r.marked));
+        mark.setAttribute('aria-label','标记重练 ' + r.q.id);
+      };
+      mark.onclick = () => {r.marked = !r.marked; paint(); update();};
+      paint();
+      row.append(link,mark);
+      content.append(row);
+    }
+    next.textContent = '重新选题';
+    next.onclick = () => configure(false);
+    content.focus({preventScroll:true});
+  }
+  function leave() {
+    if (!running) return dialog.close();
+    const before = Date.now();
+    const done = confirm('结束本轮并查看复盘？未练的题会单独标出。');
+    if (pausedAt === null) {
+      const delta = Date.now() - before;
+      started += delta;
+      deadline += delta;
+    }
+    if (!done) return;
+    const elapsed = Math.max(0,(pausedAt ?? Date.now()) - started);
+    if (preparing) runs[index].prep = elapsed;
+    else runs[index].ms = elapsed;
+    finish();
+  }
+  exit.onclick = leave;
+  dialog.oncancel = e => { e.preventDefault(); leave(); };
+  dialog.onclose = () => { if (!dialog.open) clearInterval(interval); };
+  open.hidden = false;
+  open.onclick = () => configure(false);
+  drill.onclick = () => configure(true);
+  recent.onclick = review;
 })();
