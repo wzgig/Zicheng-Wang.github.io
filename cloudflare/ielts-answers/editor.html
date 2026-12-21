@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口语答案编辑</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6fa;color:#262334;font:16px/1.65 system-ui,sans-serif;margin:0}
+main{width:min(740px,100%);margin:auto;padding:22px 16px 100px}nav,footer,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{justify-content:space-between}a,summary{color:#792184;cursor:pointer}h1{font-size:1.45rem;line-height:1.35;margin:12px 0 4px}
+p{margin:4px 0 12px}small,#zh{color:#676074}label{display:block;font-weight:600;margin-top:14px}
+button,textarea,select{font:inherit;border-radius:10px;border:1px solid #d8d2df;padding:9px 13px;background:white;color:inherit;max-width:100%}
+button{cursor:pointer}button:disabled{opacity:.55}textarea{width:100%;display:block;resize:vertical;margin-top:6px}
+:focus-visible{outline:2px solid #962dab}#publish{background:#80228d;color:white}#count{float:right}
+footer{position:sticky;bottom:0;background:#f7f6fa;padding:12px 0}#status{flex:1 0 100%;font-size:.92rem;color:#702070}
+details{margin-top:14px}details button{margin:5px 0}fieldset{padding:0;border:none;margin:0;min-width:0}
+</style>
+<main>
+<nav><a id="back">← 返回题库</a><strong id="number"></strong><a href="/cdn-cgi/access/logout">退出登录</a></nav>
+<h1 lang="en" id="question">正在读取题目…</h1><p id="zh"></p><ul id="cues"></ul>
+<fieldset disabled id="fields">
+<div class="row"><select id="versions" aria-label="选择版本"></select><button id="load">载入版本</button></div>
+<small id="hint"></small>
+<label for="answer"><small id="count"></small>英文回答</label>
+<textarea id="answer" rows="7" lang="en" maxlength="12000" placeholder="在这里写下你的回答…"></textarea>
+<label for="translation">中文翻译</label><textarea id="translation" rows="4" maxlength="12000"></textarea>
+<label for="keywords">复述关键词</label><textarea id="keywords" rows="2" maxlength="12000"></textarea>
+<details id="shortBox"><summary>英文短版</summary><textarea id="short" aria-label="英文短版" rows="4" maxlength="12000"></textarea></details>
+<details><summary>备份与恢复</summary>
+<p>JSON 含全部版本和私人草稿，请妥善保管。Markdown 只含当前公开回答。</p>
+<button id="json">下载 JSON</button> <button id="md">下载 Markdown</button>
+<button id="reset">恢复本题网站原稿</button></details>
+<footer><span id="status" role="status">正在加载…</span>
+<button id="draft">保存私人草稿</button><button id="publish">保存并公开</button></footer>
+</fieldset></main>
+<script nonce="NONCE">
+const $=id=>document.getElementById(id);
+const id=new URLSearchParams(location.search).get('id');
+$('number').textContent=id.toUpperCase();
+$('back').href='https://wzgig.github.io/Zicheng-Wang.github.io/blog/2026/ielts-speaking/#'+id;
+const keys=['answer','translation','keywords','short'];
+let card,versions,choices,dirty=false,busy=false;
+const say=s=>$('status').textContent=s;
+const count=()=>$('count').textContent=($('answer').value.match(/\S+/g)||[]).length+' words';
+const labels={draft:'私人草稿',published:'公开版',original:'恢复原稿'};
+function list(){
+  choices=versions.map(v=>[labels[v.state]+' · v'+v.version+' · '+new Date(v.saved).toLocaleString(),v.state==='original'?card:v.body]);
+  choices.push(['网站原稿',card]);
+  if(card.story) choices.push(['串题版副本',{answer:card.story,translation:card.storyZh}]);
+  $('versions').replaceChildren(...choices.map(([name],i)=>new Option(name,i)));
+}
+function fill(body){
+  for(const k of keys) $(k).value=body[k]||'';
+  $('shortBox').open=Boolean(body.short);
+  count();
+}
+$('fields').oninput=e=>{if(e.target.tagName==='TEXTAREA'){dirty=true;count();say('有未保存的修改')}};
+window.onbeforeunload=e=>{if(dirty||busy){e.preventDefault();e.returnValue=true}};
+$('load').onclick=()=>{
+  if(dirty&&!confirm('载入版本会替换当前输入，继续吗？'))return;
+  fill(choices[$('versions').value][1]);dirty=true;say('已载入，保存后生效');
+};
+async function request(suffix,options){
+  const r=await fetch('/edit?id='+encodeURIComponent(id)+suffix,{...options,redirect:'error',cache:'no-store'});
+  if(r.status===409)throw Error('另一设备已更新。请复制当前输入，刷新后再合并。');
+  if(!r.ok)throw Error('请求失败（'+r.status+'），请保留输入，检查登录状态。');
+  return r.json();
+}
+const failure=e=>say(e instanceof TypeError?'连接失败或登录过期，请复制未保存内容后重新登录。':e.message);
+async function save(state){
+  if(busy)return;
+  const body=Object.fromEntries(keys.map(k=>[k,$(k).value.trim()]));
+  if(state==='draft'&&!Object.values(body).some(Boolean))return say('请先填写草稿');
+  if(state==='published'&& !body.answer)return say('公开前请填写英文回答');
+  if(state==='published'&&!confirm('英文、翻译、关键词和短版将对所有访客公开，确认发布？'))return;
+  if(state==='original'&&!confirm('将公开显示网站原稿，未保存的输入将丢失。继续吗？'))return;
+  busy=true;$('fields').disabled=true;say('保存中…');
+  try{
+    const row=await request('',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({version:versions[0]?.version||0,state,body})});
+    versions.unshift(row);list();fill(choices[0][1]);dirty=false;
+    say(state==='draft'?'私人草稿已保存，公开内容未变。':'已更新，返回题库即可查看。');
+  }catch(e){failure(e)}finally{busy=false;$('fields').disabled=false}
+}
+$('draft').onclick=()=>save('draft');
+$('publish').onclick=()=>save('published');
+$('reset').onclick=()=>save('original');
+async function backup(ext){
+  try{
+    const data=await request('&data=export');
+    let output;
+    if(ext==='json')output=JSON.stringify(data,null,2);
+    else{
+      const current=new Map();
+      for(const r of data.revisions)if(r.state!=='draft')current.set(r.question,r);
+      const lines=['# 雅思口语公开答案'];
+      for(const [key,c] of Object.entries(data.cards)){
+        const row=current.get(key);
+        const a=row?.state==='published'?row.body:c;
+        if(a.answer||c.story)lines.push('## '+key.toUpperCase()+' · '+c.question,c.zh,a.answer,a.translation,
+          a.keywords&&'关键词 · '+a.keywords,a.short&&'### 英文短版',a.short,c.story&&'### 串题版',c.story,c.storyZh);
+      }
+      output=lines.filter(Boolean).join('\n\n');
+    }
+    const link=document.createElement('a');
+    link.href=URL.createObjectURL(new Blob([output],{type:'text/plain;charset=utf-8'}));
+    link.download='ielts-speaking-'+new Date().toISOString().slice(0,10)+'.'+ext;
+    link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+  }catch(e){failure(e)}
+}
+$('json').onclick=()=>backup('json');$('md').onclick=()=>backup('md');
+request('&data=one').then(data=>{
+  ({card,versions}=data);
+  $('question').textContent=card.question;$('zh').textContent=card.zh;
+  for(const line of card.cues){const li=document.createElement('li');li.textContent=line;$('cues').append(li)}
+  $('hint').textContent=card.story?'只编辑本题个人稿。可载入串题版副本，不影响同组题。':'可载入历史版本，保存前不会改变公开答案。';
+  list();fill(choices[0][1]);$('fields').disabled=false;
+  say(versions[0]?.state==='draft'?'已载入私人草稿。':'草稿仅自己可见。');
+}).catch(failure);
+</script></html>

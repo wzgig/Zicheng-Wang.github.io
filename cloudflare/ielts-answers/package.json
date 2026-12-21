@@ -1,0 +1,16 @@
+{
+  "name": "ielts-answers",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "python -X utf8 baseline.py && node --test test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "jose": "^6.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "wrangler": "^4.169.1"
+  },
+  "private": true
+}

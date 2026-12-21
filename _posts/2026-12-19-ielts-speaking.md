@@ -69,6 +69,7 @@ related_posts: false
 <div class="shared"><small>共用段</small>{% for line in story.body %}<p>{{ line[1] | escape }}</p>{% endfor %}</div>
 <small>换收尾</small><p>{{ variant.end[1] | escape }}</p></div></details>
 {% endif %}
+<div class="original-answer">
 {% if q.practice %}<small>手表话题 · 练习设定</small>{% endif %}
 {% if q.answer.size > 0 %}
 <details{% unless variant %} open{% endunless %}><summary>英文{% if variant %}原稿{% endif %}</summary><div lang="en">{% for line in q.answer %}<p>{{ line | escape }}</p>{% endfor %}</div></details>
@@ -77,6 +78,7 @@ related_posts: false
 <details><summary>中文{% if variant %}原稿{% endif %}</summary><div lang="zh-CN">{% for line in q.translation %}<p>{{ line | escape }}</p>{% endfor %}</div></details>
 {% endif %}
 {% elsif variant == nil %}<p class="empty-answer">暂无答案</p>{% endif %}
+</div>
 </div>
 {% endfor %}
 </section>

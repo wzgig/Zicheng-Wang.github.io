@@ -113,3 +113,6 @@ body:has(#mock[open]) { overflow: hidden; }
 #mock #mock-next { margin-left: auto; background: var(--accent); color: var(--global-bg-color, white); }
 #mock button:disabled { opacity: .5; cursor: default; }
 #mock button:hover, .ielts-note #mock-open:hover { border-color: var(--accent); }
+.ielts-note .folio .edit-answer { font: 500 .85rem/2.5 system-ui; padding: 0 .65rem; border-radius: .6rem; background: var(--soft); }
+.ielts-note .online-answer p { white-space: pre-wrap; }
+.ielts-note .online-answer small { display:block; color:var(--quiet); margin-bottom:.85rem; }

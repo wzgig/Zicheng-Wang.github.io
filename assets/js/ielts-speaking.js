@@ -93,7 +93,7 @@
   }
   root.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
-    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (!a || a.origin !== location.origin || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     if (a.hash !== location.hash) history.pushState(null, '', a.hash);
     show(true);
@@ -101,6 +101,71 @@
   window.addEventListener('popstate', () => show(true));
   window.addEventListener('hashchange', () => show(true));
   show(Boolean(location.hash));
+  // Published answers overlay the static edition. Never request private versions here.
+  const api = 'https://ielts-answers.icheng--ang-personal-portal.workers.dev';
+  const notice = document.createElement('small');
+  notice.setAttribute('role', 'status');
+  root.querySelector('#mock-open').after(notice);
+  const originals = cards.map(card => card.dataset.answered);
+  const editLinks = cards.map(card => {
+    const link = document.createElement('a');
+    link.href = api + '/edit?id=' + encodeURIComponent(card.id);
+    link.title = '仅站主可编辑，需邮箱验证';
+    link.className = 'edit-answer';
+    link.textContent = card.dataset.answered === 'true' ? '编辑答案' : '添加答案';
+    card.querySelector('.folio span').before(link);
+    return link;
+  });
+  function display(card, row, i) {
+    const previous = card.querySelector('.online-answer');
+    if (!previous && !row || previous && previous.dataset.saved === row?.saved) return;
+    previous?.remove();
+    const original = card.querySelector('.original-answer');
+    original.hidden = Boolean(row);
+    card.dataset.answered = row ? 'true' : originals[i];
+    editLinks[i].textContent = card.dataset.answered === 'true' ? '编辑答案' : '添加答案';
+    entries[i].querySelector('small').textContent = storyName(card) || (row || originals[i] === 'true' ? '已有答案' : '暂无答案');
+    if (!row) return;
+    const box = document.createElement('div');
+    box.className = 'online-answer';
+    box.dataset.saved = row.saved;
+    for (const [key, label, lang] of [['answer','英文','en'],['short','英文短版','en'],['translation','中文','zh-CN'],['keywords','复述关键词','zh-CN']]) {
+      if (!row[key]) continue;
+      const details = document.createElement('details');
+      details.open = key === 'answer';
+      const summary = document.createElement('summary');
+      summary.textContent = label + (card.dataset.story ? ' · 个人稿' : '');
+      const body = document.createElement('div');
+      body.lang = lang;
+      const p = document.createElement('p');
+      p.textContent = row[key];
+      body.append(p);
+      details.append(summary, body);
+      box.append(details);
+    }
+    const time = document.createElement('small');
+    time.textContent = '更新于 ' + new Date(row.saved).toLocaleString();
+    box.append(time);
+    (card.querySelector('.story-guide') || original).before(box);
+  }
+  let loading = false;
+  async function refreshAnswers() {
+    if (loading) return;
+    loading = true;
+    try {
+      const response = await fetch(api + '/answers', {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(12000)});
+      if (!response.ok) throw Error();
+      const rows = await response.json();
+      cards.forEach((card,i) => display(card,rows[card.id],i));
+      filterIndex();
+      notice.textContent = '';
+    } catch {
+      notice.textContent = '暂时无法同步在线答案，当前内容可能不是最新版本。';
+    } finally { loading = false; }
+  }
+  refreshAnswers();
+  window.addEventListener('pageshow', e => { if (e.persisted) refreshAnswers(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshAnswers(); });
 })();
 
 (() => {

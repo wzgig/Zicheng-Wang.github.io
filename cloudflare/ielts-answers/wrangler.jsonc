@@ -1,0 +1,30 @@
+{
+  "name": "ielts-answers",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": {
+    "command": "python -X utf8 baseline.py"
+  },
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.html"
+      ],
+      "fallthrough": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ielts-answers",
+      "database_id": "d501e883-56f9-4dad-b544-936a71825d5a"
+    }
+  ],
+  "vars": {
+    "ISSUER": "https://twilight-flower-ebdd.cloudflareaccess.com",
+    "AUD": "7bbb4e18d138d6500e26e976ce57ce5a6fb2993a24b588569627cacf65b355d0"
+  }
+}
