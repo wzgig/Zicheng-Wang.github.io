@@ -25,6 +25,77 @@
     show(true);
   });
   const wide = matchMedia('(min-width: 900px)');
+  const followups = new Map();
+  const parents = new Map([...root.querySelectorAll('#part2 .prompt')].map(c => [c.id, c]));
+  for (const q of root.querySelectorAll('#part3 .prompt')) {
+    const id = q.dataset.parent;
+    if (!parents.has(id)) continue;
+    if (!followups.has(id)) followups.set(id, []);
+    followups.get(id).push(q);
+  }
+  const topicOf = card => parents.get(card.dataset.parent)?.dataset.topic || card.dataset.topic || '';
+  const related = document.createElement('nav');
+  related.className = 'related-topic';
+  related.setAttribute('aria-label', '同主题题目');
+  const onward = document.createElement('a');
+  onward.className = 'topic-next';
+  function topicLink(q, label) {
+    const link = document.createElement('a');
+    link.href = '#' + q.id;
+    link.textContent = label;
+    return link;
+  }
+  function showTopic(card) {
+    related.remove();
+    onward.remove();
+    const parent = parents.get(card.id) || parents.get(card.dataset.parent);
+    if (!parent) return;
+    const group = followups.get(parent.id) || [];
+    const at = group.indexOf(card);
+    related.replaceChildren();
+    const row = document.createElement('div');
+    row.className = 'topic-head';
+    if (at < 0) {
+      const label = document.createElement('strong');
+      label.textContent = group.length ? 'Part 3 · 同主题讨论' : '暂无配套 Part 3 题目';
+      row.append(label);
+      if (group.length) row.append(topicLink(group[0], '从第 1 题开始 →'));
+    } else {
+      row.append(topicLink(parent, '← Part 2 · ' + parent.dataset.topic));
+      const position = document.createElement('small');
+      position.textContent = '第 ' + (at + 1) + ' / ' + group.length + ' 题';
+      row.append(position);
+    }
+    related.append(row);
+    if (group.length) {
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = '查看同主题全部 ' + group.length + ' 题';
+      details.append(summary);
+      group.forEach((q, i) => {
+        const link = topicLink(q, '');
+        if (q === card) link.setAttribute('aria-current', 'page');
+        const n = document.createElement('span');
+        n.textContent = String(i + 1).padStart(2, '0');
+        const title = document.createElement('div');
+        title.lang = 'en';
+        title.textContent = q.querySelector('.ask').textContent;
+        const sub = document.createElement('small');
+        sub.lang = 'zh-CN';
+        sub.textContent = q.querySelector('.cn').textContent;
+        title.append(sub);
+        link.append(n, title);
+        details.append(link);
+      });
+      related.append(details);
+      const next = group[at + 1];
+      onward.href = '#' + (next || parent).id;
+      onward.textContent = at < 0 ? '继续练习 Part 3 · ' + group.length + ' 题 →'
+        : next ? '下一道同主题追问 →' : '本组结束 · 返回 Part 2 题卡';
+      card.append(onward);
+    }
+    (card.querySelector(':scope > ul') || card.querySelector('.cn')).after(related);
+  }
   const entries = cards.map(card => {
     const link = document.createElement('a');
     link.href = '#' + card.id;
@@ -43,12 +114,13 @@
   resize();
   outline.hidden = pager.hidden = false;
   let activeSection;
+  const filters = new Map();
   function filterIndex() {
     const query = search.value.trim().toLocaleLowerCase();
     const state = answerFilter.value;
     let count = 0;
     cards.forEach((card, i) => {
-      const matchesText = (card.id + ' ' + storyName(card) + ' ' + card.querySelector('.ask').textContent + ' ' + card.querySelector('.cn').textContent).toLocaleLowerCase().includes(query);
+      const matchesText = (card.id + ' ' + card.dataset.parent + ' ' + topicOf(card) + ' ' + storyName(card) + ' ' + card.querySelector('.ask').textContent + ' ' + card.querySelector('.cn').textContent).toLocaleLowerCase().includes(query);
       const matchesAnswer = state === 'all' || (state === 'answered') === (card.dataset.answered === 'true');
       entries[i].hidden = card.parentElement !== activeSection || (select.value && card.dataset.story !== select.value) || !matchesText || !matchesAnswer;
       if (!entries[i].hidden) count++;
@@ -61,6 +133,11 @@
     const target = document.getElementById(location.hash.slice(1));
     const card = cards.find(c => c === target || c.parentElement === target) || cards[0];
     const section = card.parentElement;
+    if (section !== activeSection) {
+      if (activeSection) filters.set(activeSection, [search.value, answerFilter.value, select.value]);
+      [search.value, answerFilter.value, select.value] = filters.get(section) || ['', 'all', ''];
+    }
+    showTopic(card);
     tools.hidden = section.id !== 'part2';
     if (tools.hidden || select.value !== card.dataset.story) select.value = '';
     activeSection = section;

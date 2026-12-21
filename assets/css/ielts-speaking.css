@@ -116,3 +116,19 @@ body:has(#mock[open]) { overflow: hidden; }
 .ielts-note .folio .edit-answer { font: 500 .85rem/2.5 system-ui; padding: 0 .65rem; border-radius: .6rem; background: var(--soft); }
 .ielts-note .online-answer p { white-space: pre-wrap; }
 .ielts-note .online-answer small { display:block; color:var(--quiet); margin-bottom:.85rem; }
+
+.ielts-note .related-topic { margin: 1rem 0; padding: .75rem 1rem; background: var(--soft); border-radius: .75rem; font-size: .92rem; }
+.ielts-note .topic-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .7rem; }
+.ielts-note .topic-head a, .ielts-note .topic-next { color: var(--accent); font-weight: 600; }
+.ielts-note .related-topic details { margin-top: .55rem; }
+.ielts-note .related-topic summary { font-size: .86rem; font-weight: 500; padding: .5rem 0 0; color: var(--quiet); }
+.ielts-note .related-topic details a { display: grid; grid-template-columns: 2rem 1fr; padding: .65rem 0; line-height: 1.5; }
+.ielts-note .related-topic details a + a { border-top: 1px solid var(--line); }
+.ielts-note .related-topic span { font: .85rem/1.7 monospace; color: var(--accent); }
+.ielts-note .related-topic small { display: block; color: var(--quiet); font-size: .84rem; }
+.ielts-note .related-topic [aria-current] { color: var(--accent); font-weight: 650; }
+.ielts-note .topic-next { display: block; text-align: right; padding: .8rem 0; border-top: 1px solid var(--line); font-size: .93rem; }
+@media (max-width: 899px) {
+  .ielts-note .related-topic details[open] { max-height: 52vh; overflow-y: auto; }
+  .ielts-note .related-topic { scroll-margin-top: 5rem; }
+}

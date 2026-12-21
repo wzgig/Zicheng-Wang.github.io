@@ -6505,6 +6505,7 @@
     translation:
     - 取决于工作。有些工作的着装规定是为了安全，例如工厂工人可能需要穿防护服。普通办公室工作可以有更多选择，只要干净、适合工作，就不一定需要严格规定。
   - id: p3-tall-enjoy
+    parent: P2-036
     question: Do people around you like tall buildings? Why?
     zh: 你身边的人喜欢高楼吗？为什么？
     answer:
@@ -6518,6 +6519,7 @@
     translation:
     - 有人喜欢高楼的现代感和节地优势，也有人觉得高楼挡光，让街区显得拥挤。关键在于高楼如何影响日常生活。
   - id: p3-tall-future
+    parent: P2-036
     question: Do you think there will be more tall buildings in the future? Why?
     zh: 未来会有更多高楼吗？为什么？
     answer:
@@ -6531,6 +6533,7 @@
     translation:
     - 大城市土地有限，向上建能容纳更多住宅和办公室。规划时也要考虑交通、公共空间和居民的生活质量。
   - id: p3-tall-expand
+    parent: P2-036
     question: Should cities expand outwards, or should we build new separate cities?
     zh: 城市应该向外扩张，还是另建新城？
     answer:
